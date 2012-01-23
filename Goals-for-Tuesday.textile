@@ -1,0 +1,37 @@
+System for keeping stuff around for a long time
+Basic Preservation Tool
+    •    Audits of change history
+    •    Checksums
+
+Contextualization:  How are other people accommodating this?
+    •    Sharepoint Integration
+    •    Harvest from bbCMS
+    •    Harvest from ILS?
+    •    Harvest from Google Docs
+    •    Hylandors
+
+
+
+Auditing service
+Audits automatically run
+List all Audits
+List failed audits
+View details of failed audit 
+Re-audit all versions of an object
+
+
+Accessibility Requirements?  Progressive Enhancement  vs.  
+
+
+Audit trails:
+Changes, date changed, who made change
+Ties into workflow
+Especially important for certain content -- ie. Archival collections "chain of…"
+
+
+EXAMPLES
+
+Hydra Dashboard
+* HyHull
+* Argo
+* Libra
