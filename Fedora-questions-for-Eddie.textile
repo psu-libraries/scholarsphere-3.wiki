@@ -1,3 +1,5 @@
 * Checksum-related
 * Versioning-related
-* Pairtree akubra fs?
+* Pairtree akubra fs
+* OAI-PMH integration for Summon
+* Opaque identifiers
