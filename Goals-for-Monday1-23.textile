@@ -2,6 +2,7 @@
 * Talk with Justin about asynchronous processing
 * All have an ingest/search for basic app (hydra head)
 * Look over mockups, working on bootstrap UI for those mockups
+* Defining collections
 * Discussion Points:
 ** Integration with Summon 
 ** RDF for meta data
