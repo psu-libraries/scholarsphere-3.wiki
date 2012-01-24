@@ -1,12 +1,12 @@
-Goals
------
+h1. Goals
+
 * Gamma app functional in dev environments
 * Discuss w/ Justin
 ** Bootstrap
 ** Auditing service
 
-Notes
------
+h1. Notes
+
 System for keeping stuff around for a long time
 Basic Preservation Tool
     •    Audits of change history
