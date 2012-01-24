@@ -1,5 +1,9 @@
 h1. Goals for Wednesday
 
+* Review yesterday's goals and carry over unfinished tasks (into this doc and on Redmine)
+* Set up tickets for the day
 * Discuss required user roles/groups (unauth, auth, admin, ...), access levels?
 * Review Argo, HyHull, & Libra to see admin dashboards
 * Implement AuthN & AuthZ?
+* Replace DC/XML w/ DC/RDF/NT
+* Hook up FITS
