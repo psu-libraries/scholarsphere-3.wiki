@@ -5,8 +5,9 @@ h1. Goals for Tuesday
 ** Bootstrap
 ** Auditing service
 * Discuss opaque identifier support
+* Define object model
+** Define initial descMetadata datastream using RDF vocabs
 * Gamma app functional in dev environments
-* Define initial descMetadata datastream using RDF vocabs
 * gamma-ci running Jenkins, pulling code, running tests
 
 h1. Notes
