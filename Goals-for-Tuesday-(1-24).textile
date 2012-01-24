@@ -6,6 +6,7 @@ h1. Goals
 ** Auditing service
 * Make tickets for yesterday's outstanding action items
 * gamma-ci running Jenkins, pulling code, running tests
+* Define initial descMetadata datastream using RDF vocabs
 
 h1. Notes
 
