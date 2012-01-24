@@ -6,7 +6,7 @@ h1. Goals
 ** Auditing service
 * Make tickets for yesterday's outstanding action items
 
-h2. Notes
+h1. Notes
 
 System for keeping stuff around for a long time
 Basic Preservation Tool
