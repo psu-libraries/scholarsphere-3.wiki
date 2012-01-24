@@ -36,7 +36,7 @@ Accessibility Requirements?  Progressive Enhancement  vs.
 Audit trails:
 Changes, date changed, who made change
 Ties into workflow
-Especially important for certain content -- ie. Archival collections "chain of…"
+Especially important for certain content -- ie. Archival collections "chain of custody"
 
 
 EXAMPLES
