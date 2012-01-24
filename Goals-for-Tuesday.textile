@@ -7,6 +7,7 @@ h1. Goals for Tuesday
 * Discuss opaque identifier support
 * Define object model
 ** Define initial descMetadata datastream using RDF vocabs
+* Create some fixtures
 * Gamma app functional in dev environments
 * gamma-ci running Jenkins, pulling code, running tests
 
