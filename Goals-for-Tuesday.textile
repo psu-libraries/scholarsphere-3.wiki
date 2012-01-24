@@ -1,4 +1,4 @@
-h1. Goals
+h1. Goals for Tuesday
 
 * Make tickets for yesterday's outstanding action items
 * Discuss w/ Justin
