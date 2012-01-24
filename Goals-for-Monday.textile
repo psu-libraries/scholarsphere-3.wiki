@@ -1,3 +1,5 @@
+h1. Goals for Monday 
+
 * Create tickets for Justin for tomorrow morning
 * Talk with Justin about asynchronous processing
 * All have an ingest/search for basic app (hydra head)
