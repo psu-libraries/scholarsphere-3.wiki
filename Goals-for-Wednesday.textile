@@ -1,5 +1,5 @@
 h1. Goals for Wednesday
 
-* Discuss required user roles (unauth, auth, admin, ...)
+* Discuss required user roles/groups (unauth, auth, admin, ...), access levels?
 * Review Argo, HyHull, & Libra to see admin dashboards
 * Implement AuthN & AuthZ?
