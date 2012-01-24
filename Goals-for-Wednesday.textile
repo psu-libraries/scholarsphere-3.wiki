@@ -1,3 +1,4 @@
 h1. Goals for Wednesday
 
+* Discuss required user roles (unauth, auth, admin, ...)
 * Review Argo, HyHull, & Libra to see admin dashboards
