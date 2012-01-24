@@ -1,12 +1,13 @@
 h1. Goals
 
-* Gamma app functional in dev environments
+* Make tickets for yesterday's outstanding action items
 * Discuss w/ Justin
 ** Bootstrap
 ** Auditing service
-* Make tickets for yesterday's outstanding action items
-* gamma-ci running Jenkins, pulling code, running tests
+* Discuss opaque identifier support
+* Gamma app functional in dev environments
 * Define initial descMetadata datastream using RDF vocabs
+* gamma-ci running Jenkins, pulling code, running tests
 
 h1. Notes
 
