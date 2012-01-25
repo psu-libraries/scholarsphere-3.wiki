@@ -2,6 +2,7 @@ h1. Goals for Wednesday
 
 * Review yesterday's goals and carry over unfinished tasks (into this doc and on Redmine)
 * Set up tickets for the day
+* Get basic ingest/upload working
 * Replace DC/XML w/ DC/RDF/NT
 * Hook up FITS
 * Create some fixtures
