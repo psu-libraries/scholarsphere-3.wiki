@@ -1,3 +1,12 @@
 h1. Goals for Friday
 
-* Stuff
+* Review past goals
+* Basic upload flow
+* Auditing service views
+* Discuss "set/collection" relationships
+* RDF/ActiveModel implemented
+* ARK generation service implemented
+* Jenkins building code, running tests, and deploying the app (if tests pass)
+* Fedora & Solr tuning/config
+* MOAR TESTZ
+* Go over outstanding tickets
