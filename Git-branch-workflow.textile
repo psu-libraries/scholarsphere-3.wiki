@@ -17,8 +17,7 @@ Make changes to your code, add them, and commit them like usual.
 
 h2. Catch up with master
 
-Occasionally, say once daily, you will want to rebase on top of master to make sure your branch does not fall too far behind. Rebase will pull all the stuff from github/master into my branch SCM-558
-
+Occasionally, say once daily, you will want to rebase on top of master to make sure your branch does not fall too far behind. Rebase will pull all the stuff from github/master into my branch SCM-558.
 
 <pre>
 user@host:~/workspace/gamma (SCM-558)$ git fetch github
@@ -31,7 +30,9 @@ h2. Merge the branch and push changes to github
 user@host:~/workspace/gamma (SCM-558)$ git checkout master
 user@host:~/workspace/gamma (master)$ git pull github master
 </pre>
-At this point we have merged the changes in the master branch into SCM-558, but we have not merged that branch (SCM-558) back into the master.
+
+At this point we have merged the changes in the master branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the master.
+
 <pre>
 user@host:~/workspace/gamma (master)$ git merge SCM-558
 user@host:~/workspace/gamma (maser)$ git push github master
