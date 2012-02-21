@@ -1,5 +1,7 @@
 h1. Git branch workflow for Gamma
 
+This document was inspired by the "Hydra Git workflow":https://github.com/projecthydra/hydra-head/wiki/Git-Workflow.
+
 h2. Create a branch
 
 <pre>
