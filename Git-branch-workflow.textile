@@ -24,16 +24,14 @@ user@host:~/workspace/gamma (SCM-558)$ git fetch github
 user@host:~/workspace/gamma (SCM-558)$ git rebase github/master
 </pre>
 
+
+At this point we have merged the changes in the master branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the master.
+
 h2. Merge the branch and push changes to github
 
 <pre>
 user@host:~/workspace/gamma (SCM-558)$ git checkout master
 user@host:~/workspace/gamma (master)$ git pull github master
-</pre>
-
-At this point we have merged the changes in the master branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the master.
-
-<pre>
 user@host:~/workspace/gamma (master)$ git merge SCM-558
 user@host:~/workspace/gamma (maser)$ git push github master
 </pre>
