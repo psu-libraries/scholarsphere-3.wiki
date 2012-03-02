@@ -6,7 +6,7 @@ The code for Gamma lives on "Github":https://github.com/psu-stewardship/gamma. T
 
 h1. Basic flow
 
-Next, clone the Gamma repository \-\- the repositories that you clone in git tend to be known as "origin," so our documentation here may refer to github as origin or vice versa.&nbsp;The clone operation will pull a copy of the most recent version of the codebase from Github along with the entire history of its changesets, and place it all in a child directory of your current directory named "gamma".
+Next, clone the Gamma repository -- the repositories that you clone in git tend to be known as "origin," so our documentation here may refer to github as origin or vice versa.&nbsp;The clone operation will pull a copy of the most recent version of the codebase from Github along with the entire history of its changesets, and place it all in a child directory of your current directory named "gamma".
 
 bc. git clone git@github.com:psu-stewardship/gamma.git
 
@@ -24,15 +24,15 @@ To add an entire directory, e.g. tests/, use:
 
 bc. git add tests
 
-The add subcommand lets you stage the changes you want to commit; it does not yet commit your changes. To commit the changes to files you've added or staged \-\- to the git "index" or staging area \-\- use the commit subcommand. The distinction between adding and committing allows you to make more granular commits.
+The add subcommand lets you stage the changes you want to commit; it does not yet commit your changes. To commit the changes to files you've added or staged -- to the git "index" or staging area -- use the commit subcommand. The distinction between adding and committing allows you to make more granular commits.
 
 bc. git commit -m "adds a module that does stuff, and adds a suite of unit tests for making sure the stuff module does the appropriate stuff. fixes #678"
 
-The commit subcommand creates a new changeset based on what's in the staging area, and empties out the staging area. The \-m flag attaches a message to the commit, and you should attach a meaningful message to *every* commit that you make. 
+The commit subcommand creates a new changeset based on what's in the staging area, and empties out the staging area. The -m flag attaches a message to the commit, and you should attach a meaningful message to *every* commit that you make. 
 
 Additionally, *every* commit should reference or close a bug or feature request in "our Redmine installation":https://scm.dlt.psu.edu/, and to take advantage of the hooks that tie Redmine and git together, you should end (or begin) every commit message with either "refs #TICKETNUM" or "fixes #TICKETNUM", the former for a commit that is being done towards a ticket and the latter for a commit that completes the work being done for a ticket.
 
-You've committed your changes to your local git repo but you haven't yet published, or "pushed," your changes back to the sandbox2 repository. No one but you has access to your changes at the moment. Before you push, it's worth making sure \-\- but is not required \-\- that your local repo has the latest commits from origin.
+You've committed your changes to your local git repo but you haven't yet published, or "pushed," your changes back to the sandbox2 repository. No one but you has access to your changes at the moment. Before you push, it's worth making sure -- but is not required -- that your local repo has the latest commits from origin.
 
 bc. git pull origin master
 
@@ -105,7 +105,7 @@ It's worth reiterating that origin is shorthand for the URL pointing at Github, 
 
 h1. Configuration
 
-If you find that files not relevant to the Gamma codebase \-\- perhaps auto-save files or other files used by text editors or IDEs for metadata \-\- keep getting picked up by git, you can add a regex to exclude them in the .gitignore file in the root of the Gamma repository.
+If you find that files not relevant to the Gamma codebase -- perhaps auto-save files or other files used by text editors or IDEs for metadata -- keep getting picked up by git, you can add a regex to exclude them in the .gitignore file in the root of the Gamma repository.
 
 You can tweak a file called .gitconfig in your home directory to set up some conveniences. &nbsp;Here's an example (and those of you on Windows and OSX will likely need to consult Google for modifications). Y
 
