@@ -1,5 +1,3 @@
-Authority Control for RDF Vocabularies in Hydra
------------------------------------------------
  * Harvest vocabularies (& map in appropriately)
  * Associate vocabularies with terms
  * Provide lookups from label to URI
