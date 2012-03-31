@@ -1,5 +1,6 @@
 # Documentation
 * [[Authority control for RDF vocabularies in Hydra]]
+* [[Cleaning up Hydra-Jetty]]
 
 # Version Control
 * [[Git basics]]
