@@ -3,7 +3,7 @@
 
 # Version Control
 * [[Git basics]]
-* [[Git branch workflow for Gamma]]
+* [[Git branch workflow]]
 
 # Sprint Notes
 * [[Goals for Monday]]
