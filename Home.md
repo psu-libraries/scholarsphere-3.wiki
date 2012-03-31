@@ -5,7 +5,7 @@
 * [[Git basics]]
 * [[Git branch workflow]]
 
-# Sprint Notes
+# Notes from January MediaShelf sprint
 * [[Goals for Monday]]
 * [[Goals for Tuesday]]
 * [[Goals for Wednesday]]
