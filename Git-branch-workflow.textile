@@ -38,6 +38,7 @@ user@host:~/workspace/gamma (master)$ git merge SCM-558
 h2. Run tests (if they pass) push to github
 
 <pre>
+user@host:~/workspace/gamma (master)$ rspec
 user@host:~/workspace/gamma (master)$ cucumber
 user@host:~/workspace/gamma (maser)$ git push github master
 </pre>
