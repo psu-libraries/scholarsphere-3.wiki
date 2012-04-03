@@ -6,7 +6,6 @@ user@host:~/workspace/gamma/jetty$ cd ..
 user@host:~/workspace/gamma$ rake jetty:stop
 user@host:~/workspace/gamma$ rake jetty:config
 user@host:~/workspace/gamma$ rake jetty:start
-user@host:~/workspace/gamma$ restart rails server
 </pre>
 
-
+restart rails server
