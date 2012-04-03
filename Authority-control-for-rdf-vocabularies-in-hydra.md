@@ -4,4 +4,10 @@
  * Search via label -- Model(s) in Gamma
  * Hook search to JSON endpoint for UI integration -- Route/Controller/Model(s) in Gamma
 
- 
+Vocabularies to harvest
+-----------------------
+ * Subject: DBpedia, LCSH
+ * Coverage (geographic): Geonames
+ * Language: Lexvo
+ * Type/Genre: LC Genre/Form terms
+ * Creator: LC Name Authority File
