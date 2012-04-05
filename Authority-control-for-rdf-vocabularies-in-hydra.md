@@ -1,6 +1,6 @@
 TODOs
 -----------------------
- * Only one authority per term (for now)
+ * <strike>Only one authority per term (for now)</strike>
  * Harvest LCSH
  * Cut fixtures for deployment & subset for testing
  * Specs
