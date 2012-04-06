@@ -2,7 +2,7 @@ TODOs
 -----------------------
  * <strike>Only one authority per term (for now)</strike>
  * <strike>Harvest LCSH</strike>
- * Cut fixtures for deployment & subset for testing
+ * <strike>Cut fixtures for deployment & subset for testing</strike>
  * Specs
  * Rebase/merge w/ master
 
