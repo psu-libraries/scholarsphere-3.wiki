@@ -13,34 +13,36 @@ This creates a feature branch and switches you to it.
 
 h2. Write some code
 
-Make changes to your code, add them, and commit them like usual. 
+Make changes to your code, add them, and commit them like usual.  Keep doing this until your code satisfies the ticket, or feature, you're working on, and all of your tests pass.
 
 h2. Catch up with master
 
-Occasionally, say once daily, you will want to rebase on top of master to make sure your branch does not fall too far behind. Rebase will pull all the stuff from github/master into my branch SCM-558.
+When you're done working on your ticket and ready to push your changes, it's time to rebase. Git's rebase will pull all code from github/master into my branch SCM-558.
 
 <pre>
-user@host:~/workspace/gamma (SCM-558)$ git fetch github
-user@host:~/workspace/gamma (SCM-558)$ git rebase github/master
+user@host:~/workspace/gamma (SCM-558)$ git checkout master
+user@host:~/workspace/gamma (master)$ git pull
+user@host:~/workspace/gamma (master)$ git checkout SCM-558
+user@host:~/workspace/gamma (SCM-558)$ git rebase master
 </pre>
 
-
 At this point we have merged the changes in the master branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the master.
+
+After the rebase, ensure all of your tests are still passing. If not, write code and commit until they do, and then merge.
 
 h2. Merge the branch 
 
 <pre>
 user@host:~/workspace/gamma (SCM-558)$ git checkout master
-user@host:~/workspace/gamma (master)$ git pull github master
 user@host:~/workspace/gamma (master)$ git merge SCM-558
 </pre>
 
-h2. Run tests (if they pass) push to github
+h2. Run tests, and if they pass, push to github
 
 <pre>
 user@host:~/workspace/gamma (master)$ rspec
 user@host:~/workspace/gamma (master)$ cucumber
-user@host:~/workspace/gamma (maser)$ git push github master
+user@host:~/workspace/gamma (master)$ git push github master
 </pre>
 
 h2. Delete the feature branch
