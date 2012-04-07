@@ -4,7 +4,7 @@ TODOs
  * <strike>Harvest LCSH</strike>
  * <strike>Cut fixtures for deployment & subset for testing</strike>
  * <strike>Specs</strike>
- * Rebase/merge w/ master
+ * <strike>Rebase/merge w/ master</strike>
 
 Components
 -----------------------
