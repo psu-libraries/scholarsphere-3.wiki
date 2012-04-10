@@ -10,6 +10,9 @@
 * [[Git basics]]
 * [[Git branch workflow]]
 
+## Architectural Diagrams
+* [[High-level system architecture]]
+
 ## Sprint Notes
 * [[Notes from Spring 2012 MediaShelf sprint]]
 * [[Notes from Winter 2012 MediaShelf sprint]]
