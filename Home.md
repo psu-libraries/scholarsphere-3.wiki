@@ -9,7 +9,7 @@
 * [[Git basics]]
 * [[Git branch workflow]]
 
-## Architectural Diagrams
+## Architectural Diagrams & Docs
 * [[High-level system architecture]]
 * [[Information package flow]]
 * [[Object structure]]
