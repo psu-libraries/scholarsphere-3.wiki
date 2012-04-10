@@ -1,0 +1,1 @@
+![high-level system architecture for Gamma](http://dl.dropbox.com/u/2723527/ArchitectureGamma.png)
