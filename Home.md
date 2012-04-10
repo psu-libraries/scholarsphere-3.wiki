@@ -1,7 +1,7 @@
 # Gamma Documentation
 
 ## Gamma Dev
-* [README](https://github.com/psu-stewardship/gamma/blob/master/README.md)
+* [Project basics and installation instructions](https://github.com/psu-stewardship/gamma/blob/master/README.md)
 * [[Authority control for RDF vocabularies in Hydra]]
 * [[Cleaning up Hydra-Jetty]]
 
