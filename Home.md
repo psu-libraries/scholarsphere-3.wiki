@@ -12,6 +12,9 @@
 
 ## Architectural Diagrams
 * [[High-level system architecture]]
+* [[Information package flow]]
+* [[Fedora object structure]]
+* [[Hydra components at 30K feet]]
 
 ## Sprint Notes
 * [[Notes from Spring 2012 MediaShelf sprint]]
