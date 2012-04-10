@@ -11,5 +11,8 @@
 ## Architectural Diagrams
 * [[High-level system architecture]]
 * [[Information package flow]]
-* [[Fedora object structure]]
+* [[Object structure]]
+* [[Object metadata]]
+* [[Object relationships]]
+* [[Local authority control]]
 * [[Hydra components at 30K feet]]
