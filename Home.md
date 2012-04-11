@@ -4,6 +4,7 @@
 * [Project basics and installation instructions](https://github.com/psu-stewardship/gamma/blob/master/README.md)
 * [[Authority control for RDF vocabularies in Hydra]]
 * [[Cleaning up Hydra-Jetty]]
+* [[Switching RDBMSes]]
 
 ## Version Control
 * [[Git basics]]
