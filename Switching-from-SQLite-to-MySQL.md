@@ -6,6 +6,6 @@
 1. Create the database: `rake db:create`, then `RAILS_ENV=test rake db:create`
 1. Migrate the database: `rake db:migrate`, then `RAILS_ENV=test rake db:migrate`
 1. (OPTIONAL) Load the data you dumped earlier: `rake db:data:load`
-1. (OPTIONAL) If you run 'rake:db:data:load' you must run git checkout db/data.yml
+1. (OPTIONAL) If you run 'rake:db:data:load' you must run `git checkout db/data.yml`
 
 
