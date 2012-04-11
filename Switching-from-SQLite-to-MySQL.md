@@ -1,0 +1,9 @@
+1. (OPTIONAL) If you care about the data in your DB, dump it: `rake db:data:dump`
+1. Edit `config/database.yml` to point at MySQL instead of SQLite
+1. Create a user account for the app in MySQL
+1. Grant this account privileges to app_development, app_test, and app_production
+1. Create the database: `rake db:create`, then `RAILS_ENV=test rake db:create`
+1. Migrate the database: `rake db:migrate`, then `RAILS_ENV=test rake db:migrate`
+1. (OPTIONAL) Load the data you dumped earlier: `rake db:data:load`
+
+
