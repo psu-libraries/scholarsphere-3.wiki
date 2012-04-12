@@ -6,3 +6,5 @@
 * [Rubydora](http://hudson.projecthydra.org/job/rubydora/Documentation/)
 * [Solrizer](http://hudson.projecthydra.org/job/solrizer/Documentation/)
 * [Solrizer-Fedora](http://hudson.projecthydra.org/job/solrizer-fedora/Documentation/)
+* Ruby docs
+* Rails API docs
