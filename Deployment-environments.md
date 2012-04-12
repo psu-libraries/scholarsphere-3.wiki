@@ -1,0 +1,1 @@
+Take picture of whiteboard in E-20 Paterno and work from there.
