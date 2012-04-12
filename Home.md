@@ -5,6 +5,7 @@
 * [[Authority control for RDF vocabularies in Hydra]]
 * [[Cleaning up Hydra-Jetty]]
 * [[Switching from SQLite to MySQL]]
+* [[Common Ruby patterns]]
 
 ## Version Control
 * [[Git basics]]
