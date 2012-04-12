@@ -1,0 +1,1 @@
+Include (or link to) some common Ruby patterns for devs that are new to Ruby so that they may See The Light of the glory and beauty of Ruby.
