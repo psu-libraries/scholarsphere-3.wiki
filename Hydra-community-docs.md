@@ -10,3 +10,5 @@
 * [Blacklight docs](https://github.com/projectblacklight/blacklight/wiki)
 * [Fedora docs](https://wiki.duraspace.org/display/FEDORA35/Fedora+3.5+Documentation)
 * [Solr docs](http://wiki.apache.org/solr/FrontPage)
+* Ruby docs
+* Rails docs
