@@ -10,7 +10,7 @@ user@host:~/workspace/gamma$ rake jetty:config
 user@host:~/workspace/gamma$ rake jetty:start
 </pre>
 
-##restart rails server
+## Restart Rails HTTP server
 <pre>
 user@host:~/workspace/gamma$ rails server
 </pre>
