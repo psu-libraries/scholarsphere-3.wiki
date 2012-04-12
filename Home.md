@@ -6,6 +6,7 @@
 * [[Cleaning up Hydra-Jetty]]
 * [[Switching from SQLite to MySQL]]
 * [[Common Ruby patterns]]
+* [[Versions of software we run]]
 
 ## Version Control
 * [[Git basics]]
