@@ -7,5 +7,5 @@ h1. Goals for Wednesday
 * Replace DC/XML w/ DC/RDF/NT
 * Hook up FITS
 * Create some fixtures
-* Gamma app functional in dev environments
+* ScholarSphere app functional in dev environments
 * gamma-ci running Jenkins, pulling code, running tests

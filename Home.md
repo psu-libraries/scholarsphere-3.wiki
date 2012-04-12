@@ -1,7 +1,7 @@
-# Gamma Documentation
+# ScholarSphere Documentation
 
-## Gamma Dev
-* [Project basics and installation instructions](https://github.com/psu-stewardship/gamma/blob/master/README.md)
+## ScholarSphere Dev
+* [Project basics and installation instructions](https://github.com/psu-stewardship/scholarsphere/blob/master/README.md)
 * [[Authority control for RDF vocabularies in Hydra]]
 * [[Cleaning up Hydra-Jetty]]
 * [[Switching from SQLite to MySQL]]

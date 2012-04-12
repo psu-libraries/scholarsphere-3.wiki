@@ -1,14 +1,14 @@
-Git is a powerful tool for distributed version control, which we are using for Gamma. Here are some notes to help lessen the learning curve.
+Git is a powerful tool for distributed version control, which we are using for ScholarSphere. Here are some notes to help lessen the learning curve.
 
 h1. First things first
 
-The code for Gamma lives on "Github":https://github.com/psu-stewardship/gamma. To get started, either "login to Github":https://github.com/login or "create your (free) Github account":https://github.com/signup/free. Once you've done that, talk to Mike or Dan about giving your Github account access to the psu-stewardship team and the Gamma repository.
+The code for ScholarSphere lives on "Github":https://github.com/psu-stewardship/scholarsphere. To get started, either "login to Github":https://github.com/login or "create your (free) Github account":https://github.com/signup/free. Once you've done that, talk to Mike or Dan about giving your Github account access to the psu-stewardship team and the ScholarSphere repository.
 
 h1. Basic flow
 
-Next, clone the Gamma repository -- the repositories that you clone in git tend to be known as "origin," so our documentation here may refer to github as origin or vice versa.&nbsp;The clone operation will pull a copy of the most recent version of the codebase from Github along with the entire history of its changesets, and place it all in a child directory of your current directory named "gamma".
+Next, clone the ScholarSphere repository -- the repositories that you clone in git tend to be known as "origin," so our documentation here may refer to github as origin or vice versa.&nbsp;The clone operation will pull a copy of the most recent version of the codebase from Github along with the entire history of its changesets, and place it all in a child directory of your current directory named "scholarsphere".
 
-bc. git clone git@github.com:psu-stewardship/gamma.git
+bc. git clone git@github.com:psu-stewardship/scholarsphere.git
 
 Now that you've got a copy of the code, you can start making modifications to it. It's worth noting that git keeps track of where you pull code from, so when you want to commit changes back, you won't need to give it the URL again.
 
@@ -36,7 +36,7 @@ You've committed your changes to your local git repo but you haven't yet publish
 
 bc. git pull origin master
 
-A pull fetches changes from the master branch of the origin repository (on Github) and merges them into your repository. This brings your local repository in sync with everyone else's Gamma code on Github. Now you're ready to push your commits up to Github, making them visible on our Redmine installation and available to the rest of the development team.
+A pull fetches changes from the master branch of the origin repository (on Github) and merges them into your repository. This brings your local repository in sync with everyone else's ScholarSphere code on Github. Now you're ready to push your commits up to Github, making them visible on our Redmine installation and available to the rest of the development team.
 
 bc. git push origin master
 
@@ -105,7 +105,7 @@ It's worth reiterating that origin is shorthand for the URL pointing at Github, 
 
 h1. Configuration
 
-If you find that files not relevant to the Gamma codebase -- perhaps auto-save files or other files used by text editors or IDEs for metadata -- keep getting picked up by git, you can add a regex to exclude them in the .gitignore file in the root of the Gamma repository.
+If you find that files not relevant to the ScholarSphere codebase -- perhaps auto-save files or other files used by text editors or IDEs for metadata -- keep getting picked up by git, you can add a regex to exclude them in the .gitignore file in the root of the ScholarSphere repository.
 
 You can tweak a file called .gitconfig in your home directory to set up some conveniences. &nbsp;Here's an example (and those of you on Windows and OSX will likely need to consult Google for modifications). Y
 

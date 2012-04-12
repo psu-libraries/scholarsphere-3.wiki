@@ -8,7 +8,7 @@ h1. Goals for Tuesday
 * Define object model
 ** Define initial descMetadata datastream using RDF vocabs
 * Create some fixtures
-* Gamma app functional in dev environments
+* ScholarSphere app functional in dev environments
 * gamma-ci running Jenkins, pulling code, running tests
 
 h1. Notes

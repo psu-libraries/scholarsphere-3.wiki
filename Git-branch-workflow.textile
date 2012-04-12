@@ -1,12 +1,12 @@
-h1. Git branch workflow for Gamma
+h1. Git branch workflow for ScholarSphere
 
 This document was inspired by the "Hydra Git workflow":https://github.com/projecthydra/hydra-head/wiki/Git-Workflow.
 
 h2. Create a branch
 
 <pre>
-user@host:~/workspace/gamma (master)$ git checkout -b SCM-558
-user@host:~/workspace/gamma (SCM-558)$ 
+user@host:~/workspace/scholarsphere (master)$ git checkout -b SCM-558
+user@host:~/workspace/scholarsphere (SCM-558)$ 
 </pre>
 
 This creates a feature branch and switches you to it.
@@ -20,10 +20,10 @@ h2. Catch up with master
 When you're done working on your ticket and ready to push your changes, it's time to rebase. Git's rebase will pull all code from github/master into my branch SCM-558.
 
 <pre>
-user@host:~/workspace/gamma (SCM-558)$ git checkout master
-user@host:~/workspace/gamma (master)$ git pull
-user@host:~/workspace/gamma (master)$ git checkout SCM-558
-user@host:~/workspace/gamma (SCM-558)$ git rebase master
+user@host:~/workspace/scholarsphere (SCM-558)$ git checkout master
+user@host:~/workspace/scholarsphere (master)$ git pull
+user@host:~/workspace/scholarsphere (master)$ git checkout SCM-558
+user@host:~/workspace/scholarsphere (SCM-558)$ git rebase master
 </pre>
 
 At this point we have merged the changes in the master branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the master.
@@ -33,20 +33,20 @@ After the rebase, ensure all of your tests are still passing. If not, write code
 h2. Merge the branch 
 
 <pre>
-user@host:~/workspace/gamma (SCM-558)$ git checkout master
-user@host:~/workspace/gamma (master)$ git merge SCM-558
+user@host:~/workspace/scholarsphere (SCM-558)$ git checkout master
+user@host:~/workspace/scholarsphere (master)$ git merge SCM-558
 </pre>
 
 h2. Run tests, and if they pass, push to github
 
 <pre>
-user@host:~/workspace/gamma (master)$ rspec
-user@host:~/workspace/gamma (master)$ cucumber
-user@host:~/workspace/gamma (master)$ git push github master
+user@host:~/workspace/scholarsphere (master)$ rspec
+user@host:~/workspace/scholarsphere (master)$ cucumber
+user@host:~/workspace/scholarsphere (master)$ git push github master
 </pre>
 
 h2. Delete the feature branch
 
 <pre>
-user@host:~/workspace/gamma (SCM-558)$ git branch -d SCM-558
+user@host:~/workspace/scholarsphere (SCM-558)$ git branch -d SCM-558
 </pre>
