@@ -1,4 +1,4 @@
-There will help you See The Light of the glory and beauty of Ruby.
+This will help you See The Light of the glory and beauty of Ruby.
 
 * [Ruby style guide](https://github.com/styleguide/ruby) (naming & formatting conventions)
 
