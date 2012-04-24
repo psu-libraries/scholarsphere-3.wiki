@@ -7,6 +7,7 @@
 * [[Switching from SQLite to MySQL]]
 * [[Common Ruby patterns]]
 * [[Versions of software we run]]
+* [[Async upload workflow]]
 
 ## Version Control
 * [[Git basics]]
