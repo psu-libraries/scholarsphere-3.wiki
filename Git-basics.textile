@@ -10,6 +10,10 @@ Next, clone the ScholarSphere repository -- the repositories that you clone in g
 
 bc. git clone git@github.com:psu-stewardship/scholarsphere.git
 
+Next setup a remote to he redmine sandbox. (Yes this is supposed to be gamma, which was the original name of the project)
+
+bc. git remote add sandbox ssh://sandbox2.dlt.psu.edu/var/git/gamma.git
+
 Now that you've got a copy of the code, you can start making modifications to it. It's worth noting that git keeps track of where you pull code from, so when you want to commit changes back, you won't need to give it the URL again.
 
 Once you've made some modifications to the codebase, you can select which changes you want to commit and which are not yet ready. First, take a look at what changes you've made.
@@ -39,6 +43,10 @@ bc. git pull origin master
 A pull fetches changes from the master branch of the origin repository (on Github) and merges them into your repository. This brings your local repository in sync with everyone else's ScholarSphere code on Github. Now you're ready to push your commits up to Github, making them visible on our Redmine installation and available to the rest of the development team.
 
 bc. git push origin master
+
+Push your commits to redmine.
+
+bc. git push sandbox master
 
 And now you can go back and write more code, rinse, and repeat.
 
