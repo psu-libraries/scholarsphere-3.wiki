@@ -13,7 +13,9 @@
 * User adds metadata to the batch and when done clicks "Save"
 * The BC.update method kicks off a Batch Describe job which is delayed
 * User is redirected to their dashboard, and is notified that their new files and metadata will be available soon
-   
+
+_(cac comment-- I wonder if we want the user to wait for the upload to be complete before forwarding)_
+
 ## Ingest Job
 * Ingest job does the following asynchronously:
     * Instantiates a GF
@@ -21,6 +23,9 @@
     * Applies depositor metadata
     * Saves the GF, which triggers FITS, to_solr, batch part addition, and Fedora ingest
     * See [DJ Hooks](https://github.com/collectiveidea/delayed_job/blob/master/README.textile)
+
+_(cac comment-- If we add a call to Batch Describe at the end of each job we should not need to pole using the count 
+compare and add another variable to BatchStatus to show the status of the Describe Job completion.  Would not recommend this if we decide the user should wait...)_
 
 ## Batch Describe Job
 * Batch Describe job does the following asynchronously
