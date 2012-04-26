@@ -9,7 +9,7 @@
 * auditing
 * final UI enhancements ([#SCM-616](https://scm.dlt.psu.edu/issues/616))
 * user page for a profile and public files
-* zip file mixin (batch file expansion) ([#SCM-570](https://scm.dlt.psu.edu/issues/570)
+* zip file mixin (batch file expansion) ([#SCM-570](https://scm.dlt.psu.edu/issues/570))
 * RSS/Atom ([#SCM-699](https://scm.dlt.psu.edu/issues/699))
 * authentication ([#SCM-556](https://scm.dlt.psu.edu/issues/556))
 * authorization with UMGs and LDAP
