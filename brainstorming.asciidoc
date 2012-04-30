@@ -19,7 +19,6 @@
 * stats on a persons files (num objects, size)
 * upload ui to have drag and drop and folder upload
 
-***
 
 Operations is your friend...
 
