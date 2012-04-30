@@ -1,12 +1,9 @@
-
-#Brainstorming
+# Brainstorming
 
 ## Development
 
 * performance testing and enhancement ([#SCM-643](https://scm.dlt.psu.edu/issues/643))
 * selective code review
-* Solr tuning and configuration ([#SCM-642](https://scm.dlt.psu.edu/issues/642))
-* Fedora tuning and configuration ([#SCM-593](https://scm.dlt.psu.edu/issues/593), [#SCM-641](https://scm.dlt.psu.edu/issues/641))
 * modeling of aggregate relationships on the back end
 * upload workflow support
 * evaluation of test coverage, including spec and features
@@ -26,28 +23,30 @@
 
 ## _Operations is your friend..._
 
+* Solr tuning and configuration ([#SCM-642](https://scm.dlt.psu.edu/issues/642))
+* Fedora tuning and configuration ([#SCM-593](https://scm.dlt.psu.edu/issues/593), [#SCM-641](https://scm.dlt.psu.edu/issues/641))
 * What namespaces and pids need to be changed in fedora?
 * Has anyone made a fully BC system?
-** load balanced HHs?
-** fedora failover?
-** solr failover?
+    * load balanced HHs?
+    * fedora failover?
+    * solr failover?
 * Any tweaks to improve performance for tomcat?
-** fedora?
-** solr?
+    * fedora?
+    * solr?
 * can two heads simultaneous write to mysql?
-** fedora?
-** solr?
+    * fedora?
+    * solr?
 * Which is suggested database for HH?* 
-** fedora?
+    * fedora?
 * How to change the backend storage for fedora?
-** solr?
+    * solr?
 * What is best fedora backend storage option? (akubra, etc)
 * What security considerations for fedora?
-** solr?
+    * solr?
 * What files to secure in HH?
 * What are the best methods/tests to monitor HH in nagios?
-** fedora?
-** solr?
+    * fedora?
+    * solr?
 * How to recover from a failed solr?
 * How to recover from a failed fedora?
 * Best log settings for fedora?
@@ -61,4 +60,3 @@
 * Are all input variables validated before using?
 * Can all warning messages, failures, and bomb outs not be displayed on the screen (in production)?
 
-***
