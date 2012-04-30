@@ -1,4 +1,4 @@
-# Development
+## Development
 
 * performance testing and enhancement ([#SCM-643](https://scm.dlt.psu.edu/issues/643))
 * selective code review
@@ -21,7 +21,7 @@
 * stats on a persons files (num objects, size)
 * upload ui to have drag and drop and folder upload
 
-# _Operations is your friend..._
+## _Operations is your friend..._
 
 * What namespaces and pids need to be changed in fedora?
 * Has anyone made a fully BC system?
@@ -50,7 +50,7 @@
 * Best log settings for fedora?
 * Best log settings for solr?
 
-# _Random security Q_
+## _Random security Q_
 
 * How to lock out all but admins (in maintenance mode)?
 * how to do clamav? (scan on ingest)
