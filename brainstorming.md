@@ -7,7 +7,7 @@
 * modeling of aggregate relationships on the back end
 * upload workflow support
 * evaluation of test coverage, including spec and features
-* asyncronous job creation for auditing and upload ([#SCM-662](https://scm.dlt.psu.edu/issues/662))
+* asynchronous job creation for auditing and upload ([#SCM-662](https://scm.dlt.psu.edu/issues/662))
 * auditing
 * final UI enhancements ([#SCM-616](https://scm.dlt.psu.edu/issues/616))
 * user page for a profile and public files
