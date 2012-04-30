@@ -20,7 +20,7 @@
 * upload ui to have drag and drop and folder upload
 
 
-Operations is your friend...
+_Operations is your friend..._
 
 * What namespaces and pids need to be changed in fedora?
 * Has anyone made a fully BC system?
@@ -49,7 +49,7 @@ Operations is your friend...
 * Best log settings for fedora?
 * Best log settings for solr?
 
-Random security Q:
+_Random security Q_
 
 * How to lock out all but admins?
 * how to do clamav? (scan on ingest)
