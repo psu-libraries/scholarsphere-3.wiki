@@ -18,3 +18,39 @@
 * usage stats
 * stats on a persons files (num objects, size)
 * upload ui to have drag and drop and folder upload
+
+***
+** Operations is your friend... **
+* What namespaces and pids need to be changed in fedora?
+* Has anyone made a fully BC system?
+** load balanced HHs?
+** fedora failover?
+** solar failover?
+* Any tweaks to improve performance for tomcat?
+** fedora?
+** solr?
+* can two heads simultaneous write to mysql?
+** fedora?
+** solr?
+* Which is suggested database for HH?* 
+** fedora?
+* How to change the backend storage for fedora?
+** solr?
+* What is best fedora backend storage option? (akubra, etc)
+* What security considerations for fedora?
+** solr?
+
+* What files to secure in HH?
+* What are the best methods/tests to monitor HH in nagios?
+** fedora?
+** solr?
+* How to recover from a failed solr?
+* How to recover from a failed fedora?
+* Best log settings for fedora?
+* Best log settings for solr?
+
+**Random security Q:**
+* How to lock out all but admins?
+* how to do clamav? (scan on ingest)
+* how to do pii? (scan fedora FS)
+***
