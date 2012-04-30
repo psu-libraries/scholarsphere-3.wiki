@@ -51,7 +51,7 @@ _Operations is your friend..._
 
 _Random security Q_
 
-* How to lock out all but admins?
+* How to lock out all but admins (in maintenance mode)?
 * how to do clamav? (scan on ingest)
 * how to do pii? (scan fedora FS)
 * Are all input variables validated before using?
