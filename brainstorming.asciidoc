@@ -54,4 +54,7 @@ _Random security Q_
 * How to lock out all but admins?
 * how to do clamav? (scan on ingest)
 * how to do pii? (scan fedora FS)
+* Are all input variables validated before using?
+* Can all warning messages, failures, and bomb outs not be displayed on the screen (in production)?
+
 ***
