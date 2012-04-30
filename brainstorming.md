@@ -15,7 +15,6 @@
 * RSS/Atom ([#SCM-699](https://scm.dlt.psu.edu/issues/699))
 * authentication ([#SCM-556](https://scm.dlt.psu.edu/issues/556))
 * authorization with UMGs and LDAP
-* rails security and code in github - what files do we need to worry about pushing up there
 * versioning
 * usage stats
 * stats on a persons files (num objects, size)
@@ -59,4 +58,5 @@
 * how to do pii? (scan fedora FS)
 * Are all input variables validated before using?
 * Can all warning messages, failures, and bomb outs not be displayed on the screen (in production)?
+* rails security and code in github - what files do we need to worry about pushing up there
 
