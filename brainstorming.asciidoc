@@ -20,7 +20,9 @@
 * upload ui to have drag and drop and folder upload
 
 ***
-** Operations is your friend... **
+
+Operations is your friend...
+
 * What namespaces and pids need to be changed in fedora?
 * Has anyone made a fully BC system?
 ** load balanced HHs?
@@ -39,7 +41,6 @@
 * What is best fedora backend storage option? (akubra, etc)
 * What security considerations for fedora?
 ** solr?
-
 * What files to secure in HH?
 * What are the best methods/tests to monitor HH in nagios?
 ** fedora?
@@ -49,7 +50,8 @@
 * Best log settings for fedora?
 * Best log settings for solr?
 
-**Random security Q:**
+Random security Q:
+
 * How to lock out all but admins?
 * how to do clamav? (scan on ingest)
 * how to do pii? (scan fedora FS)
