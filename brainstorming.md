@@ -1,7 +1,7 @@
 * performance testing and enhancement ([#SCM-643](https://scm.dlt.psu.edu/issues/643))
 * selective code review
 * Solr tuning and configuration ([#SCM-642](https://scm.dlt.psu.edu/issues/642))
-* Fedora tuning and configuration ([#SCM-593](https://scm.dlt.psu.edu/issues/593), [#SCM-641](https://scm.dlt.psu.edu/issues/641))
+* Fedora tuning and configuration [#SCM-593](https://scm.dlt.psu.edu/issues/593), [#SCM-641](https://scm.dlt.psu.edu/issues/641))
 * modeling of aggregate relationships on the back end
 * upload workflow support
 * evaluation of test coverage, including spec and features
