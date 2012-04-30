@@ -3,22 +3,24 @@
 ## Development
 
 * performance testing and enhancement ([#SCM-643](https://scm.dlt.psu.edu/issues/643))
-* selective code review
-* modeling of aggregate relationships on the back end
-* upload workflow support
-* evaluation of test coverage, including spec and features
-* asynchronous job creation for auditing and upload ([#SCM-662](https://scm.dlt.psu.edu/issues/662))
+* versioning
 * auditing
-* final UI enhancements ([#SCM-616](https://scm.dlt.psu.edu/issues/616))
-* user page for a profile and public files
-* zip file mixin (batch file expansion) ([#SCM-570](https://scm.dlt.psu.edu/issues/570))
-* RSS/Atom ([#SCM-699](https://scm.dlt.psu.edu/issues/699))
+* usage stats - how to interact with google analytics
+* display media content (image/audio/video)
+* selective code review
+    * evaluation of test coverage, including spec and features
 * authentication ([#SCM-556](https://scm.dlt.psu.edu/issues/556))
 * authorization with UMGs and LDAP
-* versioning
-* usage stats
-* stats on a persons files (num objects, size)
-* upload ui to have drag and drop and folder upload
+* more vocabularies for ingest
+
+* RSS/Atom ([#SCM-699](https://scm.dlt.psu.edu/issues/699))
+* modeling of aggregate relationships on the back end
+* zip file mixin (batch file expansion) ([#SCM-570](https://scm.dlt.psu.edu/issues/570))
+* upload workflow support
+* asynchronous job creation for auditing and upload ([#SCM-662](https://scm.dlt.psu.edu/issues/662))
+* final UI enhancements ([#SCM-616](https://scm.dlt.psu.edu/issues/616))
+* user page for a profile and public files
+* stats on a persons files (num objects, size, num images, num videos, num audio)
 
 ## _Operations is your friend..._
 
@@ -59,4 +61,3 @@
 * Are all input variables validated before using?
 * Can all warning messages, failures, and bomb outs not be displayed on the screen (in production)?
 * rails security and code in github - what files do we need to worry about pushing up there
-
