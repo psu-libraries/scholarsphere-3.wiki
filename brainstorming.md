@@ -13,6 +13,8 @@
 * authorization with UMGs and LDAP
 * more vocabularies for ingest
 
+***
+
 * RSS/Atom ([#SCM-699](https://scm.dlt.psu.edu/issues/699))
 * modeling of aggregate relationships on the back end
 * zip file mixin (batch file expansion) ([#SCM-570](https://scm.dlt.psu.edu/issues/570))
