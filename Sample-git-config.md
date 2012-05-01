@@ -40,7 +40,7 @@
         co = checkout
         stat = status
         merge = mergetool
-        hist = log --pretty=format:\"%h %ad | %s%d [%an]\" --graph --date=short
+        hist = log --pretty=format:"%h %ad | %s%d [%an]" --graph --date=short
         type = cat-file -t
         dump = cat-file -p
         remotes = remote -v
