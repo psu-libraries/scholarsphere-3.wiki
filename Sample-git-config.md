@@ -1,4 +1,4 @@
-`
+```
 [user]
         name = Michael J. Giarlo
         email = leftwing@alumni.rutgers.edu
@@ -49,4 +49,4 @@
 [branch "master"]
         remote = origin
         merge = refs/heads/master
-`
+```
