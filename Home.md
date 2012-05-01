@@ -12,6 +12,7 @@
 ## Version Control
 * [[Git basics]]
 * [[Git branch workflow]]
+* [[Sample git config]]
 
 ## Architectural Diagrams & Docs
 * [[High-level system architecture]]
