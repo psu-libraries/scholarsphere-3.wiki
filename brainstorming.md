@@ -26,10 +26,13 @@
 
 ## _Operations is your friend..._
 
+* installing scholarshpere-jetty
+   * best method?
+   * how to convert solr 1.4.1 configs to 3.5. any gotchas?
 * Solr tuning and configuration ([#SCM-642](https://scm.dlt.psu.edu/issues/642))
 * Fedora tuning and configuration ([#SCM-593](https://scm.dlt.psu.edu/issues/593), [#SCM-641](https://scm.dlt.psu.edu/issues/641))
 * What namespaces and pids need to be changed in fedora?
-* Has anyone made a fully BC system?
+* Has anyone made a fully BC/DR (business continuity/disaster recovery) system?
     * load balanced HHs?
     * fedora failover?
     * solr failover?
