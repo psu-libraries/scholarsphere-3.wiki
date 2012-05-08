@@ -18,8 +18,8 @@ Notable features
 * Characterization populates descriptive metadata
 * Display full range of characterization data on obj view page
 
-* LDAP lookups for users and UMGs
-* Sharing with users and UMGs from LDAP [__in progress__]
+* LDAP lookups for users and UMGs (on the back-end)
+* Sharing with users and UMGs in the UI [__in progress__]
 
 * Display media content inline (images, vids, audio) [__in progress__]
 * Generate and display thumbnails/type icons [__in progress__]
