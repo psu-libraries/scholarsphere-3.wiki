@@ -8,6 +8,7 @@
 * [[Common Ruby patterns]]
 * [[Versions of software we run]]
 * [[Async upload workflow]]
+* [[Add Remove Facets]]
 
 ## Version Control
 * [[Git basics]]
