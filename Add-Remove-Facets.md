@@ -19,3 +19,4 @@ map.subject(:in => RDF::DC) do |index|
 end
 `
 
+3. Restart the rails server.
