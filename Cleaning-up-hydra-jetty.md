@@ -10,6 +10,17 @@ user@host:~/workspace/scholarsphere$ rake jetty:config
 user@host:~/workspace/scholarsphere$ rake jetty:start
 </pre>
 
+## (Optional) Reset your Rails DB data
+This assumes you want to wipe out all the Rails instance data in the RDBMS, and assumes you're working in the dev and test environments.  Tweak as necessary.
+<pre>
+user@host:~/workspace/scholarsphere$ rake db:drop
+user@host:~/workspace/scholarsphere$ rake db:create
+user@host:~/workspace/scholarsphere$ rake db:migrate
+user@host:~/workspace/scholarsphere$ RAILS_ENV=test rake db:drop
+user@host:~/workspace/scholarsphere$ RAILS_ENV=test rake db:create
+user@host:~/workspace/scholarsphere$ RAILS_ENV=test rake db:migrate
+</pre>
+
 ## Restart Rails HTTP server
 <pre>
 user@host:~/workspace/scholarsphere$ rails server
