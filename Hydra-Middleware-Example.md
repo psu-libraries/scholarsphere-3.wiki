@@ -1,10 +1,10 @@
 Rack middleware is a way to filter a request and response coming into your application.  This can beuseful to see what request are completeing or not completing within a timely manner.
 
-Here is a presentation about middleware: http://railscasts.com/episodes/151-rack-middleware
+Here is a presentation about middleware from rack to give you an idea about what it can beused for: http://railscasts.com/episodes/151-rack-middleware
 
-This example was adapted from here: http://rubyforge.org/pipermail/mongrel-unicorn/2011-December.txt
+The example below was adapted from here: http://rubyforge.org/pipermail/mongrel-unicorn/2011-December.txt
 
-To run with middleware you need to complete two step: 
+To run Hydra with middleware you need to complete two steps: 
 1.  Create a middleware class
 2.  Register the class as middleware
 
@@ -37,3 +37,5 @@ Add a line to the application.rb to define your middleware class for use.
    class Application < Rails::Application
     config.middleware.use 'LogBeforeTimeout'
 ```
+
+You can test your registration by running: rake middleware
