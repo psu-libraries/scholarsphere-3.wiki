@@ -11,6 +11,7 @@
 * [[Async upload workflow]]
 * [[Add Remove Facets]]
 * [[GenericFile Create Disabled]]
+* [[Hydra Middleware Example]]
 
 ## Version Control
 * [[Git basics]]
