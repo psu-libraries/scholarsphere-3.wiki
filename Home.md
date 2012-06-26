@@ -12,6 +12,7 @@
 * [[Add Remove Facets]]
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
+* [[Test-Deploy]]
 
 ## Version Control
 * [[Git basics]]
