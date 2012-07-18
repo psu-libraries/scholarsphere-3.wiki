@@ -1,21 +1,3 @@
-Ruby
+This is tracked on the Hydra wiki hosted by DuraSpace.
 
-Rails
-
-Fedora
-
-Solr
-
-MySQL
-
-Solrizer
-
-Solrizer-Fedora
-
-ActiveFedora
-
-Rubydora
-
-Hydra-Head
-
-Blacklight
+https://wiki.duraspace.org/display/hydra/Software+Versions+Installation+Registry
