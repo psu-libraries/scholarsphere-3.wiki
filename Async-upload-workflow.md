@@ -1,3 +1,7 @@
+This never needed to be implemented.  Consider this document deprecated.
+
+***
+
 # Draft async upload workflow
 ## Main flow
 *  User hits /files/new and sees upload widget
