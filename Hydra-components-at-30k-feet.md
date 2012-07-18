@@ -1,1 +1,1 @@
-Take picture of whiteboard in E-20 Paterno and work from there.
+Take picture of whiteboard in E-20 Paterno and work from there.  (Or just link to a Hydra version of this.)
