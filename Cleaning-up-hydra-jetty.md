@@ -10,7 +10,7 @@ This assumes you want to wipe out all the Rails instance data in the RDBMS, and 
 user@host:~/workspace/scholarsphere$ rake db:drop
 user@host:~/workspace/scholarsphere$ rake db:create
 user@host:~/workspace/scholarsphere$ rake db:migrate
-user@host:~/workspace/scholarsphere$ ./scripts/reset_test_db.sh
+user@host:~/workspace/scholarsphere$ ./script/reset_test_db.sh
 </pre>
 
 ## Restart Rails HTTP server
