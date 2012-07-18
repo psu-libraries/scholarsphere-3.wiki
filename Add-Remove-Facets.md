@@ -1,18 +1,12 @@
 This document is a quick explanation on how to add facets to Hydra.  If you wanted to remove an existing facet, then you would remove it from the two places mentioned in this document.
 
-1. Edit the Blacklight config file: config/initializers/blacklight_config.rb
-For example, if we wanted to add subject from the generic file model we'd add the name of the facetable field to the config[:facet] hash.
+1. Edit the Blacklight config within the controller you want changed, e.g., app/controllers/catalog_controller.rb.
+For example, if we wanted to add subject from the generic file model to the catalog controller, we'd add the name of the facetable field.
 ```ruby
-config[:facet] = { 
-  :field_names => (facet_fields = [ 
-    "generic_file__subject_facet",
-  ]), 
-  :labels => {
-    "generic_file__subject_facet" => "Subject",
-},
+config.add_facet_field "generic_file__subject_facet", :label => "Subject", :limit => 5
 ```
 
-2a. Edit the model for Solrizing RDF datastreams: app/models/datastreams/generic_file_rdf_datastream.rdf
+2a. Edit the model for Solrizing RDF datastreams: app/models/datastreams/generic_file_rdf_datastream.rb
 Now, we need to make sure subject is considered facetable (and in this case, searchable, displayable, and sortable) in the model for Solr.  
 ```ruby
 map.subject(:in => RDF::DC) do |index|
