@@ -115,47 +115,7 @@ h1. Configuration
 
 If you find that files not relevant to the ScholarSphere codebase -- perhaps auto-save files or other files used by text editors or IDEs for metadata -- keep getting picked up by git, you can add a regex to exclude them in the .gitignore file in the root of the ScholarSphere repository.
 
-You can tweak a file called .gitconfig in your home directory to set up some conveniences. &nbsp;Here's an example (and those of you on Windows and OSX will likely need to consult Google for modifications). Y
-
-bc. [user]
-        name = Michael J. Giarlo
-        email = michael@psu.edu
-[github]
-        user = mjgiarlo
-        token = changemechangemechangemechangeme
-[color]
-        diff = auto
-        status = auto
-        branch = auto
-        interactive = auto
-        ui = true
-        pager = true
-[color "branch"]
-        current = yellow reverse
-        local = yellow
-        remote = green
-[color "diff"]
-        meta = yellow bold
-        frag = magenta bold
-        old = red bold
-        new = green bold
-[color "status"]
-        added = yellow
-        changed = green
-        untracked = cyan
-[core]
-        excludesfile = .gitignore
-        pager = less -FRX
-        whitespace=fix,-indent-with-non-tab,trailing-space,cr-at-eol
-[alias]
-        co = checkout
-        stat = status
-        hist = log --pretty=format:\"%h %ad | %s%d [%an]\" --graph --date=short
-        type = cat-file -t
-        dump = cat-file -p
-[branch "master"]
-        remote = origin
-        merge = refs/heads/master
+You can tweak a file called .gitconfig in your home directory to set up some conveniences. &nbsp;Here's an example (and those of you on Windows and OSX will likely need to consult Google for modifications): [[Sample git config]]
 
 h1. More Information
 
