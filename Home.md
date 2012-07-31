@@ -13,6 +13,7 @@
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
 * [[Test-Deploy]]
+* [[Activity Stream Notes]]
 
 ## Version Control
 * [[Git basics]]
