@@ -5,9 +5,9 @@ The activity stream in ScholarSphere is a running log of events that are trigger
 ## Events
 
 * UserFollowEvent: User follows another user
-    * Fan out to: following user, followed user
+    * Fan out to: following user, followed user, users that follow following user
 * UserUnfollowEvent: User unfollows another user
-    * Fan out to: unfollowing user, unfollowed user
+    * Fan out to: unfollowing user, unfollowed user, users that follow following user
 * UserEditProfileEvent: User edits his or her profile
     * Fan out to: user, following users
 * ContentDepositEvent: User creates a GenericFile
