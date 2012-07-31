@@ -10,6 +10,8 @@ The activity stream in ScholarSphere is a running log of events that are trigger
     * Fan out to: unfollowing user, unfollowed user, users that follow following user
 * UserEditProfileEvent: User edits his or her profile
     * Fan out to: user, following users
+* BatchEditEvent: User applies metadata and permissions to a batch of files
+    * Fan out to: depositor, deposited files, depositor's followers (if follower can? :read the file)
 * ContentDepositEvent: User creates a GenericFile
     * Fan out to: depositor, deposited file, depositor's followers (if follower can? :read the file)
 * ContentUnzipEvent: User creates a GenericFile
