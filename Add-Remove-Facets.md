@@ -21,4 +21,16 @@ If we wanted to make sure file_size was facetable, we would edit the former term
         t.file_size(:path=>"size", :index_as=>[:facetable])
  }
 ```
+
+2c. Edit the model generic_file.rb to_solr method to include any field as a facet.
+If we wanted to combine mime type and file format to get a new facet
+```ruby
+  def to_solr(solr_doc={}, opts={})
+    super(solr_doc, opts)
+    ...
+    solr_doc["file_format_facet"] = file_format # function returning new definition
+    return solr_doc
+  end
+```
+
 3. Restart the rails server.
