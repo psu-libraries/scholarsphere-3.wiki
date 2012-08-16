@@ -14,6 +14,7 @@
 * [[Hydra Middleware Example]]
 * [[Test-Deploy]]
 * [[Activity Stream Notes]]
+* [[Get unique values for a key from Solr]]
 
 ## Version Control
 * [[Git basics]]
