@@ -1,0 +1,14 @@
+To remove a document from Solr -- and Solr only, not Fedora -- you can use the REST API via curl.
+
+You must first remove and then commit the removal.
+
+1) Remove:
+`curl 'http://host:port/solrpath/update?commit=true' -d '<delete><id>_youridhere_</id></delete>'
+`
+
+2) Commit:
+
+`curl 'http://host:port/solrpath/update?commit=true' -d '<commit/>'
+`
+
+See more about the Solr interface here: http://wiki.apache.org/solr/UpdateXmlMessages
