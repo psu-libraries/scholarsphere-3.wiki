@@ -15,4 +15,4 @@
   * If you get MySQL errors around here, it could be you need to refresh the MySQL gem within bundler as you may have already built it w/ native extensions on an earlier version of MySQL.  If that's the case, try `gem uninstall mysql` followed by `bundle install`
 1. Migrate the dev and test databases: `rake db:migrate`, follwed by `RAILS_ENV=test rake db:migrate`
 1. (OPTIONAL) Load the data you dumped earlier: `rake db:data:load`
-1. (OPTIONAL) If you run 'rake:db:data:load' you must run `git checkout db/data.yml`
+1. (OPTIONAL) If you run 'rake db:data:load' you must run `git checkout db/data.yml`
