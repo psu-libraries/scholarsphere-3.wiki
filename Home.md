@@ -13,6 +13,7 @@
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
 * [[Test-Deploy]]
+* [[Release-Deploy]]
 * [[Activity Stream Notes]]
 * [[Get unique values for a key from Solr]]
 
