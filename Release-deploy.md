@@ -1,7 +1,7 @@
->git checkout release
->git rebase master
->rspec
->cucumber
->git tag -a -m "Tagging release 1.0" v1.0
->git push github release
->git push github --tags
+<code>git checkout release</code>
+<code>git rebase master</code>
+<code>rspec</code>
+<code>cucumber</code>
+<code>git tag -a -m "Tagging release 1.0" v1.0</code>
+<code>git push github release</code>
+<code>git push github --tags</code>
