@@ -2,8 +2,8 @@ We have forked Project Hydra's hydra-jetty repo so that we can apply and test up
 
 This document assumes you are using the bundled jetty and that **you can safely delete all items in your Fedora and Solr instances**.
 
-1. Check .gitmodules to make sure it points at the Penn State fork of hydra-jetty.  (If it doesn't, change the URL to `git://github.com/psu-stewardship/scholarsphere.git`.)
 1. Pull the latest code: `git pull`
+1. Check .gitmodules to make sure it points at the Penn State fork of hydra-jetty.  (If it doesn't, change the URL to `git://github.com/psu-stewardship/scholarsphere.git`.)
 1. Stop jetty: `rake jetty:stop`
 1. Change into the jetty subdirectory: `cd jetty`
 1. Delete all untracked files: `git clean -df`
