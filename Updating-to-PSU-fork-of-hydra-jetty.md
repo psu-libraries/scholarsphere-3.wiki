@@ -6,7 +6,7 @@ This document assumes you are using the bundled jetty and that **you can safely 
 
 **If the changes are already up on GitHub, follow these steps**:
 
-1. Pull the latest code: `git pull`
+1. Pull the latest code (to get the updated .gitmodules): `git pull`
 1. Stop jetty: `rake jetty:stop`
 1. Change into the jetty subdirectory: `cd jetty`
 1. Delete all untracked files: `git clean -df`
