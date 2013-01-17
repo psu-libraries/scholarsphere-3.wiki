@@ -1,19 +1,19 @@
 h1. Git branch workflow for ScholarSphere
 
-This document was inspired by the "Hydra Git workflow":https://github.com/projecthydra/hydra-head/wiki/Git-Workflow, and by the "Git-Flow branching model":http://nvie.com/posts/a-successful-git-branching-model/ (if we adopt this model, we may well want to use the "git-flow tool":http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ to simplify the workflow).
+This document was inspired by the "Hydra Git workflow":https://github.com/projecthydra/hydra-head/wiki/Git-Workflow, and by the "Git-Flow branching model":http://nvie.com/posts/a-successful-git-branching-model/ (when we adopt this model, we may well want to use the "git-flow tool":http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ to simplify the workflow).
 
 h2. Branches
 
 We have two long-lived branches:
 
-* <code>master</code> - Main development and integration branch.  
-* <code>release</code> - Contains production-ready commits.  No commits should be made directly to <code>release</code>, and commits should only be merged from <code>master</code> by a release manager, according to our release management process.
+* <code>develop</code> - Main development and integration branch.  
+* <code>master</code> - Contains production-ready commits.  No commits should be made directly to <code>master</code>, and commits should only be merged from <code>develop</code> (via a short-lived release or hotfix branch) by a release manager, according to our release management process.
 
 All other branches are temporary, are not ordinarily pushed, and should be deleted when merged.  Such short-lived branches may include:
 
-* feature/topic branches - Feature branches must be branched off of <code>master</code> and merged back into <code>master</code> (and only <code>master</code>).  These branches should correspond to ticket numbers in our SCM system (Redmine), e.g., <code>SCM-1417</code> for ticket #1417. The naming should not matter much, since these branches often are not pushed or worked on by multiple coders, but they *may* be, so it's good practice to name them according to this convention.
-* numbered release branches - Numbered release branches must be branched off of <code>master</code> and merged back into both <code>master</code> *AND* <code>release</code>.  Such branches should be merged back into <code>release</code> *FIRST*, then tagged with a version number, and *THEN* merged back into <code>master</code>. Once these merges have occurred and merge conflicts have been resolved, the numbered release branch may be deleted. These branches should correspond to numbered releases, such as <code>v1.2.1</code>.  These branches are created to handle finalization of code that is slated to be released as a particular version; this work is done in a branch to allow other work to continue in <code>master</code>.  Release branches should not receive large new features; those go into <code>master</code> for inclusion in future releases.
-* hotfix branches - Hotfix branches must be branched off of (the appropriate tag in) <code>release</code> and merged back into both <code>release</code> first *AND* then <code>master</code>.  Hotfix branches always result in a new version number, and should result in only patch-level (not major-level or minor-level) version bumps. *NOTE*: if the hotfix is for a version that currently has a numbered release branch, then changes should be merged back into *that* branch and not <code>master</code>.
+* feature/topic branches - Feature branches must be branched off of <code>develop</code> and merged back into <code>develop</code> (and only <code>develop</code>).  These branches should correspond to ticket numbers in our SCM system (Redmine), e.g., <code>SCM-1417</code> for ticket #1417. The naming should not matter much, since these branches often are not pushed or worked on by multiple coders, but they *may* be, so it's good practice to name them according to this convention.
+* numbered release branches - Numbered release branches must be branched off of <code>develop</code> and merged back into both <code>develop</code> *AND* <code>master</code>.  Such branches should be merged back into <code>master</code> *FIRST*, then tagged with a version number, and *THEN* merged back into <code>develop</code>. Once these merges have occurred and merge conflicts have been resolved, the numbered release branch may be deleted. These branches should correspond to numbered releases, such as <code>v1.2.1</code>.  These branches are created to handle finalization of code that is slated to be released as a particular version; this work is done in a branch to allow other work to continue in <code>develop</code>.  Release branches should not receive large new features; those go into <code>develop</code> for inclusion in future releases.
+* hotfix branches - Hotfix branches must be branched off of (the appropriate tag in) <code>master</code> and merged back into both <code>master</code> first *AND* then <code>develop</code>.  Hotfix branches always result in a new version number, and should result in only patch-level (not major-level or minor-level) version bumps. *NOTE*: if the hotfix is for a version that currently has a numbered release branch, then changes should be merged back into *that* branch and not <code>develop</code>.
 
 h2. Create a feature branch
 
@@ -28,34 +28,34 @@ h2. Write some code
 
 Make changes to your code, add them, and commit them like usual.  Keep doing this until your code satisfies the ticket, or feature, you're working on, and all of your tests pass.
 
-h2. Catch up with master
+h2. Catch up with develop
 
-When you're done working on your ticket and ready to push your changes, it's time to rebase. Git's rebase will pull all code from github/master into my branch SCM-558.
+When you're done working on your ticket and ready to push your changes, it's time to rebase. Git's rebase will pull all code from origin/develop into my branch SCM-558.
 
 <pre>
-user@host:~/workspace/scholarsphere (SCM-558)$ git checkout master
-user@host:~/workspace/scholarsphere (master)$ git pull
-user@host:~/workspace/scholarsphere (master)$ git checkout SCM-558
-user@host:~/workspace/scholarsphere (SCM-558)$ git rebase master
+user@host:~/workspace/scholarsphere (SCM-558)$ git checkout develop
+user@host:~/workspace/scholarsphere (develop)$ git pull
+user@host:~/workspace/scholarsphere (develop)$ git checkout SCM-558
+user@host:~/workspace/scholarsphere (SCM-558)$ git rebase develop
 </pre>
 
-At this point we have merged the changes in the master branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the master.
+At this point we have merged the changes in the develop branch into SCM-558, but we have not merged our code from that branch (SCM-558) back into the develop branch.
 
 After the rebase, ensure all of your tests are still passing. If not, write code and commit until they do, and then merge.
 
 h2. Merge the branch 
 
 <pre>
-user@host:~/workspace/scholarsphere (SCM-558)$ git checkout master
-user@host:~/workspace/scholarsphere (master)$ git merge SCM-558
+user@host:~/workspace/scholarsphere (SCM-558)$ git checkout develop
+user@host:~/workspace/scholarsphere (develop)$ git merge SCM-558
 </pre>
 
 h2. Run tests, and if they pass, push to github
 
 <pre>
-user@host:~/workspace/scholarsphere (master)$ rspec
-user@host:~/workspace/scholarsphere (master)$ cucumber
-user@host:~/workspace/scholarsphere (master)$ git push github master
+user@host:~/workspace/scholarsphere (develop)$ rspec
+user@host:~/workspace/scholarsphere (develop)$ cucumber
+user@host:~/workspace/scholarsphere (develop)$ git push origin develop
 </pre>
 
 h2. Delete the feature branch
