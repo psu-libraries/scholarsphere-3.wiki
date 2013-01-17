@@ -5,7 +5,6 @@
 
 [github]
         user = mjgiarlo
-        token = GETTHISFROMGITHUB
 
 [color]
         diff = auto
@@ -49,4 +48,8 @@
 [branch "master"]
         remote = origin
         merge = refs/heads/master
+
+[branch "develop"]
+        remote = origin
+        merge = refs/heads/develop
 ```
