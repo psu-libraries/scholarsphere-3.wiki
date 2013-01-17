@@ -1,7 +1,8 @@
 As of commit b1fa910f4 (2012-05-31), ScholarSphere now runs on Fedora 3.4.2 and Solr 3.5.0.  We have forked Project Hydra's hydra-jetty repo and updated it to use these versions of Fedora and Solr, and an updated version of Jetty as well.  If you've pulled code on or after 2012-05-31, you'll want to follow these steps to update the bundled jetty.  
 
 This document assumes you are using the bundled jetty and that **you can safely delete all items in your Fedora and Solr instances**.
-1. modify .gitsumodule to point to psu.  change url to git://github.com/psu-stewardship/scholarsphere.git
+
+1. Check .gitmodules to make sure it points to psu.  change url to git://github.com/psu-stewardship/scholarsphere.git
 1. Pull the latest code: `git pull`
 1. Stop jetty: `rake jetty:stop`
 1. Change into the jetty subdirectory: `cd jetty`
