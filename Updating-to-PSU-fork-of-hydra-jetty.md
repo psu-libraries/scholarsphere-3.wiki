@@ -2,6 +2,8 @@ We have forked Project Hydra's hydra-jetty repo so that we can apply and test up
 
 This document assumes you are using the bundled jetty and that **you can safely delete all items in your Fedora and Solr instances**.
 
+## Team
+
 **If the changes are already up on GitHub, follow these steps**:
 
 1. Pull the latest code: `git pull`
@@ -15,6 +17,8 @@ This document assumes you are using the bundled jetty and that **you can safely 
 1. Update git submodules: `git submodule update`
 1. Configure jetty: `rake jetty:config`
 1. Start jetty: `rake jetty:start`
+
+## Instigator
 
 **If you're the one initiating the change and pushing it up to GitHub for the rest of the team, follow these steps (NOTE: this isn't for making changes to the hydra-jetty repo itself; to do that you should have a separate checkout of hydra-jetty and you should follow the hydra-jetty instructions)**:
 
