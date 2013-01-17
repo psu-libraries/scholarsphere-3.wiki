@@ -18,7 +18,7 @@ All other branches are temporary, are not ordinarily pushed, and should be delet
 h2. Create a feature branch
 
 <pre>
-user@host:~/workspace/scholarsphere (master)$ git checkout -b SCM-558
+user@host:~/workspace/scholarsphere (develop)$ git checkout -b SCM-558
 user@host:~/workspace/scholarsphere (SCM-558)$ 
 </pre>
 
