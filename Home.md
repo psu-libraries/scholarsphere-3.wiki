@@ -17,6 +17,7 @@
 * [[Release-Deploy]]
 * [[Activity Stream Notes]]
 * [[Get unique values for a key from Solr]]
+* [[Sufia-Work-Flow]]
 
 ## Version Control
 * [[Git basics]]
