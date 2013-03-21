@@ -1,0 +1,17 @@
+_Initial Draft_
+
+# Once
+git clone git@github.com:psu-stewardship/sufia.git
+git git remote add upstream git@github.com:curationexperts/sufia.git
+
+## Before each update
+1. git pull upstream master
+1. git push origin master
+1. create branch in origin for changes
+1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
+1. Make you changes
+1. verify change in scholarsphere
+1. run specs in sufia
+1. run specs in scholarsphere
+1. commit changes to branch and push to origin
+1. on https://github.com/psu-stewardship/sufia send pull request 
