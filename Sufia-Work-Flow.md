@@ -2,7 +2,7 @@ _Initial Draft_
 
 # Once
 git clone git@github.com:psu-stewardship/sufia.git
-git git remote add upstream git@github.com:curationexperts/sufia.git
+git remote add upstream git@github.com:curationexperts/sufia.git
 
 ## Before each update
 1. git pull upstream master
