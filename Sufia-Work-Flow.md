@@ -19,4 +19,5 @@ _Initial Draft_
 1. rspec ( in scholarsphere)
 1. commit changes to branch and push to origin
 1. on https://github.com/psu-stewardship/sufia send pull request 
-1. **do we need a step around hereish to point the Gemfile back at released or at least a commit ref of sufia, so we're not pushing around local paths?**
+1. wait for the pull request to be merged (or update Gemfile to point to psustewardship)
+1. update scholarsphere gemfile to point to your new sufia release/ commit in curationexperts
