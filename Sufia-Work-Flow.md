@@ -9,7 +9,7 @@ _Initial Draft_
   (Could we add a step here for pinning a Gemfile.lock)
 1. bundle install
 1. rake jetty:start (you can only have one jetty running so if scholarsphere is running jetty stop it there)
-1. rake clean spec
+1. rake clean spec (run a single test by using: RAILS_ROOT=spec/internal rspec test)
 1. git push origin master
 1. git checkout -b "my branch"
 1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
