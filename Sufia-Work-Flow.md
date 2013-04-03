@@ -17,6 +17,6 @@ _Initial Draft_
 1. verify change in scholarsphere
 1. rake spec (run a single test by using: RAILS_ROOT=spec/internal rspec test)
 1. rspec ( in scholarsphere)
-1. **do we need a step around hereish to point the Gemfile back at released or at least a commit ref of sufia, so we're not pushing around local paths?**
 1. commit changes to branch and push to origin
 1. on https://github.com/psu-stewardship/sufia send pull request 
+1. **do we need a step around hereish to point the Gemfile back at released or at least a commit ref of sufia, so we're not pushing around local paths?**
