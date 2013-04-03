@@ -3,11 +3,11 @@ _Initial Draft_
 # Once
 1. git clone git@github.com:psu-stewardship/sufia.git
 1. git remote add upstream git@github.com:curationexperts/sufia.git
-1. bundle install
 
 ## Before each update
 1. git pull upstream master
   (Could we add a step here for pinning a Gemfile.lock)
+1. bundle install
 1. rake jetty:start (you can only have one jetty running so if scholarsphere is running jetty stop it there)
 1. rake clean spec
 1. git push origin master
