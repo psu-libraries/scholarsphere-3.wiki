@@ -13,7 +13,7 @@ _Initial Draft_
 1. git push origin master
 1. git checkout -b "my branch"
 1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
-1. Make you changes
+1. Make your changes
 1. verify change in scholarsphere
 1. run specs in sufia
 1. run specs in scholarsphere
