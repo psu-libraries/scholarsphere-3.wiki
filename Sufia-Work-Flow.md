@@ -7,6 +7,7 @@ _Initial Draft_
 ## Before each update
 1. git pull upstream master
   (Could we add a step here for pinning a Gemfile.lock)
+1. rake jetty:start (you can only have one jetty running so if scholarsphere is running jetty stop it there)
 1. rake clean spec
 1. git push origin master
 1. create branch in origin for changes
