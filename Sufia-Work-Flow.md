@@ -6,6 +6,7 @@ _Initial Draft_
 
 ## Before each update
 1. git pull upstream master
+1. run specs in sufia
 1. git push origin master
 1. create branch in origin for changes
 1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
