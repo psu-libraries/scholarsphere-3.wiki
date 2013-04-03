@@ -11,7 +11,7 @@ _Initial Draft_
 1. rake jetty:start (you can only have one jetty running so if scholarsphere is running jetty stop it there)
 1. rake clean spec
 1. git push origin master
-1. create branch in origin for changes
+1. git checkout -b <my branch>
 1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
 1. Make you changes
 1. verify change in scholarsphere
