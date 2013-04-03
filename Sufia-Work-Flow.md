@@ -15,8 +15,8 @@ _Initial Draft_
 1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
 1. Make your changes
 1. verify change in scholarsphere
-1. run specs in sufia
-1. run specs in scholarsphere
+1. rake spec
+1. rspec
 1. **do we need a step around hereish to point the Gemfile back at released or at least a commit ref of sufia, so we're not pushing around local paths?**
 1. commit changes to branch and push to origin
 1. on https://github.com/psu-stewardship/sufia send pull request 
