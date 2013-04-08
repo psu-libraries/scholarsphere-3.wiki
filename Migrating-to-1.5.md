@@ -1,6 +1,6 @@
 # DEVELOPMENT
 
-## RVM/Ruby
+## Ruby 2.0
 
  * Update RVM: `rvm get stable`
  * Install Ruby 2.0: `rvm install 2.0.0`
