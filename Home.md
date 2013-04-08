@@ -19,6 +19,10 @@
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
 
+## Release Notes
+
+* [[Migrating to 1.5]]
+
 ## Version Control
 * [[Git basics]]
 * [[Git branch workflow]]
