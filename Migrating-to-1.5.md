@@ -1,5 +1,11 @@
 # DEVELOPMENT
 
+## Stop services
+
+ * Stop Rails server
+ * Shut down resque-pool: `kill -2 $(cat tmp/pids/resque-pool.pid)`
+ * Shut down Solr and Fedora: `bundle exec rake jetty:stop`
+
 ## Ruby 2.0
 
  * Update RVM: `rvm get stable`
@@ -8,8 +14,6 @@
 
 ## Hydra 6.0
 
- * Shut down servlet container: `bundle exec rake jetty:stop`
- * Shut down resque-pool: `kill -2 $(cat tmp/pids/resque-pool.pid)`
  * Pull latest from develop branch: `git pull origin develop`
  * Use Ruby specified in .rvmrc: `source .rvmrc`
  * Update to latest hydra-jetty: `git submodule update`
@@ -17,8 +21,8 @@
      * If bundle complains, blow away your Gemfile.lock file and retry
  * Migrate database: `bundle exec rake db:migrate`
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
- * Restart servlet container: `bundle exec rake jetty:start`
- * Restart resque-pool: `bundle exec resque-pool --daemon --environment development start`
+ * Start servlet container: `bundle exec rake jetty:start`
+ * Start resque-pool: `bundle exec resque-pool --daemon --environment development start`
  * Make sure tests are passing: `bundle exec rake spec cucumber:ok`
  * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
