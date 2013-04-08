@@ -14,7 +14,8 @@
 
 ## Hydra 6.0
 
- * Pull latest from develop branch: `git pull origin develop`
+ * Switch to development branch: `git checkout develop`
+ * Pull latest from development branch: `git pull origin develop`
  * Use Ruby specified in .rvmrc: `source .rvmrc`
  * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
