@@ -26,6 +26,7 @@
  * Start Fedora and Solr: `bundle exec rake jetty:start`
  * Start resque-pool: `bundle exec resque-pool --daemon --environment development start`
  * Make sure specs are passing: `bundle exec rake spec`
+ * Make sure features are passing: `bundle exec cucumber features`
  * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
  * Start Rails server: `rails s`
