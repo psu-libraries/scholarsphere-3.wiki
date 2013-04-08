@@ -4,12 +4,14 @@
 
  * Update RVM: `rvm get stable`
  * Install Ruby 2.0: `rvm install 2.0.0`
+ * Set Ruby 2.0 as default: `rvm use 2.0.0 --default`
 
 ## Hydra 6.0
 
  * Shut down servlet container: `bundle exec rake jetty:stop`
  * Shut down resque-pool: `kill -2 $(cat tmp/pids/resque-pool.pid)`
  * Pull latest from develop branch: `git pull origin develop`
+ * Use Ruby specified in .rvmrc: `source .rvmrc`
  * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
      * If bundle complains, blow away your Gemfile.lock file and retry
