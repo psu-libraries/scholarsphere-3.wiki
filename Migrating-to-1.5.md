@@ -9,7 +9,7 @@
  * Update dependencies: `bundle install`
      * If bundle complains, blow away your Gemfile.lock file and retry
  * Shut down servlet container: `bundle exec rake jetty:stop`
- * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config 
+ * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
  * Restart servlet container: `bundle exec rake jetty:start`
  * Resolrize objects: `bundle exec rake resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap`
