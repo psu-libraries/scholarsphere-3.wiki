@@ -10,6 +10,7 @@
  * Shut down servlet container: `bundle exec rake jetty:stop`
  * Shut down resque-pool: `kill -2 $(cat tmp/pids/resque-pool.pid)`
  * Pull latest from develop branch: `git pull origin develop`
+ * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
      * If bundle complains, blow away your Gemfile.lock file and retry
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
@@ -34,6 +35,7 @@
  * Shut down servlet container: `bundle exec rake jetty:stop`
  * Shut down resque-pool: `kill -2 $(cat tmp/pids/resque-pool.pid)`
  * Pull latest from develop branch: `git pull origin develop`
+ * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
      * If bundle complains, blow away your Gemfile.lock file and retry
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
