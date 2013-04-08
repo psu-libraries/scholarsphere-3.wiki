@@ -1,4 +1,4 @@
-# DEVELOPMENT
+**N.B. This is for development instances!**
 
 ## Stop services
 
