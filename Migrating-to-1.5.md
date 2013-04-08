@@ -29,28 +29,3 @@
  * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
  * Start Rails server: `rails s`
-
-# PRODUCTION
-
-## RVM/Ruby
-
- * **(Update this when going through deployment on Weds, 4/10)**
- * Update RVM: `rvm get stable`
- * Install Ruby 2.0: `rvm install 2.0.0`
-
-## Hydra 6.0
-
- * **(Update this when going through deployment on Weds, 4/10)**
- * **(Use existing `script/deploy_test.sh` where possible)**
- * Shut down servlet container: `bundle exec rake jetty:stop`
- * Shut down resque-pool: `kill -2 $(cat tmp/pids/resque-pool.pid)`
- * Pull latest from develop branch: `git pull origin develop`
- * Update to latest hydra-jetty: `git submodule update`
- * Update dependencies: `bundle install`
-     * If bundle complains, blow away your Gemfile.lock file and retry
- * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
- * Restart servlet container: `bundle exec rake jetty:start`
- * Restart resque-pool: `bundle exec resque-pool --daemon --environment development start`
- * Migrate database: `bundle exec rake db:migrate`
- * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
- * Regenerate sitemaps: `bundle exec rake sitemap:generate`
