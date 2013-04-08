@@ -21,7 +21,6 @@
  * Revert changes to hydra-jetty: `(cd jetty; git checkout .)`
  * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
-     * If bundle complains, blow away your Gemfile.lock file and retry
  * Migrate database: `bundle exec rake db:migrate`
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
  * Start Fedora and Solr: `bundle exec rake jetty:start`
