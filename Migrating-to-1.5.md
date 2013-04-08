@@ -13,10 +13,11 @@
  * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
      * If bundle complains, blow away your Gemfile.lock file and retry
+ * Migrate database: `bundle exec rake db:migrate`
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
  * Restart servlet container: `bundle exec rake jetty:start`
  * Restart resque-pool: `bundle exec resque-pool --daemon --environment development start`
- * Migrate database: `bundle exec rake db:migrate`
+ * Make sure tests are passing: `bundle exec rake spec cucumber:ok`
  * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
 
