@@ -27,6 +27,6 @@
  * Start resque-pool: `bundle exec resque-pool --daemon --environment development start`
  * Make sure specs are passing: `bundle exec rake spec`
  * Make sure features are passing: `bundle exec cucumber features`
- * Resolrize objects: `rails r ActiveFedora::Base.reindex_everything`
+ * Resolrize objects: `bundle exec scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
  * Start Rails server: `rails s`
