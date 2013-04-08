@@ -17,6 +17,7 @@
  * Switch to development branch: `git checkout develop`
  * Pull latest from development branch: `git pull origin develop`
  * Use Ruby specified in .rvmrc: `source .rvmrc`
+ * Revert changes to hydra-jetty: `(cd jetty; git checkout .)`
  * Update to latest hydra-jetty: `git submodule update`
  * Update dependencies: `bundle install`
      * If bundle complains, blow away your Gemfile.lock file and retry
