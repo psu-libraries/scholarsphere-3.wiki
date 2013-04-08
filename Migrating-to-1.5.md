@@ -9,6 +9,7 @@
 ## Ruby 2.0
 
  * Update RVM: `rvm get stable`
+ * Reload RVM in your shell: `rvm reload`
  * Install Ruby 2.0: `rvm install 2.0.0`
  * Set Ruby 2.0 as default: `rvm use 2.0.0 --default`
 
