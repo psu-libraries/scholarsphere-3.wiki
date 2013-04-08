@@ -25,7 +25,7 @@
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
  * Start Fedora and Solr: `bundle exec rake jetty:start`
  * Start resque-pool: `bundle exec resque-pool --daemon --environment development start`
- * Make sure tests are passing: `bundle exec rake spec cucumber:ok`
+ * Make sure specs are passing: `bundle exec rake spec`
  * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
  * Start Rails server: `rails s`
