@@ -24,11 +24,12 @@
      * If bundle complains, blow away your Gemfile.lock file and retry
  * Migrate database: `bundle exec rake db:migrate`
  * Update jetty config (incl. new Solr config and schema): `bundle exec rake jetty:config`
- * Start servlet container: `bundle exec rake jetty:start`
+ * Start Fedora and Solr: `bundle exec rake jetty:start`
  * Start resque-pool: `bundle exec resque-pool --daemon --environment development start`
  * Make sure tests are passing: `bundle exec rake spec cucumber:ok`
  * Resolrize objects: `bundle exec rake scholarsphere:resolrize`
  * Regenerate sitemaps: `bundle exec rake sitemap:generate`
+ * Start Rails server: `rails s`
 
 # PRODUCTION
 
