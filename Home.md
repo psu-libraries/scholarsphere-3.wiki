@@ -19,6 +19,10 @@
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
 
+## Installation Notes
+
+*[[How to Install on Mountain Lion (MAC)]]
+
 ## Release Notes
 
 * [[Migrating to 1.5]]
