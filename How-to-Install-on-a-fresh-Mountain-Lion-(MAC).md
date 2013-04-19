@@ -27,3 +27,4 @@ Many on these steps were taken from here and or reference this document: http://
 `cp config/solr.yml.sample config/solr.yml`
 `cp config/redis.yml.sample config/redis.yml`
 `cp config/hydra-ldap.yml.sample config/hydra-ldap.yml`
+1.  edit confir/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
