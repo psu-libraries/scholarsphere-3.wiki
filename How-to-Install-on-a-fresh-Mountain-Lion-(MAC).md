@@ -1,0 +1,24 @@
+Many on these steps were taken from here and or reference this document: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4
+
+1.  Follow step 1 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1) to install xcode
+1.  Follow step 2 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-2) to verify gcc
+1.  su to an admin user
+1.  Run the ruby -e step from step 3 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-3)
+1.  exit out of the su
+1.  run brew doctor and follow the rest of step 3
+1.  Follow step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
+1.  Follow step 5 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-5)
+1.  run `$ \curl -L https://get.rvm.io | bash -s stable --rails`
+1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
+1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
+1.  run `brew install clamav`
+1.  run `brew install mysql`
+1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
+1.  run `mysql -uroot`
+1.  run `CREATE USER 'user'@'localhost' IDENTIFIED BY 'pass';`
+1.  run `GRANT ALL PRIVILEGES ON * . * TO 'user'@'localhost';`
+1.  run `FLUSH PRIVILEGES;`
+1.  run `quit`
+1.  run `brew install imagemagick`
+1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
+1.  run `bundle install`
