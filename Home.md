@@ -21,7 +21,7 @@
 
 ## Installation Notes
 
-*[[How to Install on a fresh Mountain Lion (MAC)]]
+* [[How to Install on a fresh Mountain Lion (MAC)]]
 
 ## Release Notes
 
