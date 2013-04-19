@@ -12,8 +12,8 @@ Many of these steps were taken from here and or reference this document: http://
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
 1.  run `brew install clamav`
-1. edit /usr/local/Cellar/clamav/0.97.7/etc/freshclam.conf and remove the line Example
-1. run `freshclam`
+1.  edit /usr/local/Cellar/clamav/0.97.7/etc/freshclam.conf and remove the line Example
+1.  run `freshclam`
 1.  run `brew install mysql`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
 1.  run `mysql -uroot`
@@ -29,11 +29,14 @@ Many of these steps were taken from here and or reference this document: http://
 1.  add the path to fits in your PATH
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
 1.  run `bundle install`
-1.  run `cp config/database.yml.sample config/database.yml`
-`cp config/fedora.yml.sample config/fedora.yml`
-`cp config/solr.yml.sample config/solr.yml`
-`cp config/redis.yml.sample config/redis.yml`
-`cp config/hydra-ldap.yml.sample config/hydra-ldap.yml`
+1.  To copy the config files to the local location run: 
+```
+cp config/database.yml.sample config/database.yml
+cp config/fedora.yml.sample config/fedora.yml
+cp config/solr.yml.sample config/solr.yml
+cp config/redis.yml.sample config/redis.yml
+cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
+```
 1.  edit confir/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
 1. run `rake db:create` (note if things start acting funny here reboot and double check privileges are still applied in mysql)
 1. run `rake scholarsphere:generate_secret`
