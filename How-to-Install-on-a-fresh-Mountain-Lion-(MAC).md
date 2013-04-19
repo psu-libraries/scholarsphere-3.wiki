@@ -32,3 +32,4 @@ Many on these steps were taken from here and or reference this document: http://
 1. edit /usr/local/Cellar/clamav/0.97.7/etc/freshclam.conf and remove the line Example
 1. run `freshclam`
 1. run `rake scholarsphere:generate_secret`
+1. run `rake db:migrate`
