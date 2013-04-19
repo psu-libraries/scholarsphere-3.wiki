@@ -37,7 +37,8 @@ cp config/solr.yml.sample config/solr.yml
 cp config/redis.yml.sample config/redis.yml
 cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
 ```
-1.  edit confir/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
+1.  edit config/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
+1.  edit config/hydra-ldap.yml to point to the correct ldap location
 1. run `rake db:create` (note if things start acting funny here reboot and double check privileges are still applied in mysql)
 1. run `rake scholarsphere:generate_secret`
 1. run `rake db:migrate`
