@@ -36,3 +36,7 @@ Many on these steps were taken from here and or reference this document: http://
 1. run `RAILS_ENV=test rake db:migrate`
 1. run `git submodule init`
 1. run `git submodule update`
+1. run `rake jetty:config`
+1. run `rake jetty:start`
+1. run `resque-pool --daemon --environment development start`
+1. run `rails server`
