@@ -1,4 +1,4 @@
-Many on these steps were taken from here and or reference this document: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4
+Many of these steps were taken from here and or reference this document: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4
 
 1.  Follow step 1 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1) to install xcode
 1.  Follow step 2 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-2) to verify gcc
@@ -21,6 +21,9 @@ Many on these steps were taken from here and or reference this document: http://
 1.  run `GRANT ALL PRIVILEGES ON * . * TO 'user'@'localhost';`
 1.  run `FLUSH PRIVILEGES;`
 1.  run `quit`
+1.  run `brew install redis`
+1.  run `ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents`
+1.  run `launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist`
 1.  run `brew install imagemagick`
 1.  download fits from https://code.google.com/p/fits/downloads/list and unzip locally
 1.  add the path to fits in your PATH
