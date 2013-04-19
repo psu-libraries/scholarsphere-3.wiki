@@ -40,3 +40,7 @@ Many on these steps were taken from here and or reference this document: http://
 1. run `rake jetty:start`
 1. run `resque-pool --daemon --environment development start`
 1. run `rails server`
+
+# Developer tools:  
+
+To login locally we recommend the modHeaders chrome plugin or the Modify Header Firefox plugin.  Note: This will only work in the rails development environment.
