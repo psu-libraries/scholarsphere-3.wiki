@@ -22,9 +22,8 @@ Many on these steps were taken from here and or reference this document: http://
 1.  run `brew install imagemagick`
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
 1.  run `bundle install`
-1.  run
-`cp config/database.yml.sample config/database.yml
-cp config/fedora.yml.sample config/fedora.yml
-cp config/solr.yml.sample config/solr.yml
-cp config/redis.yml.sample config/redis.yml
-cp config/hydra-ldap.yml.sample config/hydra-ldap.yml`
+1.  run `cp config/database.yml.sample config/database.yml`
+`cp config/fedora.yml.sample config/fedora.yml`
+`cp config/solr.yml.sample config/solr.yml`
+`cp config/redis.yml.sample config/redis.yml`
+`cp config/hydra-ldap.yml.sample config/hydra-ldap.yml`
