@@ -39,6 +39,8 @@ cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
 ```
 1.  edit config/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
     Modify /path/to in the socket to be /tmp
+
+  (to find the socket location run `mysqladmin variables | grep socket`
 1.  edit config/hydra-ldap.yml to point to the correct ldap location
 1. run `rake db:create` (note if things start acting funny here reboot and double check privileges are still applied in mysql)
 1. run `rake scholarsphere:generate_secret`
