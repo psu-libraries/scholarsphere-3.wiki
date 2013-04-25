@@ -21,5 +21,8 @@ Moving "batch" functionality & methods into hydra-collections
 
 * What is a batch?
 * What are the generic things you want to do with batches?
+  clear batch
+  check for empty
+  filter docs with access
 * What behaviors are task-specific?  Which are likely to be overridden?
 ** ie. filter_docs_with_access! will sometimes filter for :edit access, other times will filter for :show access, etc.
