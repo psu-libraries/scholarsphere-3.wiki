@@ -21,17 +21,18 @@ Moving "batch" functionality & methods into hydra-collections
 `#clear_batch`
 
 ## What is a batch?
-1.  List of pids
+1. List of pids
     ** Next two lines are implemented in batch method & button_for_add_to_batch, link_for_add_to_batch
-1.  Currently stored in session[:batch_document pids]
-1.  future:  listed in POST params
+1. Currently stored in session[:batch_document pids]
+1. future:  listed in POST params
 
 ##BatchController Actions  
 **Hydra::Collections::AcceptsBatches**  
 **Hydra::Collections::AcceptsPersistedBatches** - not supported  
-1. **Deprecated:** add, clear, remove, destroy  
+
+1. **Deprecated:** add, clear, remove, destroy
 1. **Javascript:** add, clear, remove, add all  
-1. **Controller:** filter_for_access (variable access type), get/set batch, check_for_emtpy  
+1. **Controller:** filter_for_access (variable access type), get/set batch, check_for_emtpy
 
 * What are the generic things you want to do with batches?
 * What behaviors are task-specific?  Which are likely to be overridden?
