@@ -5,6 +5,7 @@
 1. Agile horizon  for/collections
 1. "Shopping Cart"
 1. helpers: where to put them, what to name them
+1. solarization callbacks
 
 
 # "Shopping Cart"
