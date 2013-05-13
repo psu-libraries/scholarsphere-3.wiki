@@ -18,6 +18,7 @@
 * [[Activity Stream Notes]]
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
+* [[Creating a Release Branch]]
 
 ## Installation Notes
 
