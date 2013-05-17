@@ -17,9 +17,9 @@ _Initial Draft_
 1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
 1. Make your changes
 1. verify change in scholarsphere
-1. rake spec (run a single test by using: RAILS_ROOT=spec/internal rspec test)
+1. rake spec (run a single test by using: RAILS_ROOT=spec/internal rspec test) (in sufia)
 1. rspec ( in scholarsphere)
-1. commit changes to branch and push to origin
+1. commit changes to branch and push to origin (git push origin SCM-xxxx)
 1. on https://github.com/psu-stewardship/sufia send pull request 
 1. wait for the pull request to be merged (or update Gemfile to point to psustewardship)
 1. update scholarsphere gemfile to point to your new sufia release/ commit in curationexperts
