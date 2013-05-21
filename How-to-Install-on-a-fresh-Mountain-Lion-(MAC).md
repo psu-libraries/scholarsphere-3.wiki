@@ -24,7 +24,7 @@ Many of these steps were taken from here and or reference this document: http://
 1.  run `brew install redis`
 1.  run `ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents`
 1.  run `launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist`
-1.  run `brew install imagemagick --with-ghostscript`
+1.  run `brew install imagemagick --with-ghostscript --with-jp2`
 1.  download fits from https://code.google.com/p/fits/downloads/list and unzip locally
 1.  add the path to fits in your PATH
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
