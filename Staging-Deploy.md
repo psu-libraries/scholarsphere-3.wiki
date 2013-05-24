@@ -1,5 +1,6 @@
 Run the following steps on ss1 and ss2:
-
+1. `sudo su - tomcat`
+1. `cd scholarsphere/scholarsphere-staging`
 1. pull latest changes from release from origin 
     * git pull origin release
 
