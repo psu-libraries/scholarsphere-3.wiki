@@ -44,6 +44,10 @@
 * [[Hydra components at 30K feet]]
 * [[Deployment environments]]
 
+## Trouble Shooting
+
+* [[Restart Tomcat]]
+
 ## Look at these to determine gaps
 [[https://docs.google.com/viewer?a=v&pid=forums&srcid=MDc3MzI2MjI2NDI1MzU1ODg5NzgBMDkyNDc5MTU5NzkzMDg4NDQ5MjkBQ0I3M0Q1REIuODYzNSVjaHJpc19iZWVyQHdnYmgub3JnATIB]]
 [[https://docs.google.com/viewer?a=v&pid=forums&srcid=MDc3MzI2MjI2NDI1MzU1ODg5NzgBMDE5ODU0MjI3NDQ2Nzk2ODMxMDkBQ0I3M0U0ODkuODY2QSVjaHJpc19iZWVyQHdnYmgub3JnATIB]]
