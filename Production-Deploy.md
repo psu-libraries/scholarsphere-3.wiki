@@ -9,12 +9,12 @@ Run the following steps on ss1prod and ss2prod:
 1.  Checkout the release branch
    ```
    git fetch
-   git checkout release-#
+   git checkout master
    ```
 
 1. pull latest changes from release from origin 
     
-   `git pull origin release-#`
+   `git pull origin master`
 
 1. (optional if changed) Update solr configs on ss1prod
   ```
