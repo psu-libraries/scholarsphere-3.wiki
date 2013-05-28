@@ -6,7 +6,7 @@ Run the following steps on ss1prod and ss2prod:
    cd scholarsphere/scholarsphere-prod
    ```
 
-1.  Checkout the release branch
+1.  Checkout the release branch (which has been placed in master)
    ```
    git fetch
    git checkout master
