@@ -20,6 +20,8 @@ Merge changes back into master
 
 1. `git push origin master`
 
+1. `git push --tags`
+
 Then Deploy
 
 Include the bugfix in develop
