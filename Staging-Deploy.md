@@ -1,4 +1,5 @@
 On local machine
+
 1. `git checkout release-N.x`
 
 1. `git pull origin release-N.x`
