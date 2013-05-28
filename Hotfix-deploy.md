@@ -14,6 +14,10 @@ Merge changes back into master
 
 1. `git tag -a vN.x.y -m 'Hotfix for release vN.x.y'`
 
+1. `git push origin master`
+
+Deploy
+
 Include the bugfix in develop
 
 1. `git checkout develop`
