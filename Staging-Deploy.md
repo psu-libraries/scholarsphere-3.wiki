@@ -1,17 +1,17 @@
 On local machine
-1. git checkout release-N.x
+1. `git checkout release-N.x`
 
-1. git pull origin release-N.x
+1. `git pull origin release-N.x`
 
-1. git checkout master
+1. `git checkout master`
 
-1. git merge release-N.x
+1. `git merge release-N.x`
 
-1. run tests
+1. `run tests`
 
-1. git tag -a 1.2
+1. `git tag -a 1.2`
 
-1. git push origin master
+1. `git push origin master`
 
 Run the following steps on ss1 and ss2:
 
