@@ -8,6 +8,8 @@ Make changes and test.
 
 Merge changes back into master
 
+1. `git fetch`
+
 1. `git checkout master`
 
 1. `git merge SCM-NNN`
