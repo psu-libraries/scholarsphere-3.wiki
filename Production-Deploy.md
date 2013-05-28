@@ -18,7 +18,7 @@ Run the following steps on ss1prod and ss2prod:
 
 1. (optional if changed) Update solr configs on ss1prod
   ```
-  cp solr_conf/conf/* /opt/heracles/solr/SSprodSolr4/core2/conf/
+  cp solr_conf/conf/* /opt/heracles/solr/SSprodSolr4/core1/conf/
   sudo service tomcat restart
   ```
 
