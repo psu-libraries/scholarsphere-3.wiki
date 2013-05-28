@@ -26,7 +26,11 @@ Then Deploy
 
 Include the bugfix in develop
 
+1. `git fetch`
+
 1. `git checkout develop`
+
+1. `git pull origin develop`
 
 1. `git merge SCM-NNNN`
 
