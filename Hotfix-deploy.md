@@ -16,7 +16,7 @@ Merge changes back into master
 
 1. `git push origin master`
 
-Deploy
+Then Deploy
 
 Include the bugfix in develop
 
