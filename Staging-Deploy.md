@@ -1,4 +1,4 @@
-On local machine
+On local machine (N.x is the current release e.g. 1.6)
 
 1. `git checkout release-N.x`
 
