@@ -1,3 +1,18 @@
+On local machine
+1. git checkout release-N.x
+
+1. git pull origin release-N.x
+
+1. git checkout master
+
+1. git merge release-N.x
+
+1. run tests
+
+1. git tag -a 1.2
+
+1. git push origin master
+
 Run the following steps on ss1 and ss2:
 
 1. `sudo su - tomcat`
@@ -6,10 +21,10 @@ Run the following steps on ss1 and ss2:
 
 1. `git fetch`
 
-1. `git checkout release-#`
+1. `git checkout master`
 
-1. pull latest changes from release from origin 
-    * git pull origin release-#
+1. pull latest changes from master from origin 
+    * git pull origin master
 
 1. (optional if changed) Update solr configs on ss1stage
   `cp solr_conf/conf/* /opt/heracles/solr/SSstagingSolr4/core1/conf/`
