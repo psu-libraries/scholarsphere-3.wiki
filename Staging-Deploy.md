@@ -10,9 +10,11 @@ On local machine
 
 1. `run tests`
 
-1. `git tag -a 1.2`
+1. `git tag -a -a v1.4 -m 'my version 1.4`
 
 1. `git push origin master`
+
+1. `git push --tags`
 
 Run the following steps on ss1 and ss2:
 
