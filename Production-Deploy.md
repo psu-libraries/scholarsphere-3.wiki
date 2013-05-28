@@ -13,7 +13,8 @@ Run the following steps on ss1prod and ss2prod:
    ```
 
 1. pull latest changes from release from origin 
-    * git pull origin release-#
+    
+   `git pull origin release-#`
 
 1. (optional if changed) Update solr configs on ss1prod
   ```
@@ -22,4 +23,5 @@ Run the following steps on ss1prod and ss2prod:
   ```
 
 1. run the stagin deploy script 
+
    `./script/deploy_production.sh`
