@@ -1,5 +1,7 @@
 Branching model for Hotfix based off: http://nvie.com/posts/a-successful-git-branching-model/
 
+**Make sure to make hotfix changes in a separate branch so they can be merged back into develop and master separately.**
+
 1. `git checkout -b SCM-NNN`
 
 Make changes and test.
