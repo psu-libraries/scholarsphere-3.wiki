@@ -10,7 +10,7 @@ On local machine
 
 1. `run tests`
 
-1. `git tag -a -a v1.4 -m 'my version 1.4`
+1. `git tag -a -a vN.x -m 'my version N.x`
 
 1. `git push origin master`
 
