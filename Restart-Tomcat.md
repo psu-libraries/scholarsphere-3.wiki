@@ -11,3 +11,8 @@ ll /var/lock/subsys/tomcat
 ```
 
 Remove files and restart
+
+```
+sudo rm /var/run/tomcat.pid /var/lock/subsys/tomcat
+sudo service tomcat restart
+```
