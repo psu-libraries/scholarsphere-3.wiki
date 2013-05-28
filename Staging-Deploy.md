@@ -11,7 +11,7 @@ Run the following steps on ss1 and ss2:
 1. pull latest changes from release from origin 
     * git pull origin release-#
 
-1. (optional if changed) Update solr configs
+1. (optional if changed) Update solr configs on ss1stage
   `cp solr_conf/conf/* /opt/heracles/solr/SSstagingSolr4/core1/conf/`
   `sudo service tomcat restart`
 
