@@ -12,6 +12,8 @@ Merge changes back into master
 
 1. `git checkout master`
 
+1. `git pull origin master`
+
 1. `git merge SCM-NNN`
 
 1. `git tag -a vN.x.y -m 'Hotfix for release vN.x.y'`
