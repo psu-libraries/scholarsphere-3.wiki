@@ -10,7 +10,7 @@ On local machine (N.x is the current release e.g. 1.6)
 
 1. `run tests`
 
-1. `git tag -a -a vN.x -m 'my version N.x`
+1. `git tag -a vN.x -m 'my version N.x`
 
 1. `git push origin master`
 
