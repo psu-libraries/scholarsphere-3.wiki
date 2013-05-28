@@ -8,7 +8,7 @@ On local machine (N.x is the current release e.g. 1.6)
 
 1. `git merge release-N.x`
 
-1. `run tests`
+1. run tests `rspec` `cucumber`
 
 1. `git tag -a vN.x -m 'Tagging release N.x'`
 
