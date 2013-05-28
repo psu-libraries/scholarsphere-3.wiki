@@ -34,3 +34,8 @@ Include the bugfix in develop
 
 1. `git merge SCM-NNNN`
 
+Now the hotfix branch can be deleted
+
+1. `git branch -D SCM-NNNN`
+
+1. `git push origin :SCM-NNNN`
