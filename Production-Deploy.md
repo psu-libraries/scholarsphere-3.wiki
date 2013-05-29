@@ -25,3 +25,5 @@ Run the following steps on ss1prod and ss2prod:
 1. run the stagin deploy script 
 
    `./script/deploy_production.sh`
+
+   * **Note** You may have to wait for resolrize before you data show in the system if the solr schema changed.
