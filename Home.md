@@ -15,7 +15,7 @@
 * [[Test-Deploy]]
 * [[Staging-Deploy]]
 * [[Production-Deploy]]
-* [[Demo Deploy]]
+* [[Deploy Demo]]
 * [[Release-Deploy]]
 * [[Hotfix-Deploy]]
 * [[Activity Stream Notes]]
