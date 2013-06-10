@@ -2,7 +2,7 @@ _Initial Draft_
 
 # Once
 1. git clone git@github.com:psu-stewardship/sufia.git
-1. git remote add upstream git@github.com/projecthydra/sufia.git
+1. git remote add upstream git://github.com/projecthydra/sufia.git
 1. git submodule init
 1. git submodule update
 
