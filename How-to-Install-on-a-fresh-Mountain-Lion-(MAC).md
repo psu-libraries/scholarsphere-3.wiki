@@ -12,7 +12,7 @@ Many of these steps were taken from here and or reference this document: http://
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
 1.  run `brew install clamav`
-1.  edit /usr/local/Cellar/clamav/0.97.7/etc/freshclam.conf and remove the line Example
+1.  run `perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf`
 1.  run `freshclam`
 1.  run `brew install mysql`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
@@ -24,7 +24,7 @@ Many of these steps were taken from here and or reference this document: http://
 1.  run `brew install redis`
 1.  run `ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents`
 1.  run `launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist`
-1.  run `brew install imagemagick --with-ghostscript --with-jp2`
+1.  run `brew install imagemagick --with-ghostscript --with-x11 --with-tiff --with-jp2`
 1.  download fits from https://code.google.com/p/fits/downloads/list and unzip locally
 1.  add the path to fits in your PATH
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
