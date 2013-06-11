@@ -5,6 +5,7 @@ _Initial Draft_
 1. git remote add upstream git://github.com/projecthydra/sufia.git
 1. git submodule init
 1. git submodule update
+1. rake jetty:config
 
 ## Before each update
 1. git pull upstream master
