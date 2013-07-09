@@ -16,3 +16,12 @@ Remove files and restart
 sudo rm /var/run/tomcat.pid /var/lock/subsys/tomcat
 sudo service tomcat restart
 ```
+
+If solr still wil not restart:
+
+```
+   cd /opt/heracles/solr
+   find . -name \*lock
+   sudo rm ./SSqaSolr4/core1/data/index/write.lock
+   sudo /etc/init.d/tomcat restart
+```
