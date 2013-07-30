@@ -2,7 +2,9 @@ Branching model for Hotfix based off: http://nvie.com/posts/a-successful-git-bra
 
 **Make sure to make hotfix changes in a separate branch so they can be merged back into develop and master separately.**
 
-1. `git checkout -b SCM-NNN`
+1. Pull latest into master: `git checkout master`, then `git pull origin master`
+
+1. Branch from **master**, not from develop: `git checkout -b SCM-NNN master`
 
 Make changes and test.
 
