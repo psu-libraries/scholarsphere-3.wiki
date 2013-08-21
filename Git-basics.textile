@@ -38,7 +38,7 @@ Additionally, *every* commit should reference or close a bug or feature request 
 
 You've committed your changes to your local git repo but you haven't yet published, or "pushed," your changes back to the Redmine repository. No one but you has access to your changes at the moment. Before you push, it's worth making sure that your local repo has the latest commits from origin.
 
-bc. git pull origin develop --rebase
+bc. git pull --rebase origin develop
 
 A pull fetches changes from the develop branch of the origin repository (on Github) and merges them into your repository. This brings your local repository in sync with everyone else's ScholarSphere code on Github. Now you're ready to push your commits up to Github, making them visible on our Redmine installation and available to the rest of the development team.
 
