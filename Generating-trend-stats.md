@@ -24,3 +24,5 @@ File.open('deposits.csv', 'w') do |f|
   created_map.each_entry { |date,count| f.write("#{date},#{count}\n") }
 end
 ```
+
+(This should probably be a rake task, eh?)
