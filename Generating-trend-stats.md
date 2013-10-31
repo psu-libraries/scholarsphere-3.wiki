@@ -26,3 +26,5 @@ end
 ```
 
 (This should probably be a rake task, eh?)
+
+Then import these CSV files into a spreadsheet of your choice. I use Google Drive, which lets me generate and publish zoomable charts.  Done!
