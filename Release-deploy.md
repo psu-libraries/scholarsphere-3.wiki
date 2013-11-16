@@ -8,9 +8,7 @@
 * <code>git push github --tags</code>
 
 ## Deploy to environments
-* login into test machine
-* change to system user for scholarsphere
-* move to root directory for repo
-* <code>git pull origin master</code>
-* <code>git fetch --tags</code>
-* <code>run deploy script</code>
+`cap -s branch=[branchname] [environment] deploy`
+
+
+
