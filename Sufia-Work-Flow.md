@@ -16,7 +16,9 @@ _Initial Draft_
 1. rake clean spec 
 1. git push origin master
 1. git checkout -b "my branch"
-1. edit scholarsphere Gemfile to point to local sufia (:path=>../sufia)
+1. edit scholarsphere Gemfile to point to local sufia 
+`gem 'sufia', :path => '../sufia'`
+
 1. Make your changes
 1. verify change in scholarsphere
 1. rake spec (run a single test by using: RAILS_ROOT=spec/internal rspec test) (in sufia)
