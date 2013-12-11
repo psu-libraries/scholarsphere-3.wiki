@@ -13,7 +13,6 @@
 * [[Add Remove Facets]]
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
-* [[Test-Deploy]]
 * [[Staging-Deploy]]
 * [[Production-Deploy]]
 * [[Deploy Demo]]
