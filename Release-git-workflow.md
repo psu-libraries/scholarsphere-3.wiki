@@ -47,5 +47,5 @@ Assuming you don't have the master branch locally, you'll need to get that branc
 `git push origin develop`
 
 ### Clean up
-1. Delete local and remote rel-1.x branches
-1. Don't forget to make sure qa probably running master branch and you may want to switch back to develop
+1. Delete local **and** remote rel-1.x.0 branches
+1. Don't forget to make sure qa is running the branch you want it to be running, it may be running out of master or rel-1.x.0 because of the release schedule.
