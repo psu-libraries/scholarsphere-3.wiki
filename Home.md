@@ -14,7 +14,7 @@
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
 * [[Update Solr Configs]]
-* [[Release-Deploy]]
+* [[Tagging A Release Branch]]
 * [[Hotfix Git Workflow]]
 * [[Capistrano Deploy Notes]]
 * [[Activity Stream Notes]]
