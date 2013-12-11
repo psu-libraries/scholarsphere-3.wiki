@@ -10,5 +10,7 @@
 ## Deploy to environments
 `cap -s branch=[branchname] [environment] deploy`
 
+[[Capistrano Deploy Notes]]
+
 
 
