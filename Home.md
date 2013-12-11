@@ -14,20 +14,19 @@
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
 * [[Update Solr Configs]]
-* [[Tagging A Release Branch]]
-* [[Hotfix Git Workflow]]
-* [[Capistrano Deploy Notes]]
 * [[Activity Stream Notes]]
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
-* [[Creating a Release Branch]]
 
 ## Installation Notes
 
 * [[How to Install on a fresh Mountain Lion (MAC)]]
 
 ## Release Notes
-
+* [[Creating a Release Branch]]
+* [[Tagging A Release Branch]]
+* [[Hotfix Git Workflow]]
+* [[Capistrano Deploy Notes]]
 * [[Migrating to 1.5]]
 
 ## Version Control
