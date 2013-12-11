@@ -14,7 +14,6 @@
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
 * [[Update Solr Configs]]
-* [[Deploy Demo]]
 * [[Release-Deploy]]
 * [[Hotfix Git Workflow]]
 * [[Capistrano Deploy Notes]]
