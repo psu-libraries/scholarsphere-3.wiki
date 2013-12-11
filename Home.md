@@ -13,7 +13,6 @@
 * [[Add Remove Facets]]
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
-* [[Staging-Deploy]]
 * [[Update Solr Configs]]
 * [[Deploy Demo]]
 * [[Release-Deploy]]
