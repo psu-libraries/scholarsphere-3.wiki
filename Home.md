@@ -14,7 +14,7 @@
 * [[GenericFile Create Disabled]]
 * [[Hydra Middleware Example]]
 * [[Staging-Deploy]]
-* [[Production-Deploy]]
+* [[Update Solr Configs]]
 * [[Deploy Demo]]
 * [[Release-Deploy]]
 * [[Hotfix Git Workflow]]
