@@ -19,7 +19,7 @@
 * [[Deploy Demo]]
 * [[Release-Deploy]]
 * [[Hotfix Git Workflow]]
-* [[Capistrano Deploy]]
+* [[Capistrano Deploy Notes]]
 * [[Activity Stream Notes]]
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
