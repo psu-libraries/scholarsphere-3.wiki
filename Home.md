@@ -18,7 +18,7 @@
 * [[Production-Deploy]]
 * [[Deploy Demo]]
 * [[Release-Deploy]]
-* [[Hotfix-Deploy]]
+* [[Hotfix Git Workflow]]
 * [[Activity Stream Notes]]
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
