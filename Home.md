@@ -26,6 +26,7 @@
 * [[Creating a Release Branch]]
 * [[Tagging A Release Branch]]
 * [[Hotfix Git Workflow]]
+* [[Release Git Workflow]]
 * [[Capistrano Deploy Notes]]
 * [[Migrating to 1.5]]
 
