@@ -16,9 +16,6 @@ Other helpful deployment options
 `cap [environment] rbenv:update` &
 `cap [environment] rbenv:setup`
 
-* Update deploy.rb
-Modify the version number on this line `set :rbenv_ruby_version, "2.0.0-p353"`
-
 * On local machine: update rbenv / ruby
 `cd ~/.rbenv/plugins/ruby-build/`
 `git pull`
