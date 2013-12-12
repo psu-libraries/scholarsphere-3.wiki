@@ -13,7 +13,7 @@ Other helpful deployment options
 * Update the .ruby-version file
 
 * update rbenv and ruby-build to know of newer versions
-`cap [environment] rbenv:update`
+`cap [environment] rbenv:update` &
 `cap [environment] rbenv:setup`
 
 * Update deploy.rb
