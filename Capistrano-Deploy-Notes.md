@@ -14,6 +14,7 @@ Other helpful deployment options
 
 * update rbenv and ruby-build to know of newer versions
 `cap [environment] rbenv:update`
+`cap [environment] rbenv:setup`
 
 * Update deploy.rb
 Modify the version number on this line `set :rbenv_ruby_version, "2.0.0-p353"`
