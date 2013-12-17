@@ -20,7 +20,7 @@ File.open('deposits.csv', 'w') do |f|
   created_json = open(created_url).read
   created_tuples = JSON.parse(created_json)['terms'][created_key]
   created_hash = Hash[*created_tuples]
-  created_hash.map { |date,count| created_map[date.strftime('%m/%d/%Y')] += 1 }
+  created_hash.map { |date,count| created_map[Date.parse(date).strftime('%m/%d/%Y')] += 1 }
   created_map.each_entry { |date,count| f.write("#{date},#{count}\n") }
 end
 ```
