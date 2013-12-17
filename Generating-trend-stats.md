@@ -1,4 +1,4 @@
-Start up a Rails console.
+Start up a Rails console (on a prod box, as the right user, from the right directory): `RAILS_ENV=production rails c`
 
 Use this to spit out CSV for user registrations over time:
 
