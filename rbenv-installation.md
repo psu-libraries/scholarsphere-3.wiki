@@ -1,1 +1,1 @@
-rbenv installation followed these [steps](https://github.com/sstephenson/rbenv#installation)
+rbenv installation is completed by following these [steps](https://github.com/sstephenson/rbenv#installation)
