@@ -54,7 +54,6 @@ h2. Run tests, and if they pass, push to github
 
 <pre>
 user@host:~/workspace/scholarsphere (develop)$ rspec
-user@host:~/workspace/scholarsphere (develop)$ cucumber
 user@host:~/workspace/scholarsphere (develop)$ git push origin develop
 </pre>
 
