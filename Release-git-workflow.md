@@ -10,8 +10,6 @@ Assuming you don't have the master branch locally, you'll need to get that branc
 `git merge rel-<1.x.0>`
 1. Run spec tests
 `rspec`
-1. Run cucumber tests
-`bundle exec cucumber`
 1. Tag master branch with release 
 `git tag -a -m "Tagging release 1.x.0" v1.x.0`
 1. Push changes made to master to remote repository
@@ -41,7 +39,6 @@ Assuming you don't have the master branch locally, you'll need to get that branc
 
 1. Run tests
 `rspec`
-`bundle exec cucumber`
 
 1. Push changes up to develop
 `git push origin develop`
