@@ -12,9 +12,10 @@ Many of these steps were taken from here and or reference this document: http://
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
 1.  run `brew install clamav`
-1.  run `/usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf` 
-1.  run `/usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf` 
-1.  run `perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf`
+1.  create configuration files for freshclam
+```cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
+cp/usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
+perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf```
 1.  run `freshclam`
 1.  run `brew install mysql`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
