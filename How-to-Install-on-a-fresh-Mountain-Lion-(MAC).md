@@ -51,8 +51,7 @@ cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
 1. run `rake scholarsphere:generate_secret`
 1. run `rake db:migrate`
 1. run `RAILS_ENV=test rake db:migrate`
-1. run `git submodule init`
-1. run `git submodule update`
+1. run `rake jetty:clean`
 1. run `rake jetty:config`
 1. run `rake jetty:start`
 1. run `resque-pool --daemon --environment development start`
