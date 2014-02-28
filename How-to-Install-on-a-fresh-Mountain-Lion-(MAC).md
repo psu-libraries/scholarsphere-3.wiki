@@ -41,6 +41,7 @@ cp config/fedora.yml.sample config/fedora.yml
 cp config/solr.yml.sample config/solr.yml
 cp config/redis.yml.sample config/redis.yml
 cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
+cp config/devise.yml.sample config/devise.yml
 ```
 1.  edit config/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
     Modify /path/to in the socket to be /tmp
