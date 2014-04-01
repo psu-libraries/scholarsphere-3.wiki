@@ -9,18 +9,43 @@ Other helpful deployment options
 
 
 ***
-## Update ruby version for rbenv through Capistrano
-* Update the .ruby-version file
-    * On local machine: update rbenv / ruby
-    `cd ~/.rbenv/plugins/ruby-build/`
-    `git pull`
-    
-    * Ensure project .ruby-version points to new version then:
-    `gem install bundler`
-    `bundle install`    
+## Update ruby version for a given project
+* Before you update via Capistrano remotely you must make some changes locally first.
+    * Update the projects .ruby-version file
+    * Update rbenv / ruby so that the required version is available to install (if needed).
+      * For Linux:
 
-* update rbenv and ruby-build to know of newer versions
-`cap [environment] rbenv:update` &
-`cap [environment] rbenv:setup`
+        ~~~ sh
+        cd ~/.rbenv/plugins/ruby-build/
+        git pull
+        ~~~
+      * For Mac: (https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x)
+
+        ~~~ sh
+        brew update
+        brew install rbenv ruby-build
+        ~~~
+    * Update ruby
+
+     ~~~ sh
+     cd [into project directory]
+     rbenv install  [ will automatically install the version listed in your file: .ruby-version]
+     ~~~
+      
+    * Install bundler:
+
+     ~~~ sh
+     gem install bundler
+     rbenv rehash
+     bundle install
+     ~~~
+* Push changes to your repository.
+* Now you can update your applications remote installations of rbenv & ruby:
+
+     ~~~ sh
+     cap [environment] rbenv:update
+     cap [environment] rbenv:setup
+     ~~~
 
 * Continue on with normal deployment.
+* These steps were condensed from https://github.com/sstephenson/rbenv
