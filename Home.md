@@ -21,6 +21,7 @@
 ## Installation Notes
 
 * [[How to Install on a fresh Mountain Lion (MAC)]]
+* [[RVM to RBenv]]
 
 ## Release Notes
 * [[Creating a Release Branch]]
