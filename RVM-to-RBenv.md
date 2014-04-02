@@ -10,18 +10,23 @@ sudo rm /etc/rvmrc ~/.rvmrc /etc/profile.d/rvm.sh
 
 shutdown your terminal
 
-1. Install RBenv
+2. Install RBenv
 ```
 brew update
 brew install rbenv ruby-build
-rbenv install ruby 2.0.0p353
-gem install bundler
-rbenv rehash
-rbenv global 2.0.0p353
 ```
 
+`vi ~/.bashrc` add to the end `eval "$(rbenv init -)"`
 
-1. [Optional] You will need to run bundle exec before each command.  You may locally alias your commands to include bundle exec, but you need to remember to use bundle exec on the servers.
+```
+. ~/.bashrc
+rbenv install ruby 2.0.0-p353
+gem install bundler
+rbenv rehash
+rbenv global 2.0.0-p353
+```
+
+3. [Optional] You will need to run bundle exec before each command.  You may locally alias your commands to include bundle exec, but you need to remember to use bundle exec on the servers.
 You can add these lines to your ~/.bash_aliases
 ```
 alias be="bundle exec"
