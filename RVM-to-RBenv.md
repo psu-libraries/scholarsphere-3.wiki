@@ -27,12 +27,12 @@
     rbenv global 2.0.0-p353
     ```
 
-3. [Optional] You will need to run bundle exec before each command.  You may locally alias your commands to include bundle exec, but you need to remember to use bundle exec on the servers.
+3. [Optional] You will need to run bundle exec before each command.  You may locally alias your commands to         include bundle exec, but you need to remember to use bundle exec on the servers.
 You can add these lines to your ~/.bash_aliases
-```
-alias be="bundle exec"
-alias rake="be rake"
-alias rails="be rails"
-alias rspec="be rspec"
-alias cap="be cap"
-```  
+   ```
+   alias be="bundle exec"
+   alias rake="be rake"
+   alias rails="be rails"
+   alias rspec="be rspec"
+   alias cap="be cap"
+   ```  
