@@ -23,7 +23,7 @@ Other helpful deployment options
 
         ~~~ sh
         brew update
-        brew install rbenv ruby-build
+        brew upgrade rbenv ruby-build
         ~~~
     * Update ruby
 
