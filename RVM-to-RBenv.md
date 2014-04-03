@@ -1,33 +1,29 @@
 1. Remove RVM
-    Go to Home directory
-    ```
-    rvm implode
-    sudo rm /etc/rvmrc ~/.rvmrc /etc/profile.d/rvm.sh
-    ```
-    `edit ~/.bash_profile ~/.bashrc` and remove any rvm references    
 
-    `sudo vi /ect/profile` and remove any rvm rerences
+    remove rvm: `rvm implode`
+
+    remove some residual files: `sudo rm /etc/rvmrc ~/.rvmrc /etc/profile.d/rvm.sh && rm -rf ~/.rvm`
+    
+    remove any rvm references: `vi ~/.bash_profile ~/.bashrc`    
+
+    remove any rvm references: `sudo vi /ect/profile`
 
     shutdown your terminal
 
-1. Install RBenv
-    ```
-    brew update
-    brew install rbenv ruby-build
-    ```
+2. Install rbenv and setup environment
 
-    `vi ~/.bashrc` add to the end `eval "$(rbenv init -)"`
+   Follow instructions at [https://github.com/sstephenson/rbenv](https://github.com/sstephenson/rbenv)
 
+3. Install ruby and bundler (the version is an example, `rbenv install --list` for complete list)
     ```
-    . ~/.bashrc
     rbenv install 2.0.0-p353
+    rbenv global 2.0.0-p353
     rbenv rehash
     gem install bundler
     rbenv rehash
-    rbenv global 2.0.0-p353
     ```
 
-3. [Optional] You will need to run bundle exec before each command.  You may locally alias your commands to         include bundle exec, but you need to remember to use bundle exec on the servers.
+4. [Optional] You will need to run bundle exec before each command.  You may locally alias your commands to         include bundle exec, but you need to remember to use bundle exec on the servers.
 You can add these lines to your ~/.bash_aliases
    ```
    alias be="bundle exec"
@@ -35,4 +31,6 @@ You can add these lines to your ~/.bash_aliases
    alias rails="be rails"
    alias rspec="be rspec"
    alias cap="be cap"
-   ```  
+   ```
+
+Or you can try using binstubs, [https://github.com/sstephenson/rbenv/wiki/Understanding-binstubs](https://github.com/sstephenson/rbenv/wiki/Understanding-binstubs)
