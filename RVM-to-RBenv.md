@@ -20,7 +20,7 @@
 
     ```
     . ~/.bashrc
-    rbenv install ruby 2.0.0-p353
+    rbenv install 2.0.0-p353
     rbenv rehash
     gem install bundler
     rbenv rehash
