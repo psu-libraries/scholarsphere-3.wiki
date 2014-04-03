@@ -1,4 +1,4 @@
-1. Remove RVM
+1. If RVM is installed, remove it, otherwise goto step 2.
 
     remove rvm: `rvm implode`
 
