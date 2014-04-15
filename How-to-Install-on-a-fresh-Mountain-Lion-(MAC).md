@@ -3,11 +3,11 @@ Many of these steps were taken from here and or reference this document: http://
 1.  Follow step 1 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1) to install xcode
 1.  Follow step 2 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-2) to verify gcc
 1.  su to an admin user
-1.  Run the ruby -e step from step 3 (http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-3)
+1.  Run the ruby -e step from (http://brew.sh/)
 1.  exit out of the su
-1.  run brew doctor and follow the rest of step 3
-1.  Follow step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
-1.  Follow step 5 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-5)
+1.  run brew doctor 
+1.  Install Git by following step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
+1.  Configure Git by follow step 5 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-5)
 1.  Run Steps to install RBenv (https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x)
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
