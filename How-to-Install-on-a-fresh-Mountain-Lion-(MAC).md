@@ -8,7 +8,7 @@ Many of these steps were taken from here and or reference this document: http://
 1.  run brew doctor and follow the rest of step 3
 1.  Follow step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
 1.  Follow step 5 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-5)
-1.  run `$ \curl -L https://get.rvm.io | bash -s stable --rails`
+1.  **** Here should include rbenv instead of rvm **** run `$ \curl -L https://get.rvm.io | bash -s stable --rails`
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
 1.  run `brew install clamav`
