@@ -59,6 +59,14 @@ cp config/devise.yml.sample config/devise.yml
 1. run `resque-pool --daemon --environment development start`
 1. run `rails server`
 
-# Developer tools:  
+# Running the Application Locally  
 
-To login locally we recommend the modHeaders chrome plugin or the Modify Header Firefox plugin.  Note: This will only work in the rails development environment.
+When running the app locally in development, you need to spoof the LDAP integration.  Use the modHeaders plugin for Chrome, or the Modify Header plugin for Firefox.  This is only when running in development mode when you need to look at the application in a complete web environment.
+
+### Configuring
+
+Configure the plugin (either for Chrome or Firefox) by setting the REMOTE_USER variable.  Ex:
+
+    REMOTE_USER = "xyz123"
+
+Use your Penn State ID for the user.  If you have authenticated to PSU services, such as Webmail, then reloading the Scholarsphere homepage will use that authentication token and you will appear as logged in using the same user with which you authenticated earlier.
