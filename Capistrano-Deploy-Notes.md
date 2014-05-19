@@ -1,3 +1,7 @@
+This Wiki Page includes both [Normal Deployment](normal) and [Update ruby version for a given project](ruby)
+
+<a name="normal"></a>
+## Normal Deployment
 Deploy command where environment is one of qa|staging|demo|production:
 `cap [environment] deploy`
 
@@ -16,6 +20,7 @@ Other helpful deployment options
 
 
 ***
+<a name="ruby"></a>
 ## Update ruby version for a given project
 * Before you update via Capistrano remotely you must make some changes locally first.
     * Update the projects .ruby-version file
