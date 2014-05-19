@@ -1,4 +1,4 @@
-This Wiki Page includes both [Normal Deployment](normal) and [Update ruby version for a given project](ruby)
+This Wiki Page includes both [Normal Deployment](#normal) and [Update ruby version for a given project](#ruby)
 
 <a name="normal"></a>
 ## Normal Deployment
