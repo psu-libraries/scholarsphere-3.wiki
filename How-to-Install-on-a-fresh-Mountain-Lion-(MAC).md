@@ -29,11 +29,14 @@ Many of these steps were taken from here and or reference this document: http://
 1.  run `brew install redis`
 1.  run `ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents`
 1.  run `launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist`
+1.  Install XQuarts from https://xquartz.macosforge.org/ (required by ImageMagick) 
 1.  run `brew install imagemagick --with-ghostscript --with-x11 --with-tiff --with-jp2`
 1.  run `brew install ffmpeg --with-tools --with-fdk-aac --with-libvorbis --with-libvpx`
 1.  download fits from https://code.google.com/p/fits/downloads/list and unzip locally
+1.  mark fits.sh as executable `chmod u+x /usr/local/fits-0.6.2/fits.sh`
 1.  add the path to fits in your PATH
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
+1.  install bundler `gem install bundler`
 1.  run `bundle install`
 1.  To copy the config files to the local location run: 
 ```
