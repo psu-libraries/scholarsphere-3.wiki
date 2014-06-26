@@ -1,1 +1,1 @@
-Take picture of whiteboard in E-20 Paterno and work from there.  (Or just link to a Hydra version of this.)
+There are several good diagrams on the DuraSpace wiki, in particular take a look at the [Technical Framework and its Parts] (https://wiki.duraspace.org/display/hydra/Technical+Framework+and+its+Parts) page. The PowerPoint and Hierarchy of promises referenced in this page are also a good place to start. 
