@@ -16,7 +16,7 @@ Many of these steps were taken from here and or reference this document: http://
 1.  create configuration files for freshclam
   ```
   cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf  
-  cp/usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf  
+  cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf  
   perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
   ```
 1.  run `freshclam`
