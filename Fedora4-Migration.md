@@ -11,9 +11,9 @@ Currently we have descriptive terms stored in datastreams:
   * properties
   * characterization
 The mapping process will either:
-  1. convert all the terms to triples
-  2. convert some terms and store the existing datastream as a new node in Fedora4
-  3. convert no terms to triples and store the existing datastream as a new node in Fedora4
+1. convert all the terms to triples
+1. convert some terms and store the existing datastream as a new node in Fedora4
+1. convert no terms to triples and store the existing datastream as a new node in Fedora4
 
 ### descMetadata
 Since all these terms are Dublin Core, the process is straight-forward: convert all the terms in the datastream to RDF triples.
