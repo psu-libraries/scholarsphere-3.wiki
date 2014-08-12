@@ -1,10 +1,16 @@
 # Overview
 
-## Blockers
+## Outstanding Questions
 
-## Todos
+### Auditing
 
- 
+While Fedora3 keeps track of checksums on all datastreams, ScholarSphere's AuditJob will run fixity checks on all the files in the repository.  One of the new features in Fedora4 is that it will run fixity checks as well and return the status of a file.  We could adjust ScholarSphere's behavior to make use of this new functionality in Fedora4.
+
+### Versioning
+
+Fedora4 will track versions of objects, both by the changes in its properties, i.e. the RDF triples that are used to describe, and the content objects that are associated with it, such as a binary file.  It is unclear at present how some of the behaviors work.  For example, a binary file that is part of a GenericFile object would be a datastream in Fedora3, but is now a related child node in Fedora4.  If the content of that file changes, the version of the node changes, but it is unclear if the parent node's version changes as well.
+
+In migrating ScholarSphere to Fedora4, we will also need to preserve the versions of content datastreams as _versioned nodes_ in Fedora4.  It is unclear at present how to accomplish this.
 
 ## Actions
 
