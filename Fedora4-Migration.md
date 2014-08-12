@@ -16,7 +16,7 @@ Fedora3 allowed us to postpone batch creation until all the files had been uploa
 
 Fedora4 uses Modeshape as the underlying structure of the repository.  Because Modeshape is a hierarchy, all objects must point to an originating parent or node, and the entire repository would have one node as its first point of origin.  In Fedora3, this concept is absent and the structure is essentially flat.  The simplest mapping of a Fedora3 repository to Fedora4 would stipulate that every object be a part of the root node, potentially creating a root node with many child nodes.
 
-Because Modeshape's performance may suffer if there are too many nodes attached to one parent, intermediate nodes should be created to disperse the "width" of the hierarchy into a greater depth.  These intermediate nodes are inconsequential to the repository and do not need to reflect any implied structure or meaning.  The easiest way to build a deep enough hierarchy is to create pair trees using the Noid.  For example, `abcd1234` would be split into four levels: `ab` :arrow_right: `cd` :arrow_right: `12` :arrow_right: `34` and the last node would contain the object.
+Because Modeshape's performance may suffer if there are too many nodes attached to one parent, intermediate nodes should be created to disperse the "width" of the hierarchy into a greater depth.  These intermediate nodes are inconsequential to the repository and do not need to reflect any implied structure or meaning.  The easiest way to build a deep enough hierarchy is to create pair trees using the Noid.  For example, `abcd1234` would be split into four levels: `/ab/cd/12/34/` and the last node would contain the object.
 
 ### Descriptive Metadata to RDF
 
