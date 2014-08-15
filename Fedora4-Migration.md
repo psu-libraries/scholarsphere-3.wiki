@@ -11,6 +11,29 @@ Each have their pros and cons, and it will be determined later which process wou
 
 At present, ScholarSphere's repository contains approximately 3900 Fedora objects and occupies 18 GB for disk space.  These figures present no issues with system resources and we should expect no limitations when duplicating this amount of data and structure into a new Fedora4 repository. 
 
+# Schedule
+
+Without assigning any dates and assuming everything is TBD, the overall to-do list would be:
+
+## R&D
+
+1. Update current Fedora3 to latest 3.x version
+1. Deploy Fedora4
+1. Decide on RDF implementation for descriptive elements
+1. Begin testing migration and verification process
+
+## Production Deployment
+
+1. Identify time period for migration
+1. Disable ScholarSphere and Fedora3 services
+1. Migrate and verify
+1. Reenable ScholarSphere; Fedora3 is read-only
+
+## Post-Migration
+
+1. Re-evaluate and re-verify migration via user feedback
+1. Retire Fedora3
+
 # Outstanding Questions
 
 Things to which we need answers or about which we don't know enough.
