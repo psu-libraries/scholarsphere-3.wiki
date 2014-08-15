@@ -91,6 +91,14 @@ The properties *datastream* in Scholarsphere is a "grab bag" of terms mostly use
 ### characterization
 FITS creates this, as an xml datastream, and as far as we know, there is no RDF implementation of it.  Furthermore, creating one might be problematic.  The current plan is to use option 2, from above, and convert some terms to RDF such as mime type and others, then store the entire FITS xml as a new content node in Fedora4.
 
+## Object Relationships
+
+Relationships between existing objects in Fedora3 are defined in the RELS-EXT datastream and will need to be preserved in Fedora4.  These objects include:
+
+* GenericFile
+* BatchEdit
+* Collection
+
 # Blockers
 
 ## RDF conversion
