@@ -18,6 +18,17 @@ Without assigning any dates and assuming everything is TBD, the overall to-do li
 ## R&D
 
 1. Update current Fedora3 to latest 3.x version
+    * Deploy latest 3.x app
+    * Stop current both old and new Fedora app
+    * Copy/move configs and data from old to new
+    * rebuild index and db using fedora-rebuild.sh
+    * Turn on new fedora app and test.
+    * point SS instances to new Fedora app
+1. upgrade to Java 7
+    * stop tomcat.
+    * update tomcat to use Java7
+    * update JAVA_OPTS to use G1 garbage collection
+    * restart tomcat and test
 1. Deploy Fedora4
 1. Decide on RDF implementation for descriptive elements
 1. Begin testing migration and verification process
