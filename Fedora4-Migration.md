@@ -9,6 +9,8 @@ According to Duraspace's documentation on [Fedora4 migration](https://wiki.duras
 
 Each have their pros and cons, and it will be determined later which process would be the preferred method.  The filesystem projection method uses Fedora4's ability to "project" or inspect a filesystem and ingest its contents.  Here, Fedora4 would consume Fedora3's existing datastream and objectstore directories, then copy and transform the data into a new Fedora4 repository.  The latter method of using Fedora3's API involves Fedora4 interfacing with Fedora3 and gathering/transforming the data that way.
 
+At present, ScholarSphere's repository contains approximately 3900 Fedora objects and occupies 18 GB for disk space.  These figures present no issues with system resources and we should expect no limitations when duplicating this amount of data and structure into a new Fedora4 repository. 
+
 # Outstanding Questions
 
 Things to which we need answers or about which we don't know enough.
@@ -65,3 +67,19 @@ The properties *datastream* in Scholarsphere is a "grab bag" of terms mostly use
 
 ### characterization
 FITS creates this, as an xml datastream, and as far as we know, there is no RDF implementation of it.  Furthermore, creating one might be problematic.  The current plan is to use option 2, from above, and convert some terms to RDF such as mime type and others, then store the entire FITS xml as a new content node in Fedora4.
+
+# Blockers
+
+## RDF conversion
+
+### ActiveFedora, ActiveTripes, and FedoraLens
+
+Converting descriptive xml datastreams to RDF properties requires a number of additions to the ActiveFedora codebase.  Specifically, an integration/replacement of FedoraLens into ActiveTriples.  FedoraLens is a Ruby gem that provides RDF property management to Fedora4 and ActiveTriples is the component to ActiveFedora that allows one to assign these RDF properties as descriptive attributes in their ActiveFedora models.  Once ActiveFedora is fully integrated with Fedora4, we may begin to "translate" the xml-based object attributes for Fedora3 to the RDF-based attributes of Fedora4.
+
+### Rights Metadata
+
+The current rights metadata datastream needs an RDF definition.
+
+## Versioning
+
+How do we maintain versions of existing content datastreams from Fedora3 to Fedora4?
