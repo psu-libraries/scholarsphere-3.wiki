@@ -1,3 +1,14 @@
+# Overview
+
+The process of migrating from Fedora3 to Fedora4 will include a duplication of all content and description from the Fedora3 repository to Fedora4.  During that process, the majority of descriptive information will be reorganized, and essentially rewritten as RDF triples instead of the present xml.  The content, for example the files and images that in the repository, will of course remain unchanged.  Additionally, the versions of each asset currently preserved in ScholarSphere will be carried over to the new Fedora4 repository so users will have access to previous versions of all their deposited assets.
+
+According to Duraspace's documentation on [Fedora4 migration](https://wiki.duraspace.org/display/FF/Fedora+3+to+4+Upgrade+-+Content), the process can happen in one of two ways:
+
+1. migration content using filesystem projection
+1. migration vai Fedora3's API
+
+Each have their pros and cons, and it will be determined later which process would be the preferred method.  The filesystem projection method uses Fedora4's ability to "project" or inspect a filesystem and ingest its contents.  Here, Fedora4 would consume Fedora3's existing datastream and objectstore directories, then copy and transform the data into a new Fedora4 repository.  The latter method of using Fedora3's API involves Fedora4 interfacing with Fedora3 and gathering/transforming the data that way.
+
 # Outstanding Questions
 
 Things to which we need answers or about which we don't know enough.
