@@ -53,7 +53,7 @@ Things to which we need answers or about which we don't know enough.
 
 While Fedora3 keeps track of checksums on all datastreams, ScholarSphere's AuditJob will run fixity checks on all the files in the repository.  One of the new features in Fedora4 is that it will run fixity checks as well and return the status of a file.  We could adjust ScholarSphere's behavior to make use of this new functionality in Fedora4.
 
-More details on the Fixity process in Fedora 4 and how it compares to our approach in Sufia can be found here: https://github.com/psu-stewardship/scholarsphere/wiki/Fixity-in-Sufia-with-Fedora-4
+More details on the Fixity process in Fedora 4 and how it compares to our approach in Sufia can be found here: [[Fixity in Sufia with Fedora 4]]
 
 ## Versioning
 
