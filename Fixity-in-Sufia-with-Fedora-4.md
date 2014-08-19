@@ -44,7 +44,11 @@ TODO: What does the dsChecksumValid process entail? Does it calculate a hash? Do
 
 Fixity in Fedora 4
 =====================
-Fedora 4 provides a built-in mechanism to perform Fixity checks. We can execute these checks via calls to the HTTP API as described on this page https://wiki.duraspace.org/display/FF/RESTful+HTTP+API#RESTfulHTTPAPI-Fixity. The basic call is an HTTP GET request to the path of a document plus the "/fcr:fixity" sufix, for example:
+Fedora 4 provides a built-in mechanism to perform Fixity checks. 
+
+> If your repository is configured to retain multiple copies of binary content, when you request a fixity check of that content, Fedora will run fixity checks against each copy it stores. It will also "self-heal" all copies of the content, if it has a good copy available. https://wiki.duraspace.org/display/FF/Durability
+
+We can execute these checks via calls to the HTTP API as described on this page https://wiki.duraspace.org/display/FF/RESTful+HTTP+API#RESTfulHTTPAPI-Fixity. The basic call is an HTTP GET request to the path of a document plus the "/fcr:fixity" sufix, for example:
 
 	HTTP GET http://someserver/rest/path/to/document/fcr:fixity
 
