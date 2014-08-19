@@ -86,8 +86,7 @@ If we are going to stop using Rubydora once we migrate to Fedora 4 we will need 
 
 We might still need to leave the Fixity checks as background jobs since according to the Fedora documentation 
 
-	"Checking fixity requires retrieving the content from the binary store and may take some time."
-	https://wiki.duraspace.org/display/FF/RESTful+HTTP+API#RESTfulHTTPAPI-Fixity
+> Checking fixity requires retrieving the content from the binary store and may take some time. https://wiki.duraspace.org/display/FF/RESTful+HTTP+API#RESTfulHTTPAPI-Fixity
 
 In our current Fedora 3 data model we have datastreams for many things beside content (e.g. rights, FITS, Rels-Ext, desc_metadata) and I understand that we currently are performing checksum checks on them. If my understanding is correct and the plan is to migrate those other datastreams to Fedora 4 properties we won't be able to perform Fixity checks on them as Fixity checks are only available for datastreams. Will this be a problem for us? Do we need Fixity checks for those non-content datastreams?
 
