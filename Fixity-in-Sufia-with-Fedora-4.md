@@ -37,9 +37,10 @@ The call to `object.class.run_audit(version)` goes back to `sufia-models/app/mod
 
 The call to `version.dsChecksumValid` in turn goes to Rubydora https://github.com/projecthydra/rubydora/blob/master/lib/rubydora/datastream.rb#L54. 
 
-TODO: I am not sure yet how dsChecksumValid in Rubydora (Fedora 3?) is different from the new Fixity endpoint in Fedora 4.
+The following quote describes how the checksumming process works in Fedora 2.2 and seems to be relevant for Fedora 3:
+> When automatic checksumming is enabled, whenever a object is ingested into Fedora, as each datastream is processed, all of the bytes comprising the content of the datastream are passed to the appropriate checksumming algorithm. This algorithm will compute and return a digital signature for the content of the datastream. [...] These computed datastream checksums will then be stored in the XML representation of the digital object. Additionally, whenever a new datastream is added to an existing object (via addDatastream), and whenever a existing datastream is modified (via modifyDatastreamByValue or modifyDatastreambyReference) a new checksum will be computed and stored in the object. http://www.fedora.info/download/2.2/userdocs/server/features/checksumming.html
 
-TODO: What does the dsChecksumValid process entail? Does it calculate a hash? Does it store the hash or only returns it to the client? Does it compares new hash with a previous hash? 
+TODO: I am not sure yet how dsChecksumValid in Rubydora (Fedora 3?) is different from the new Fixity endpoint in Fedora 4.
 
 
 Fixity in Fedora 4
