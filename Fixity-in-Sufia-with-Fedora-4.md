@@ -37,23 +37,28 @@ The call to `object.class.run_audit(version)` goes back to `sufia-models/app/mod
 
 The call to `version.dsChecksumValid` in turn goes to Rubydora https://github.com/projecthydra/rubydora/blob/master/lib/rubydora/datastream.rb#L54 
 
-`def dsChecksumValid`
-`  profile(:validateChecksum=>true)['dsChecksumValid']`
-`end`
+```
+def dsChecksumValid
+    profile(:validateChecksum=>true)['dsChecksumValid']
+end
+```
+
 
 The profile method is also defined in Rubydora's Datastream class https://github.com/projecthydra/rubydora/blob/master/lib/rubydora/datastream.rb#L256-268
 
-`# Retrieve the datastream profile as a hash (and cache it)`
-`# @param opts [Hash] :validateChecksum if you want fedora to validate the checksum`
-`# @return [Hash] see Fedora #getDatastream documentation for keys`
-`def profile opts= {}`
-`    if @profile && !(opts[:validateChecksum] && !@profile.has_key?('dsChecksumValid'))`
-`        ## Force a recheck of the profile if they've passed :validateChecksum and we don't have dsChecksumValid`
-`        return @profile`
-`    end`
-`    return @profile = {} unless digital_object.respond_to? :repository`
-`    @profile = repository.datastream_profile(pid, dsid, opts[:validateChecksum], asOfDateTime)`
-`end`
+```
+# Retrieve the datastream profile as a hash (and cache it)
+# @param opts [Hash] :validateChecksum if you want fedora to validate the checksum
+# @return [Hash] see Fedora #getDatastream documentation for keys
+def profile opts= {}
+    if @profile && !(opts[:validateChecksum] && !@profile.has_key?('dsChecksumValid'))
+        ## Force a recheck of the profile if they've passed :validateChecksum and we don't have dsChecksumValid
+        return @profile
+    end
+    return @profile = {} unless digital_object.respond_to? :repository
+    @profile = repository.datastream_profile(pid, dsid, opts[:validateChecksum], asOfDateTime)
+end
+```
 
 
 The following quote describes how the checksumming process works in Fedora 2.2 and seems to be relevant for Fedora 3:
