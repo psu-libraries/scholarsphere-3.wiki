@@ -24,6 +24,7 @@ perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
 ``` 
 1.  run `freshclam`
 1.  run `brew install mysql`
+1.  run `mkdir -p ~/Library/LaunchAgents`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
 1.  run `mysql -uroot`
 1.  run `CREATE USER 'user'@'localhost' IDENTIFIED BY 'pass';`
