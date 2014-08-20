@@ -24,6 +24,17 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
   perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
   ``` 
 1.  run `freshclam`
+  1. The current version of clamav 0.98.4 has some issues that cause Ruby to throw a "Can't allocate memory" error. To work around this switch to the previous version:
+
+  ```
+  brew versions clamav
+  # if version is 0.98.4 follow these steps
+  cd /usr/local
+  git checkout XXX YYY (where XXX and YYY are the values reported in brew versions clamav for the version that you want to install)
+  brew unlink clamav
+  brew install clamav
+  brew switch clamav 0.98.3
+  ```
 1.  run `brew install mysql`
 1.  run `mkdir -p ~/Library/LaunchAgents`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
