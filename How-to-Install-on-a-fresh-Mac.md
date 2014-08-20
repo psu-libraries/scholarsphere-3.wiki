@@ -74,6 +74,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1. run `rake scholarsphere:generate_secret`
 1. run `rake db:migrate`
 1. run `RAILS_ENV=test rake db:migrate`
+1. run `brew install wget`
 1. run `rake jetty:clean`
 1. run `rake jetty:config`
 1. run `rake jetty:start`
