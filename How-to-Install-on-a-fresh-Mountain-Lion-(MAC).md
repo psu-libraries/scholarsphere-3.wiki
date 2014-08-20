@@ -6,7 +6,7 @@ Many of these steps were taken from here and or reference this document: http://
 1.  Run the ruby -e step from (http://brew.sh/)
 1.  exit out of the su
 1.  run brew doctor 
-  1. you might need to make sure you own the `/usr/local/Cellar` folder so that you don't need to sudo when using brew or bundler. To do this, run the following from a sudo session: `chown -R your_user_name:staff /usr/local/Cellar`
+  1. you might need to make sure you own the `/usr/local/` folder so that you don't need to sudo when using brew or bundler. To do this, run the following: `sudo chown -R your_user_name:staff /usr/local/`
 1.  Install Git by following step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
 1.  Configure Git by follow step 5 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-5)
 1.  Run Steps to install RBenv (https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x)
