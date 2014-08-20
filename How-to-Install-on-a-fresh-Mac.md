@@ -28,9 +28,9 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 
   ```
   brew versions clamav
-  # if version is 0.98.4 follow these steps
+  # if version is 0.98.4 follow these steps to downgrade to 0.98.3
   cd /usr/local
-  git checkout XXX YYY (where XXX and YYY are the values reported in brew versions clamav for the version that you want to install)
+  git checkout XXX YYY (where XXX and YYY are the values for 0.98.3 reported above)
   brew unlink clamav
   brew install clamav
   brew switch clamav 0.98.3
