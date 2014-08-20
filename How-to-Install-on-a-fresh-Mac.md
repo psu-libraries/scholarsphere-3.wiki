@@ -42,7 +42,7 @@ perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
 1.  mark fits.sh as executable `chmod u+x /usr/local/fits-0.6.2/fits.sh`
 1.  add the path to fits in your PATH
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
-1.  install bundler `gem install bundler`
+1.  install bundler `gem install bundler` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `bundle install` on the next step)
 1.  run `bundle install`
 1.  To copy the config files to the local location run: 
 ```
