@@ -20,7 +20,7 @@
 
 ## Installation Notes
 
-* [[How to Install on a fresh Mountain Lion (MAC)]]
+* [[How to Install on a fresh Mac]]
 * [[RVM to RBenv]]
 
 ## Release Notes
