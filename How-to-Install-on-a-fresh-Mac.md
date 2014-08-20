@@ -82,9 +82,15 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 
 # Running the Application Locally  
 
-When running the app locally in development, you need to spoof the LDAP integration.  Use the modHeaders plugin for Chrome, or the Modify Header plugin for Firefox.  This is only when running in development mode when you need to look at the application in a complete web environment.
+When running the app locally in development, you need to spoof the LDAP integration.  Use the *modHeaders* plugin for Chrome, or the *Modify Header* plugin for Firefox.  This is only when running in development mode when you need to look at the application in a complete web environment.
 
-You might consider creating a bash script with the following commands so that Jetty and resque-pool can be restarted next time you reboot your machine: 
+Configure the plugin (either for Chrome or Firefox) by setting the REMOTE_USER variable.  Ex:
+
+    REMOTE_USER = "xyz123"
+
+Use your Penn State ID for the user.  If you have authenticated to PSU services, such as Webmail, then reloading the Scholarsphere homepage will use that authentication token and you will appear as logged in using the same user with which you authenticated earlier.
+
+In addition, you might consider creating a bash script with the following commands so that Jetty and resque-pool can be easily be restarted next time you reboot your machine: 
 
   ```
   cd ~/dev/scholarsphere
@@ -92,10 +98,3 @@ You might consider creating a bash script with the following commands so that Je
   resque-pool --daemon --environment development start
   ```
 
-### Configuring
-
-Configure the plugin (either for Chrome or Firefox) by setting the REMOTE_USER variable.  Ex:
-
-    REMOTE_USER = "xyz123"
-
-Use your Penn State ID for the user.  If you have authenticated to PSU services, such as Webmail, then reloading the Scholarsphere homepage will use that authentication token and you will appear as logged in using the same user with which you authenticated earlier.
