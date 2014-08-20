@@ -17,11 +17,12 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
 1.  run `brew install clamav`
 1.  create configuration files for freshclam
-    ```
-    cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
-    cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
-    perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
-    ``` 
+
+  ```
+  cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
+  cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
+  perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
+  ``` 
 1.  run `freshclam`
 1.  run `brew install mysql`
 1.  run `mkdir -p ~/Library/LaunchAgents`
@@ -43,19 +44,17 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
 1.  install bundler `gem install bundler` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `bundle install` on the next step)
 1.  run `bundle install`
-1.  To copy the config files to the local location run: 
-```
-cp config/database.yml.sample config/database.yml
-cp config/fedora.yml.sample config/fedora.yml
-cp config/solr.yml.sample config/solr.yml
-cp config/redis.yml.sample config/redis.yml
-cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
-cp config/devise.yml.sample config/devise.yml
-```
-1.  edit config/database.yml and comment out the top sqllite half and uncomment the bottom mysql half
-    Modify /path/to in the socket to be /tmp
+1.  To copy the config files to the local location run (Alternatively you can ask one of the developers on the team for their current config files): 
 
-  (to find the socket location run `mysqladmin variables | grep socket`
+  ```
+  cp config/database.yml.sample config/database.yml
+  cp config/fedora.yml.sample config/fedora.yml
+  cp config/solr.yml.sample config/solr.yml
+  cp config/redis.yml.sample config/redis.yml
+  cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
+  cp config/devise.yml.sample config/devise.yml
+  ```
+1.  edit `config/database.yml` and comment out the top sqlite half and uncomment the bottom MySQL half. Update the `socket` setting to be `/tmp/mysql.sock`. To find the socket location on your MySQL instance run `mysqladmin variables | grep socket`
 1.  edit config/hydra-ldap.yml to point to the correct ldap location
 1. run `rake db:create` (note if things start acting funny here reboot and double check privileges are still applied in mysql)
 1. run `rake scholarsphere:generate_secret`
