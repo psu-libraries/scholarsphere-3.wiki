@@ -22,6 +22,7 @@ cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
 cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
 perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
 ``` 
+
 1.  run `freshclam`
 1.  run `brew install mysql`
 1.  run `mkdir -p ~/Library/LaunchAgents`
