@@ -74,16 +74,23 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1. run `rake scholarsphere:generate_secret`
 1. run `rake db:migrate`
 1. run `RAILS_ENV=test rake db:migrate`
-1. run `brew install wget`
 1. run `rake jetty:clean`
-1. run `rake jetty:config`
+1. run `brew install wget` and then `rake jetty:config`
 1. run `rake jetty:start`
-1. run `resque-pool --daemon --environment development start`
+1. run `resque-pool --daemon --environment development start` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `resque-pool`)
 1. run `rails server`
 
 # Running the Application Locally  
 
 When running the app locally in development, you need to spoof the LDAP integration.  Use the modHeaders plugin for Chrome, or the Modify Header plugin for Firefox.  This is only when running in development mode when you need to look at the application in a complete web environment.
+
+You might consider creating a bash script with the following commands so that Jetty and resque-pool can be restarted next time you reboot your machine: 
+
+  ```
+  cd ~/dev/scholarsphere
+  rake jetty:start
+  resque-pool --daemon --environment development start
+  ```
 
 ### Configuring
 
