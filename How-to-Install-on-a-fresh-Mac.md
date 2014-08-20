@@ -78,7 +78,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1. run `brew install wget` and then `rake jetty:config`
 1. run `rake jetty:start`
 1. run `resque-pool --daemon --environment development start` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `resque-pool`)
-1. run `rails server`
+1. run `bundle exec rails server`
 
 # Running the Application Locally  
 
