@@ -16,14 +16,6 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
 1.  run `brew install clamav`
-1.  create configuration files for freshclam
-
-  ```
-  cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
-  cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
-  perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
-  ``` 
-1.  run `freshclam`
   1. The current version of clamav 0.98.4 has some issues that cause Ruby to throw a "Can't allocate memory" error. To work around this switch to the previous version:
 
   ```
@@ -35,6 +27,16 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
   brew install clamav
   brew switch clamav 0.98.3
   ```
+
+1.  create configuration files for freshclam
+
+  ```
+  cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
+  cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
+  perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
+  ``` 
+
+1.  run `freshclam`
 1.  run `brew install mysql`
 1.  run `mkdir -p ~/Library/LaunchAgents`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
@@ -65,6 +67,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
   cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
   cp config/devise.yml.sample config/devise.yml
   ```
+
 1.  edit `config/database.yml` and comment out the top sqlite half and uncomment the bottom MySQL half. Update the `socket` setting to be `/tmp/mysql.sock`. To find the socket location on your MySQL instance run `mysqladmin variables | grep socket`
 1.  edit config/hydra-ldap.yml to point to the correct ldap location
 1. run `rake db:create` (note if things start acting funny here reboot and double check privileges are still applied in mysql)
