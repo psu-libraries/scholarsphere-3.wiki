@@ -103,6 +103,8 @@ You can only execute Fixity checks on "datastream" nodes. Attempting to execute 
 
 **A word of caution**, on Fedora version 4.0.0-beta-01 executing the "check fixity" option in the REST API web page does not seem to report the result of the check even though the API supports the functionality. 
 
+According to the documentation Fedora 4 will include a [fixity queueing and reporting service](https://wiki.duraspace.org/display/FF/Durability) but as of August/2014 the current implementation has marked as outdated since it was last changed a year ago. https://github.com/fcrepo4-labs/fcrepo-fixity
+
 
 New Implementation
 ===================
