@@ -51,7 +51,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  Install XQuarts from https://xquartz.macosforge.org/ (required by ImageMagick) 
 1.  run `brew install imagemagick --with-ghostscript --with-x11 --with-tiff --with-jp2`
 1.  run `brew install ffmpeg --with-tools --with-fdk-aac --with-libvorbis --with-libvpx`
-1.  download fits from https://code.google.com/p/fits/downloads/list and unzip locally
+1.  download fits from https://code.google.com/p/fits/downloads/list and unzip locally (There seems to be a new home for FITS, consider this link too http://projects.iq.harvard.edu/fits/downloads)
 1.  mark fits.sh as executable `chmod u+x /usr/local/fits-0.6.2/fits.sh`
 1.  add the path to fits in your PATH
 1.  download and install LibreOffice from http://www.libreoffice.org/download/libreoffice-fresh/  LibreOffice is only needed if you want to generate thumbnails for Microsoft Office documents (.docx, .pptx, et cetera.)
