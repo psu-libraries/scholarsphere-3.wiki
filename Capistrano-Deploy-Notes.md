@@ -39,10 +39,18 @@ Other helpful deployment options
         ~~~
     * Update ruby
 
-     ~~~ sh
-     cd [into project directory]
-     rbenv install  [ will automatically install the version listed in your file: .ruby-version]
-     ~~~
+      * For Development machine
+        ~~~ sh
+        cd [into project directory]
+        rbenv install  [ will automatically install the version listed in your file: .ruby-version]
+        ~~~
+
+      * For Server (before cap deploy of new code)
+        ~~~ sh
+        rbenv install [version you want to install] 
+        rbenv local [version you want to install] 
+        gem install bundler 
+        ~~~
       
     * Install bundler:
 
