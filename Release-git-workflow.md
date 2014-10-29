@@ -19,11 +19,11 @@ Assuming you don't have the master branch locally, you'll need to get that branc
 
 ### Deploy to production:
 1. deploy branch to environment:
-`cap -s branch=master production deploy`
+`cap production deploy BRANCH_NAME=master`
 
 ### Don't forget to deploy to demo, after production release.
 1. deploy branch to demo:
-`cap -s branch=master demo deploy`
+`cap demo deploy BRANCH_NAME=master`
 
 [[Capistrano Deploy Notes]]
 
