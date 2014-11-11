@@ -50,4 +50,4 @@
 
 ## Troubleshooting
 
-* [[Restart Tomcat]]
+* [[Restart Tomcat & Troubleshooting Tomcat Applications]]
