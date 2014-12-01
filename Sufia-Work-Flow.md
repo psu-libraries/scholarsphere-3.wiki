@@ -4,8 +4,7 @@ _Initial Draft_
 1. git clone git@github.com:psu-stewardship/sufia.git
 1. cd sufia
 1. git remote add upstream git://github.com/projecthydra/sufia.git
-1. git submodule init
-1. git submodule update
+1. rake jetty:clean
 1. rake jetty:config
 
 ## Before each update
