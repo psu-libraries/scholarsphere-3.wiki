@@ -31,6 +31,7 @@
 * [[Release Git Workflow]]
 * [[Capistrano Deploy Notes]]
 * [[Migrating to 1.5]]
+* [[Deploy-Notes-For-Next-Release]]
 
 ## Version Control
 * [[Git basics]]
