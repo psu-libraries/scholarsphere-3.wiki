@@ -21,3 +21,9 @@ If there are any issues during deployment or while running the rake task to upda
 * Confirm that `config.ga_host_map` and `config.hosts_vhosts_map` have the correct values for the environment (located in `config/application.rb`).
 
 * Confirm that the deployed environment has the `config/analytics.yml` file, and that the values in that file are correct.
+
+#### Steps for User Stats before GA #9557
+1. `RAILS_ENV=production bundle exec rake scholarsphere:analytic:load[/dlt/users/cam156/ssprod_logfiles/ssprod_downloads.txt]`
+
+
+
