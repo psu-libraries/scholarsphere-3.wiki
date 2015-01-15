@@ -19,15 +19,16 @@ Update your fedora.yml to look like this. Notice the new base_path setting!
       base_path: _BASE_PATH_
 
 
-Getting your jetty properly configured. Notice the scholarsphere:jetty:config task
+Getting your jetty properly configured. Notice the scholarsphere:jetty:config task which works around a potential bug in hydra-core:
 
+    bundle exec rake jetty:stop
     bundle exec rake jetty:clean
     bundle exec rake scholarsphere:jetty:config 
-    bundle exec jetty:start
+    bundle exec rake jetty:start
 
 
 Make sure you migrate your database (for both, development and test)
 
     bundle exec rake db:migrate
-    RAILS_ENV=test bundle exec rake db:migrate
+    bundle exec rake db:test:prepare
 
