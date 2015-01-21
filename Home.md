@@ -23,6 +23,7 @@
 
 * [[How to Install on a fresh Mac]]
 * [[RVM to RBenv]]
+* [[Upgrading RBENV to a new version of ruby]]
 
 ## Release Notes
 * [[Creating a Release Branch]]
