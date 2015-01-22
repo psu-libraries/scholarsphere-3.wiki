@@ -24,6 +24,7 @@
 * [[How to Install on a fresh Mac]]
 * [[RVM to RBenv]]
 * [[Upgrading RBENV to a new version of ruby]]
+* Getting up and running with [[Fedora 4 version]]
 
 ## Release Notes
 * [[Creating a Release Branch]]
@@ -49,7 +50,6 @@
 * [[Hydra components at 30K feet]]
 * [[Deployment environments]]
 * [[Fedora4 Migration]]
-* Getting up and running with [[Fedora 4 version]]
-## Troubleshooting
 
+## Troubleshooting
 * [[Restart Tomcat & Troubleshooting Tomcat Applications]]
