@@ -19,6 +19,7 @@ Merge changes back into master
 1. `git merge SCM-NNN`
 
 1. `git tag -a vN.x.y -m 'Hotfix for release vN.x.y'`
+    You can find the version numbers: https://github.com/psu-stewardship/scholarsphere/releases
 
 1. `git push origin master`
 
