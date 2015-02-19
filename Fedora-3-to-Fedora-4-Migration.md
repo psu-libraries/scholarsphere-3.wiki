@@ -20,8 +20,4 @@ After the Fedora 3 data has been migrated to a Fedora 4 repository, run the foll
 
     RAILS_ENV=production bundle exec rake aftermigrate:f4_audit
 
-This task will make sure every Fedora 3 object listed in the MySQL table exists in the Fedora 4 repo and that the model for the object in Fedora 4 matches the model that the object had in Fedora 3. 
-
-
-
-
+This task will make sure every Fedora 3 object listed in the MySQL table exists in the Fedora 4 repo and that the model for the object in Fedora 4 matches the model that the object had in Fedora 3. This task will update the MySQL table with the status of the audit for each object. You can see the results by querying the table as suggested above.
