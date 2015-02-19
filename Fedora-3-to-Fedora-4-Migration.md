@@ -14,7 +14,8 @@ Once this rake task completes, you can see the information gathered about the Fe
     mysql -umysql_user -pmysql_pwd -hmysql_host
     select * from migrate_audits;
 
-To migrate the data [Ask Adam to document this step]
+To migrate the data 
+    [TODO: document this step]
 
 After the Fedora 3 data has been migrated to a Fedora 4 repository, run the following rake task:
 
