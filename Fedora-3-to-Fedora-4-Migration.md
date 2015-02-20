@@ -1,10 +1,12 @@
-Below are the steps to audit the Fedora 3 to Fedora 4 migration. The basic workflow is as follow:
+Below are the steps to audit the Fedora 3 to Fedora 4 migration. The basic workflow is as follows:
 
 1. Gather the list of all objects in the Fedora 3 repo and store them in a MySQL table. 
 2. Migrate the data.
 3. Loop through all the Fedora 3 objects in the MySQL table and make sure that (a) they exist in the Fedora 4 repo and (b) their model (Batch, Collection, GenericFile) matches with their model in the Fedora 3 repo.
 
 You can perform steps 1 and 2 in whatever order. The only requirement to perform step 1 is that you have access (i.e. the URL) to a running Fedora 3 repo with the original data. 
+
+Steps 1 and 3 are accomplished via `rake tasks` **available in the code base that supports Fedora 4**. 
 
 STEP 1
 ------
