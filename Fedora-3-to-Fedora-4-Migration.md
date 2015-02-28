@@ -21,8 +21,32 @@ Once this rake task completes, you can see the information gathered about the Fe
 
 STEP 2
 ------
-To migrate the data 
-    [TODO: document this step]
+To migrate the data, first clear out any existing Fedora 4 data:
+
+    bundle exec rake fedora:migrate:reset RAILS_ENV=production
+
+This may fail, in which case you can delete the data directly off of your Fedora server
+
+    ssh ssrepo2qa
+    cd /opt/heracles/fedora/data
+    rm -Rf *
+    service tomcat restart
+
+Verify Fedora has restarted by listing the current directory and you should see
+
+    fcrepo.activemq.dir  fcrepo.ispn.repo.CacheDirPath
+
+Go ahead and re-run:
+
+    bundle exec rake fedora:migrate:reset RAILS_ENV=production
+
+Then, run the migration rake task:
+
+    nohup time bundle exec rake scholarsphere:migrate:repository RAILS_ENV=production &
+
+This executes in in the background and ignores hangup signals. You'll want to logout as the migration
+will take several hours. When it's finished, you'll have a `report.json` file with the results and
+`nohup.out` will tell you how long it took.
 
 STEP 3
 ------
