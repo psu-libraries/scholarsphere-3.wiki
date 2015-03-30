@@ -24,7 +24,3 @@ If there are any issues during deployment or while running the rake task to upda
 
 #### Steps for User Stats before GA #9557
 1. `RAILS_ENV=production bundle exec rake scholarsphere:analytic:load[/dlt/users/cam156/ssprod_logfiles/ssprod_downloads.txt]`
-
-#### Steps to audit the migration of data from Fedora 3 to Fedora 4
-See [[Fedora 3 to Fedora 4 Migration]]
-
