@@ -15,3 +15,13 @@
 1. Evaluate the results of the migration (hand jam any issues :)
 1. Test test test...
 
+### Task from Service Now
+1. Turn off the App Servers on ss1prod and ss2prod
+1. Run Batch fix rake task 
+1. Turn on Fedora 4 and a second Solr on ssrepo1prod
+1. Upgrade code using Capistrano
+1. Update configuration files to point to the new Fedora and solr
+1. Migrate data from fedora3 to fedora4
+1. run migration validation
+1. Turn on App servers on ss1prod & ss2prod
+1. Test
