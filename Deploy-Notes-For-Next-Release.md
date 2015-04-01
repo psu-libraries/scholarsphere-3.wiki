@@ -1,13 +1,13 @@
+## Tasks prior to production deployment
 1. Justin: will sync data to QA & Staging
 1. Adam: Run Migration on QA
 1. Mike T., Josh, Hector, Carolyn: Testing QA
-1. Bug Fixes
-1. Monday - Release Notification on Production
-1. User email list
-1. Staging migration and process documentation
-1. its alert
-1. Turn on Fedora 4 and a second Solr on ssrepo1prod
-1. 
+1. Mike T., Josh, Hector, Carolyn, Adam: Bug Fixes
+1. Carolyn: Monday - Release Notification on Production
+1. Carolyn: User email list
+1. Adam & Justin: Staging migration and process documentation
+1. Carolyn: its alert
+1. Justin: Turn on Fedora 4 and a second Solr on ssrepo1prod
 
 ## staging - Testing starting on Thursday
 Connect to lias for Adam
