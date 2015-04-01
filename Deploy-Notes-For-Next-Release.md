@@ -9,7 +9,7 @@
 1. Turn on Fedora 4 and a second Solr on ssrepo1prod
 1. 
 
-## staging - Testing staring on Friday
+## staging - Testing starting on Thursday
 Connect to lias for Adam
 Follow all steps below for production
 
