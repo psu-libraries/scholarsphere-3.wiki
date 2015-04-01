@@ -41,7 +41,9 @@ Follow all steps below for production
 ### Preparing for the monster release
 1. Add Fedora 4 & Solr to Production  (Can be done prior to Saturday?)
 1. Run any pre-migration tasks (make sure all the batches are present & others?)
-  * delete empty batches
+  * delete any empty batches: `rake sufia:empty_batches[remove]`
+  * create any missing batches: `rake premigrate:create_missing_batches`
+  * verify: `rake premigrate:list_missing_batches[verbose]`
 1. Upgrade the code base (Install the latest code, will need to upgrade rails too & possibly passenger)
 1. Run the migration of data, see [[Fedora 3 to Fedora 4 Migration]]
 1. Evaluate the results of the migration (hand jam any issues :)
