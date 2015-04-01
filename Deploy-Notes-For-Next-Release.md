@@ -2,7 +2,7 @@
 1. Adam: Run Migration on QA
 1. Mike T., Josh, Hector, Carolyn: Testing QA
 1. Bug Fixes
-1. Release Notification on Production
+1. Monday - Release Notification on Production
 1. User email list
 1. Staging migration and process documentation
 1. its alert
