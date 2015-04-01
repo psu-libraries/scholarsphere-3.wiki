@@ -1,3 +1,34 @@
+1. Justin: will sync data to QA & Staging
+1. Adam: Run Migration on QA
+1. Mike T., Josh, Hector, Carolyn: Testing QA
+1. Bug Fixes
+1. Release Notification on Production
+1. User email list
+1. Staging migration and process documentation
+1. its alert
+1. Turn on Fedora 4 and a second Solr on ssrepo1prod
+1. 
+
+## staging - Testing staring on Friday
+Connect to lias for Adam
+Follow all steps below for production
+
+
+
+## production - Starts @8pm Friday April 10th
+1. 8pm shut the connection down via lias IPs only
+1. 8pm Run Batch fix rake task 
+1. Upgrade code using Capistrano
+1. Update configuration files to point to the new Fedora and solr
+1. Migrate data from fedora3 to fedora4
+1. 9am run migration validation
+1. Test
+1. Open IPs ~ 12
+
+
+
+
+
 ## This page should be used to document the steps beyond `cap production deploy BRANCH_NAME=master` for the next release 
 **NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks.  This page is for one time steps for the next deployment.**  
 
@@ -24,4 +55,3 @@
 1. Migrate data from fedora3 to fedora4
 1. run migration validation
 1. Turn on App servers on ss1prod & ss2prod
-1. Test
