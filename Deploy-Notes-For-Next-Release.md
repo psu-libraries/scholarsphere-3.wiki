@@ -1,13 +1,14 @@
 ## Tasks prior to production deployment
-1. Justin: will sync data to QA & Staging
-1. Adam: Run Migration on QA
-1. Mike T., Josh, Hector, Carolyn: Testing QA
+1. Justin: will sync data to QA & Staging (complete)
+1. Adam: Run Migration on QA (complete)
+1. Mike T., Josh, Hector, Carolyn: Testing QA (complete)
 1. Mike T., Josh, Hector, Carolyn, Adam: Bug Fixes
-1. Carolyn: Monday - Release Notification on Production
-1. Carolyn: User email list
+1. Carolyn: Tuesday - Release Notification on Production
+1. Carolyn: User email list (complete)
 1. Adam & Justin: Staging migration and process documentation
 1. Carolyn: its alert
-1. Justin: Turn on Fedora 4 and a second Solr on ssrepo1prod
+1. Justin: Open firewall so ssrepo1qa is available to ssrepo1stage & sserepo1prod
+1. Carolyn: Add migration banner into release branch of master
 
 ## staging - Testing starting on Thursday
 Connect to lias for Adam
@@ -16,16 +17,57 @@ Follow all steps below for production
 
 
 ## production - Starts @8pm Friday April 10th
-1. 8pm shut the connection down via lias IPs only
-1. 8pm Run Batch fix rake task 
+1. 8pm shut the connection down with rack-maintenance on ss1prod & ss2prod
+
+    ```
+    echo "Migration in progress" >public/maintenance.html
+    touch tmp/restart.txt
+    ```
+1. 8pm Run Batch fix rake task
+
+   ```
+   TODO: Put command here
+   ``` 
+1. Syncronize ssrepo1qa with production data
+
+    ```
+    TODO: Put command here
+    ``` 
 1. Upgrade code using Capistrano
+
+    ```
+    cap prod deploy BRANCH_NAME=master
+    ``` 
 1. Update configuration files to point to the new Fedora and solr
+
+   ```
+   TODO: Put command here
+   ``` 
 1. Migrate data from fedora3 to fedora4
-1. 9am run migration validation
+
+   ```
+   TODO: Put command here
+   ``` 
+1. 8am Migration Status Meeting
+1. run migration validation
+
+   ```
+   TODO: Put command here
+   ``` 
 1. Test
-1. Open IPs ~ 12
+
+    ```
+    TODO: Assign scripts to testers    
+    ```
+1. remove migration banner
+
+    ```
+    rm app/views/_masthead.html.erb
+    ```
 
 
+
+##---- Below is nto in use for F3 - F4 migration -------
 
 
 
