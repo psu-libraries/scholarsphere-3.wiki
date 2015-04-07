@@ -26,7 +26,8 @@ Follow all steps below for production
 1. 8pm Run Batch fix rake task
 
    ```
-   TODO: Put command here
+   RAILS_ENV=production bundle exec rake pre_migrate:list_missing_batches[true]
+   RAILS_ENV=production bundle exec rake pre_migrate:create_missing_batches
    ``` 
 1. Syncronize ssrepo1qa with production data
 
