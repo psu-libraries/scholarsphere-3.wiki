@@ -7,7 +7,7 @@
 1. Carolyn: User email list (complete)
 1. Adam & Justin: Staging migration and process documentation
 1. Carolyn: its alert
-1. Justin: Open firewall so ssrepo1qa is available to ssrepo1stage & sserepo1prod
+1. Justin: Open firewall so qa is available to stage & prod (repos)
 1. Carolyn: Add migration banner into release branch of master
 
 ## staging - Testing starting on Thursday
