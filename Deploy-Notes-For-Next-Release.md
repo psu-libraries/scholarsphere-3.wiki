@@ -53,13 +53,22 @@ Follow all steps below for production
 
    ```
    cd scholarsphere/current
+
    # Gather Fedora 3 information
    RAILS_ENV=production bundle exec rake premigrate:f3_audit["current/config/fedora3.yml"]
 
    # Compares against Fedora 4 information
    RAILS_ENV=production bundle exec rake aftermigrate:f4_audit
 
-   # Get list of objects not imported correctly
+   # Get list of objects not imported correctly. 
+   # Get the values for XXX, YYY, and ZZZ from config/database.yml under the production
+   #     XXX is the username
+   #     YYY is the host
+   #     ZZZ is the database
+   # MySQL will ask you for the password 
+   cat config/database.yml
+   mysql -uXXX -p -hYYY -e"select * from migrate_audits where status != 'OK'" ZZZ
+
    ``` 
 1. Test
 
