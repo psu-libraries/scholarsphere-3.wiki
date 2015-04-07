@@ -49,10 +49,17 @@ Follow all steps below for production
    TODO: Put command here
    ``` 
 1. 8am Migration Status Meeting
-1. run migration validation
+1. Run migration validation
 
    ```
-   TODO: Put command here
+   cd scholarsphere/current
+   # Gather Fedora 3 information
+   RAILS_ENV=production bundle exec rake premigrate:f3_audit["current/config/fedora3.yml"]
+
+   # Compares against Fedora 4 information
+   RAILS_ENV=production bundle exec rake aftermigrate:f4_audit
+
+   # Get list of objects not imported correctly
    ``` 
 1. Test
 
