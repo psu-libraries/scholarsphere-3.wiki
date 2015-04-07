@@ -32,12 +32,12 @@ Follow all steps below for production
 1. Syncronize ssrepo1qa with production data
 
     ```
-    TODO: Put command here
+    https://psu.box.com/s/89rhzu9bcs5mt5gep81qe2p8p36wm7hj
     ``` 
 1. Upgrade code using Capistrano
 
     ```
-    cap prod deploy BRANCH_NAME=master
+    cap production deploy BRANCH_NAME=master
     ``` 
 1. Update configuration files to point to the new Fedora and solr
 
@@ -98,7 +98,7 @@ Follow all steps below for production
 1. 
 
 ### Preparing for the monster release
-1. Add Fedora 4 & Solr to Production  (Can be done prior to Saturday?)
+1. Add Fedora 4 & Solr to Production  (Can be done prior to Saturday?) Wed 4/8 6:15 AM
 1. Prep the Fedora 3 repository
   * delete any empty batches: `rake sufia:empty_batches[remove]`
   * verify: `rake sufia:empty_batches`
@@ -110,9 +110,9 @@ Follow all steps below for production
 1. Test test test...
 
 ### Task from Service Now
-1. Turn off the App Servers on ss1prod and ss2prod
+1. Turn off the App Servers on ss1prod and ss2prod (will leave on for now to display upgrade message)
 1. Run Batch fix rake task 
-1. Turn on Fedora 4 and a second Solr on ssrepo1prod
+1. Turn on Fedora 4 and a second Solr on ssrepo1prod & Turn off Fedora 3 and Solr for Fedora 3
 1. Upgrade code using Capistrano
 1. Update configuration files to point to the new Fedora and solr
 1. Migrate data from fedora3 to fedora4
