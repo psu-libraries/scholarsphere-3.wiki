@@ -10,47 +10,58 @@
 1. Justin: Open firewall so qa is available to stage & prod (repos)
 1. Carolyn: Add migration banner into release branch of master
 
-## staging - Testing starting on Thursday
-Connect to lias for Adam
-Follow all steps below for production
+## Production Deployment Schedule
 
+**Friday, April 10th at 8PM**
 
-
-## production - Starts @8pm Friday April 10th
-1. 8pm shut the connection down with rack-maintenance on ss1prod & ss2prod
-
+1. Shut the connection down with rack-maintenance on ss1prod & ss2prod
+    
     ```
     su - deploy
     cd scholarsphere/current
     echo "Migration in progress" >public/maintenance.html
     touch tmp/restart.txt
     ```
-1. 8pm Run Batch fix rake task
-
+1. Run Batch fix rake task
+   
    ```
    RAILS_ENV=production bundle exec rake pre_migrate:list_missing_batches[true]
    RAILS_ENV=production bundle exec rake pre_migrate:create_missing_batches
    ``` 
-1. Syncronize ssrepo1qa with production data
+1. Remove any empty batches and verify
+   
+   ```
+   RAILS_ENV=production bundle exec rake sufia:empty_batches[remove]
+   RAILS_ENV=production bundle exec rake sufia:empty_batches
+   ```
+1. Synchronize ssrepo1qa with production data
 
     [sync instructions](https://psu.box.com/s/89rhzu9bcs5mt5gep81qe2p8p36wm7hj)
      
 1. Upgrade code using Capistrano
-
+    
     ```
     cap production deploy BRANCH_NAME=master
     ``` 
 1. Update configuration files to point to the new Fedora and solr
-
-   ```
-   TODO: Put command here
-   ``` 
+* use information from our [documentation](https://sites.psu.edu/dltdocs/?p=2264)
+* edit `config/fedora3.yml`, `config/fedora.yml`, `config/solr.yml`
 1. Migrate data from fedora3 to fedora4
 
    ```
-   TODO: Put command here
-   ``` 
-1. 8am Migration Status Meeting
+   bundle exec rake fedora:migrate:reset RAILS_ENV=production
+   time bundle exec rake scholarsphere:migrate:repository RAILS_ENV=production &
+   ```
+1. Verify migration is running
+
+   ```
+   cd scholarsphere/current
+   ls migration_report
+   ```
+
+**Saturday, April 10th at 8AM**
+
+1. Migration Status Meeting
 1. Run migration validation
 
    ```
@@ -83,11 +94,10 @@ Follow all steps below for production
     rm app/views/_masthead.html.erb
     ```
 
+## Other Instructions
 
-
-# Ignore content below
-
-## This page should be used to document the steps beyond `cap production deploy BRANCH_NAME=master` for the next release 
+This section documents the steps beyond `cap production deploy BRANCH_NAME=master` for the next release.
+ 
 **NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks.  This page is for one time steps for the next deployment.**  
 
 ### Steps Before CAP
@@ -95,18 +105,6 @@ Follow all steps below for production
 
 ### Steps After CAP
 1. 
-
-### Preparing for the monster release
-1. Add Fedora 4 & Solr to Production  (Can be done prior to Saturday?) Wed 4/8 6:15 AM
-1. Prep the Fedora 3 repository
-  * delete any empty batches: `rake sufia:empty_batches[remove]`
-  * verify: `rake sufia:empty_batches`
-  * create any missing batches: `rake premigrate:create_missing_batches`
-  * verify: `rake premigrate:list_missing_batches[verbose]`
-1. Upgrade the code base (Install the latest code, will need to upgrade rails too & possibly passenger)
-1. Run the migration of data, see [[Fedora 3 to Fedora 4 Migration]]
-1. Evaluate the results of the migration (hand jam any issues :)
-1. Test test test...
 
 ### Task from Service Now
 1. Turn off the App Servers on ss1prod and ss2prod (will leave on for now to display upgrade message)
