@@ -20,6 +20,8 @@ Follow all steps below for production
 1. 8pm shut the connection down with rack-maintenance on ss1prod & ss2prod
 
     ```
+    su - deploy
+    cd scholarsphere/current
     echo "Migration in progress" >public/maintenance.html
     touch tmp/restart.txt
     ```
@@ -32,7 +34,7 @@ Follow all steps below for production
 1. Syncronize ssrepo1qa with production data
 
     ```
-    https://psu.box.com/s/89rhzu9bcs5mt5gep81qe2p8p36wm7hj
+    [sync instructions](https://psu.box.com/s/89rhzu9bcs5mt5gep81qe2p8p36wm7hj)
     ``` 
 1. Upgrade code using Capistrano
 
