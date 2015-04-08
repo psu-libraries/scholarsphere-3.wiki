@@ -85,9 +85,7 @@ Follow all steps below for production
 
 
 
-##---- Below is nto in use for F3 - F4 migration -------
-
-
+# Ignore content below
 
 ## This page should be used to document the steps beyond `cap production deploy BRANCH_NAME=master` for the next release 
 **NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks.  This page is for one time steps for the next deployment.**  
