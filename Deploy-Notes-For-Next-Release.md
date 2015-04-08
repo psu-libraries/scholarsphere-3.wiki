@@ -33,9 +33,8 @@ Follow all steps below for production
    ``` 
 1. Syncronize ssrepo1qa with production data
 
-    ```
     [sync instructions](https://psu.box.com/s/89rhzu9bcs5mt5gep81qe2p8p36wm7hj)
-    ``` 
+     
 1. Upgrade code using Capistrano
 
     ```
