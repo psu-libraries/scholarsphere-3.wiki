@@ -92,7 +92,7 @@
 
    1. Mike T.
       
-      1. [https://scm.dlt.psu.edu/issues/9251](https://scm.dlt.psu.edu/issues/9251) 
+      1. https://scm.dlt.psu.edu/issues/9405
       1. [https://scm.dlt.psu.edu/issues/3728](https://scm.dlt.psu.edu/issues/3728)
       1. [https://scm.dlt.psu.edu/issues/3987](https://scm.dlt.psu.edu/issues/3987)
       1. [https://scm.dlt.psu.edu/issues/3726](https://scm.dlt.psu.edu/issues/3726)
@@ -110,7 +110,7 @@
       1. https://scm.dlt.psu.edu/issues/3729
 
    1. Carolyn
-      1. https://scm.dlt.psu.edu/issues/9405
+      1. [https://scm.dlt.psu.edu/issues/9251](https://scm.dlt.psu.edu/issues/9251) 
       1. https://scm.dlt.psu.edu/issues/3727
       1. https://scm.dlt.psu.edu/issues/3831
 
