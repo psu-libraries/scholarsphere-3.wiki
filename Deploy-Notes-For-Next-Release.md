@@ -85,33 +85,38 @@
    ``` 
 1. Test
 
-    ```
-    TODO: Assign scripts to testers    
-    ```
+   1. Dan
+       1. https://scm.dlt.psu.edu/issues/3830
+       1. https://scm.dlt.psu.edu/issues/3794
+       1. https://scm.dlt.psu.edu/issues/3725
+
+   1. Mike T.
+      
+      1. [https://scm.dlt.psu.edu/issues/9251](https://scm.dlt.psu.edu/issues/9251) 
+      1. [https://scm.dlt.psu.edu/issues/3728](https://scm.dlt.psu.edu/issues/3728)
+      1. [https://scm.dlt.psu.edu/issues/3987](https://scm.dlt.psu.edu/issues/3987)
+      1. [https://scm.dlt.psu.edu/issues/3726](https://scm.dlt.psu.edu/issues/3726)
+
+   1. Hector
+      1. https://scm.dlt.psu.edu/issues/9368
+      1. https://scm.dlt.psu.edu/issues/3791
+      1. https://scm.dlt.psu.edu/issues/3724
+      1. https://scm.dlt.psu.edu/issues/9356
+
+   1. Adam
+      1. https://scm.dlt.psu.edu/issues/9355
+      1. https://scm.dlt.psu.edu/issues/9323
+      1. https://scm.dlt.psu.edu/issues/3723
+      1. https://scm.dlt.psu.edu/issues/3729
+
+   1. Carolyn
+      1. https://scm.dlt.psu.edu/issues/9405
+      1. https://scm.dlt.psu.edu/issues/3727
+      1. https://scm.dlt.psu.edu/issues/3831
+
 1. remove migration banner
 
     ```
     rm app/views/_masthead.html.erb
     ```
 
-## Other Instructions
-
-This section documents the steps beyond `cap production deploy BRANCH_NAME=master` for the next release.
- 
-**NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks.  This page is for one time steps for the next deployment.**  
-
-### Steps Before CAP
-1. 
-
-### Steps After CAP
-1. 
-
-### Task from Service Now
-1. Turn off the App Servers on ss1prod and ss2prod (will leave on for now to display upgrade message)
-1. Run Batch fix rake task 
-1. Turn on Fedora 4 and a second Solr on ssrepo1prod & Turn off Fedora 3 and Solr for Fedora 3
-1. Upgrade code using Capistrano
-1. Update configuration files to point to the new Fedora and solr
-1. Migrate data from fedora3 to fedora4
-1. run migration validation
-1. Turn on App servers on ss1prod & ss2prod
