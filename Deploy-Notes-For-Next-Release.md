@@ -28,11 +28,19 @@
    RAILS_ENV=production bundle exec rake pre_migrate:list_missing_batches[true]
    RAILS_ENV=production bundle exec rake pre_migrate:create_missing_batches
    ``` 
-1. Remove any empty batches and verify
-   
+1. Remove any empty batches (optional)
+
    ```
-   RAILS_ENV=production bundle exec rake sufia:empty_batches[remove]
-   RAILS_ENV=production bundle exec rake sufia:empty_batches
+   $ bundle exec rails c production
+   ```
+
+   ``` ruby
+   Batch.all.each do |batch|
+      if batch.generic_files.empty?
+        puts "removing #{batch.id}"
+        batch.destroy
+      end
+    end
    ```
 1. Synchronize ssrepo1qa with production data
 
