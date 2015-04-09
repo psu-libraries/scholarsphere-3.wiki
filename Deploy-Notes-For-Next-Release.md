@@ -44,8 +44,13 @@
     cap production deploy BRANCH_NAME=master
     ``` 
 1. Update configuration files to point to the new Fedora and solr
-* use information from our [documentation](https://sites.psu.edu/dltdocs/?p=2264)
-* edit `config/fedora3.yml`, `config/fedora.yml`, `config/solr.yml`
+   * use information from our [documentation](https://sites.psu.edu/dltdocs/?p=2264)
+   * edit `config/fedora3.yml`, `config/fedora.yml`, `config/solr.yml`
+   * symlink blacklight.yml
+   ```
+   rm blacklight.yml
+   ln -s solr.yml blacklight.yml
+   ```
 1. Migrate data from fedora3 to fedora4
 
    ```
