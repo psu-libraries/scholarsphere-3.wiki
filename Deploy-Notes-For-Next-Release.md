@@ -25,13 +25,19 @@
 1. Run Batch fix rake task
    
    ```
+   ssh ss1prod
+   sudo su - deploy
+   cd scholarsphere/current
    RAILS_ENV=production bundle exec rake pre_migrate:list_missing_batches[true]
    RAILS_ENV=production bundle exec rake pre_migrate:create_missing_batches
    ``` 
 1. Remove any empty batches (optional)
 
    ```
-   $ bundle exec rails c production
+   ssh ss1prod
+   sudo su - deploy
+   cd scholarsphere/current
+   bundle exec rails c production
    ```
 
    ``` ruby
@@ -56,14 +62,20 @@
    * edit `config/fedora3.yml`, `config/fedora.yml`, `config/solr.yml`
    * symlink blacklight.yml
    ```
+   ssh ss1prod
+   sudo su - deploy
+   cd  /dlt/scholarsphere/config_production/scholarsphere
    rm blacklight.yml
    ln -s solr.yml blacklight.yml
    ```
 1. Migrate data from fedora3 to fedora4
 
    ```
+   ssh ssjobs1prod
+   sudo su - deploy
+   cd scholarsphere/current
    bundle exec rake fedora:migrate:reset RAILS_ENV=production
-   time bundle exec rake scholarsphere:migrate:repository RAILS_ENV=production &
+   ./script/migrate.sh &> out &
    ```
 1. Verify migration is running
 
@@ -132,4 +144,3 @@
     ```
     rm app/views/_masthead.html.erb
     ```
-
