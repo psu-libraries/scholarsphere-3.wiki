@@ -93,6 +93,7 @@
    cd scholarsphere/current
    ls migration_report
    ```
+1. :beers: :crescent_moon: 
 
 **Saturday, April 10th at 8AM**
 
@@ -154,3 +155,4 @@
     ```
     rm app/views/_masthead.html.erb
     ```
+1. :beers: :beers: :tada: 
