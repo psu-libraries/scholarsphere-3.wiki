@@ -74,7 +74,7 @@
    ssh ssjobs1prod
    sudo su - deploy
    cd scholarsphere/current
-   bundle exec rake fedora:migrate:reset RAILS_ENV=production
+   RAILS_ENV=production bundle exec rake fedora:migrate:reset
    RAILS_ENV=production bundle exec rake scholarsphere:migrate:object[scholarsphere:x346d6982]
    ```
 1. Verify `x346d6982` is in the production Solr and Fedora instances
