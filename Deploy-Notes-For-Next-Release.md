@@ -93,7 +93,7 @@
    cd scholarsphere/current
    ls migration_report
    ```
-1. :beers: :crescent_moon: 
+1. :zzz: 
 
 **Saturday, April 10th at 8AM**
 
