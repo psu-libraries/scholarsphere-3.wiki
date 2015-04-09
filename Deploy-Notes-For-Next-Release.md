@@ -68,7 +68,17 @@
    rm blacklight.yml
    ln -s solr.yml blacklight.yml
    ```
-1. Migrate data from fedora3 to fedora4
+1. Migrate one object to test the setup
+   
+   ```
+   ssh ssjobs1prod
+   sudo su - deploy
+   cd scholarsphere/current
+   bundle exec rake fedora:migrate:reset RAILS_ENV=production
+   RAILS_ENV=production bundle exec rake scholarsphere:migrate:object[scholarsphere:x346d6982]
+   ```
+1. Verify `x346d6982` is in the production Solr and Fedora instances
+1. Migrate all data from Fedora 3 to Fedora 4
 
    ```
    ssh ssjobs1prod
@@ -77,7 +87,7 @@
    bundle exec rake fedora:migrate:reset RAILS_ENV=production
    ./script/migrate.sh &> out &
    ```
-1. Verify migration is running
+1. After ~5 minutes, verify migration is running
 
    ```
    cd scholarsphere/current
