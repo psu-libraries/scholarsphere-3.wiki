@@ -79,7 +79,7 @@
    RAILS_ENV=production bundle exec rake scholarsphere:migrate:object[scholarsphere:x346d6982]
    ```
 1. **10:05 - 10:10** Verify `x346d6982` is in the production Solr and Fedora instances
-1. **10:10 - ?** Migrate all data from Fedora 3 to Fedora 4
+1. **10:10pm - Saturday 1:30pm** Migrate all data from Fedora 3 to Fedora 4
 
    ```
    ssh ssjobs1prod
@@ -99,7 +99,7 @@
 **Saturday, April 10th at 8AM**
 
 1. **8:00-8:15** Migration Status Meeting
-1. **???** Run migration validation
+1. **1:30-2:00** Run migration validation
 
    ```
    cd scholarsphere/current
@@ -120,7 +120,7 @@
    mysql -uXXX -p -hYYY -e"select * from migrate_audits where status != 'OK'" ZZZ
 
    ``` 
-1. Test
+1. **2:00-4:00** Test
 
    1. Dan
        1. https://scm.dlt.psu.edu/issues/3830
