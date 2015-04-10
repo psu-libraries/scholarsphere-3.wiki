@@ -69,6 +69,14 @@
     ```
     cap production deploy BRANCH_NAME=master
     ``` 
+1. **Adam - 9:45** Shut the connection down with rack-maintenance on ss1prod & ss2prod
+    
+    ```
+    su - deploy
+    cd scholarsphere/current
+    echo "ScholarSphere is being upgraded and will be back on by Monday April 13th at 7am. Please come back then!" >public/maintenance.html
+    touch tmp/restart.txt
+    ```
 1. **Adam - 9:55 - 10:05** Migrate one object to test the setup
    
    ```
@@ -99,7 +107,7 @@
 **Saturday, April 10th at 8AM**
 
 1. **8:00-8:15** Migration Status Meeting
-1. **Adam - 1:30-2:00** Run migration validation
+1. **Adam - 1:30-1:50** Run migration validation
 
    ```
    cd scholarsphere/current
@@ -119,8 +127,15 @@
    cat config/database.yml
    mysql -uXXX -p -hYYY -e"select * from migrate_audits where status != 'OK'" ZZZ
 
-   ``` 
-1. **Adam - 2:00-4:00** Test
+   ```
+1. **Adam - 1:50-2:00** Turn off rack maintenance on ss1prod and ss2prod
+   ```
+     su - deploy
+    cd scholarsphere/current
+    rm public/maintenance.html
+    touch tmp/restart.txt
+    ```
+1. **2:00-4:00** Test
 
    1. Dan
        1. https://scm.dlt.psu.edu/issues/3830
@@ -155,5 +170,6 @@
 
     ```
     rm app/views/_masthead.html.erb
+    touch tmp/restart.txt
     ```
 1. :beers: :beers: :tada: 
