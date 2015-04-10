@@ -19,7 +19,7 @@
     ```
     su - deploy
     cd scholarsphere/current
-    echo "Migration in progress" >public/maintenance.html
+    echo "ScholarSphere is being upgraded and will be back on by Monday April 13th at 7am. Please come back then!" >public/maintenance.html
     touch tmp/restart.txt
     ```
 1. Run Batch fix rake task
