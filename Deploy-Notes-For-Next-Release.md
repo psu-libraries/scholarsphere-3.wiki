@@ -14,7 +14,7 @@
 
 **Friday, April 10th at 8PM**
 
-1. Shut the connection down with rack-maintenance on ss1prod & ss2prod
+1. 8:00 - 8:10 Shut the connection down with rack-maintenance on ss1prod & ss2prod
     
     ```
     su - deploy
@@ -22,16 +22,7 @@
     echo "ScholarSphere is being upgraded and will be back on by Monday April 13th at 7am. Please come back then!" >public/maintenance.html
     touch tmp/restart.txt
     ```
-1. Run Batch fix rake task
-   
-   ```
-   ssh ss1prod
-   sudo su - deploy
-   cd scholarsphere/current
-   RAILS_ENV=production bundle exec rake pre_migrate:list_missing_batches[true]
-   RAILS_ENV=production bundle exec rake pre_migrate:create_missing_batches
-   ``` 
-1. Remove any empty batches (optional)
+1. 8:00 (inline with rack maintenance on jobs servers) Remove any empty batches (optional)
 
    ```
    ssh ss1prod
@@ -48,16 +39,26 @@
       end
     end
    ```
-1. Synchronize ssrepo1qa with production data
+
+1. 8:10 - 8:25 Run Batch fix rake task
+   
+   ```
+   ssh ss1prod
+   sudo su - deploy
+   cd scholarsphere/current
+   RAILS_ENV=production bundle exec rake pre_migrate:list_missing_batches[true]
+   RAILS_ENV=production bundle exec rake pre_migrate:create_missing_batches
+   ``` 
+1. 8:25 - 9:25 Synchronize ssrepo1qa with production data
 
     [sync instructions](https://psu.box.com/s/89rhzu9bcs5mt5gep81qe2p8p36wm7hj)
      
-1. Upgrade code using Capistrano
+1. 9:25 - 9:45 Upgrade code using Capistrano
     
     ```
     cap production deploy BRANCH_NAME=master
     ``` 
-1. Update configuration files to point to the new Fedora and solr
+1. 9:45 - 9:55 Update configuration files to point to the new Fedora and solr
    * use information from our [documentation](https://sites.psu.edu/dltdocs/?p=2264)
    * edit `config/fedora3.yml`, `config/fedora.yml`, `config/solr.yml`
    * symlink blacklight.yml
@@ -68,7 +69,7 @@
    rm blacklight.yml
    ln -s solr.yml blacklight.yml
    ```
-1. Migrate one object to test the setup
+1. 9:55 - 10:05 Migrate one object to test the setup
    
    ```
    ssh ssjobs1prod
@@ -77,8 +78,8 @@
    RAILS_ENV=production bundle exec rake fedora:migrate:reset
    RAILS_ENV=production bundle exec rake scholarsphere:migrate:object[scholarsphere:x346d6982]
    ```
-1. Verify `x346d6982` is in the production Solr and Fedora instances
-1. Migrate all data from Fedora 3 to Fedora 4
+1. 10:05 - 10:10 Verify `x346d6982` is in the production Solr and Fedora instances
+1. 10:10 - ? Migrate all data from Fedora 3 to Fedora 4
 
    ```
    ssh ssjobs1prod
@@ -87,7 +88,7 @@
    bundle exec rake fedora:migrate:reset RAILS_ENV=production
    ./script/migrate.sh &> out &
    ```
-1. After ~5 minutes, verify migration is running
+1. 10:15 After ~5 minutes, verify migration is running
 
    ```
    cd scholarsphere/current
