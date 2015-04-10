@@ -3,11 +3,11 @@
 1. Adam: Run Migration on QA (complete)
 1. Mike T., Josh, Hector, Carolyn: Testing QA (complete)
 1. Mike T., Josh, Hector, Carolyn, Adam: Bug Fixes
-1. Carolyn: Tuesday - Release Notification on Production
+1. Carolyn: Tuesday - Release Notification on Production (complete)
 1. Carolyn: User email list (complete)
 1. Adam & Justin: Staging migration and process documentation
-1. Carolyn: its alert
-1. Justin: Open firewall so qa is available to stage & prod (repos)
+1. Carolyn: its alert (complete)
+1. Justin: Open firewall so qa is available to stage & prod (repos) (complete)
 1. Carolyn: Add migration banner into release branch of master
 
 ## Production Deployment Schedule
