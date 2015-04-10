@@ -129,6 +129,7 @@
 
    ```
 1. **Adam - 1:50-2:00** Turn off rack maintenance on ss1prod and ss2prod
+  
    ```
      su - deploy
     cd scholarsphere/current
