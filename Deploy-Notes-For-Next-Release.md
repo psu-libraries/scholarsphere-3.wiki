@@ -77,6 +77,12 @@
     echo "ScholarSphere is being upgraded and will be back on by Monday April 13th at 7am. Please come back then!" >public/maintenance.html
     touch tmp/restart.txt
     ```
+1. Shut down resque on ssjob1prdo
+
+   ```
+   service resque_pool stop
+   ````
+
 1. **Adam - 9:55 - 10:05** Migrate one object to test the setup
    
    ```
