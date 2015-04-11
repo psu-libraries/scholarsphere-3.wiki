@@ -77,7 +77,7 @@
     echo "ScholarSphere is being upgraded and will be back on by Monday April 13th at 7am. Please come back then!" >public/maintenance.html
     touch tmp/restart.txt
     ```
-1. Shut down resque on ssjob1prdo
+1. **Carolyn - 9:45** Shut down resque on ssjob1prdo
 
    ```
    service resque_pool stop
