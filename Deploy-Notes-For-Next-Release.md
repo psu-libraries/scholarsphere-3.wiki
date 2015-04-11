@@ -173,4 +173,11 @@
     rm app/views/_masthead.html.erb
     touch tmp/restart.txt
     ```
-1. :beers: :beers: :tada: 
+1. Last step
+
+    ```
+    team.each do |dev| 
+      :beers: :beers: :tada: 
+    end
+    ```
+
