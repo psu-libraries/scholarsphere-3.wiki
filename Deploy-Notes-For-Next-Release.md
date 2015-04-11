@@ -113,7 +113,7 @@
 **Saturday, April 10th at 8AM**
 
 1. **8:00-8:15** Migration Status Meeting
-1. **Adam - 1:30-1:50** Run migration validation
+1. **Hector - 1:30-1:50** Run migration validation
 
    ```
    cd scholarsphere/current
