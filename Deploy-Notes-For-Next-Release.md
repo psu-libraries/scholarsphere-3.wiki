@@ -177,7 +177,8 @@
 
     ```
     team.each do |dev| 
-      :beers: :beers: :tada: 
+      dev << :beers: 
     end
     ```
+    :tada: 
 
