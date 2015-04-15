@@ -9,6 +9,6 @@ Steps Before CAP
 Steps After CAP
 
 1. Make sure the big orange masthead is *not displayed* when visiting ScholarSphere as a non-authenticated user.
-2. This link should redirect the user to the proper document (rather than throwing a system error)
+2. This link should redirect the user to the proper document (rather than throwing a system error): https://scholarsphere.psu.edu/files/scholarsphere:2801pg45f
 3. 
 
