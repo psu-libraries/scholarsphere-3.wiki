@@ -8,7 +8,8 @@ Steps Before CAP
 
 Steps After CAP
 
-1. If CAP gives this error: https://gist.github.com/cam156/faeb0dea921d0cc1af49 then [insert what to do]
+1. If CAP gives this error: https://gist.github.com/cam156/faeb0dea921d0cc1af49 then on ss1prod & ss2prod
+
 1. Make sure the big orange masthead is *not displayed* when visiting ScholarSphere as a non-authenticated user.
 1. This link should redirect the user to the proper document (rather than throwing a system error): https://scholarsphere.psu.edu/files/scholarsphere:2801pg45f
 3. 
