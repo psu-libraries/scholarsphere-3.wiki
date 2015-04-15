@@ -3,7 +3,12 @@ This page should be used to document the steps beyond `cap production deploy BRA
 NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks. This page is for one time steps for the next deployment.
 
 Steps Before CAP
-1. 
+
+1. Be sure to drink your Ovaltine
 
 Steps After CAP
-1. 
+
+1. Make sure the big orange masthead is *not displayed* when visiting ScholarSphere as a non-authenticated user.
+2. This link should redirect the user to the proper document (rather than throwing a system error)
+3. 
+
