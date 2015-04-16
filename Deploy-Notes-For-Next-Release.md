@@ -14,8 +14,14 @@ Steps After CAP
    ```
       sudo su - deploy
       cd scholarsphere/current
-      echo tmp/restart.txt
+      echo x > tmp/restart.txt
    ```
+1. We also had to run this step because we installed a new version of Passenger.
+
+```
+     cap production passenger:update_config BRANCHNAME=master
+```
+
 1. Make sure the big orange masthead is *not displayed* when visiting ScholarSphere as a non-authenticated user.
 1. This link should redirect the user to the proper document (rather than throwing a system error): https://scholarsphere.psu.edu/files/scholarsphere:2801pg45f
 3. 
