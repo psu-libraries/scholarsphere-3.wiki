@@ -5,6 +5,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 Steps Before CAP
 
 1. Be sure to drink your Ovaltine
+1. cap production passenger:install BRANCH_NAME=master
 
 Steps After CAP
 
