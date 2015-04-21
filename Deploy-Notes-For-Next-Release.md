@@ -4,8 +4,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 Steps Before CAP
 
-1. Be sure to drink your Ovaltine
-1. cap production passenger:install BRANCH_NAME=master
+1. None
 
 Steps After CAP
 
@@ -16,10 +15,11 @@ Steps After CAP
       cd scholarsphere/current
       echo x > tmp/restart.txt
    ```
-1. We also had to run this step because we installed a new version of Passenger.
+1. Update the index of any file in a collection pronto so we get the correct sizes in existing collections (takes about 35 minutes)
 
    ```
-      cap production passenger:update_config BRANCHNAME=master
+      time RAILS_ENV=production bundle exec rake scholarsphere:solr:update_collection_generic_file_index
    ```
-1. Make sure the big orange masthead is *not displayed* when visiting ScholarSphere as a non-authenticated user.
-1. This link should redirect the user to the proper document (rather than throwing a system error): https://scholarsphere.psu.edu/files/scholarsphere:2801pg45f
+1. Upload a File and add it to a collection.  Make sure the collection size is the file size
+1. Load https://scholarsphere.psu.edu/collections/r781wk48c  Make sure the Collection contains 178 files and is 118MB
+1. Clean up created file and collection
