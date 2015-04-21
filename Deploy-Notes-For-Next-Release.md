@@ -13,7 +13,7 @@ Steps After CAP
    ```
       sudo su - deploy
       cd scholarsphere/current
-      echo x > tmp/restart.txt
+      touch tmp/restart.txt
    ```
 1. Update the index of any file in a collection pronto so we get the correct sizes in existing collections (takes about 35 minutes)
 
