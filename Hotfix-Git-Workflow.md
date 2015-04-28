@@ -41,6 +41,8 @@ Test the deployment to staging... Have you changed the Data model?  Yes?  Go to 
    cap staging  deploy BRANCH_NAME=master --hosts ss1staging.dlt.psu.edu
    cap staging  deploy BRANCH_NAME=master --hosts ss2staging.dlt.psu.edu
    ```
+
+
 Then Deploy... Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
 
 1.  Deploy during the maintenance window
