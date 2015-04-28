@@ -2,7 +2,7 @@ Branching model for Hotfix based off: http://nvie.com/posts/a-successful-git-bra
 
 **Make sure to make hotfix changes are in a separate branch so they can be merged back into develop and master separately.**
 
-## Prepare Branches
+## Make Changes
 
 1. Pull latest into master: `git checkout master`, then `git pull origin master`
 
@@ -10,7 +10,7 @@ Branching model for Hotfix based off: http://nvie.com/posts/a-successful-git-bra
 
 1. Make changes and test
 
-## Prepare to Deploy
+## Push Changes
 
 Merge your changes back into master and prepare to deploy them out to the servers.
 
@@ -29,26 +29,22 @@ Merge your changes back into master and prepare to deploy them out to the server
 
 1. `git push --tags`
 
+## Deploy to Staging
+
 Test the deployment to staging... Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
 
-1.  Deploy during the maintenance window
-
-   ```
-   cap staging  deploy BRANCH_NAME=master
-   ```
+1. `cap staging  deploy BRANCH_NAME=master`
 
 1. Do a rolling deploy when you are ready
 
   **Command must be run in sequence.  Do not run them at the same time**
    ```
-   cap staging  deploy BRANCH_NAME=master --hosts ssjobs1staging.dlt.psu.edu
-   cap staging  deploy BRANCH_NAME=master --hosts ss1staging.dlt.psu.edu
-   cap staging  deploy BRANCH_NAME=master --hosts ss2staging.dlt.psu.edu
+   cap staging deploy BRANCH_NAME=master --hosts ssjobs1staging.dlt.psu.edu
+   cap staging deploy BRANCH_NAME=master --hosts ss1staging.dlt.psu.edu
+   cap staging deploy BRANCH_NAME=master --hosts ss2staging.dlt.psu.edu
    ```
 
-## Deploying
-
-### Production
+## Deploy to Production
 
 Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
 
@@ -66,22 +62,6 @@ Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
    cap production  deploy BRANCH_NAME=master --hosts ss1prod.dlt.psu.edu
    cap production  deploy BRANCH_NAME=master --hosts ss2prod.dlt.psu.edu
    ```
-
-### Staging
-
-Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
-
-1. `cap production  deploy BRANCH_NAME=master`
-
-1. Do a rolling deploy when you are ready
-
-  **Command must be run in sequence.  Do not run them at the same time**
-   ```
-   cap staging deploy BRANCH_NAME=master --hosts ssjobs1stage.dlt.psu.edu
-   cap staging deploy BRANCH_NAME=master --hosts ss1stage.dlt.psu.edu
-   cap staging deploy BRANCH_NAME=master --hosts ss2stage.dlt.psu.edu
-   ```
-
 ## Post-Deploy Cleanup
 
 Include the bugfix in develop
