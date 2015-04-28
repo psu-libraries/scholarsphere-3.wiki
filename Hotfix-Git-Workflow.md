@@ -25,7 +25,22 @@ Merge changes back into master
 
 1. `git push --tags`
 
-Then Deploy
+Then Deploy... Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
+
+1.  Deploy during the maintenance window
+
+   ```
+   cap production  deploy BRANCH_NAME=master
+   ```
+
+1. Do a rolling deploy when you are ready
+
+  **Command must be run in sequence.  Do not run them at the same time**
+   ```
+   cap production  deploy BRANCH_NAME=master --hosts ssjobs1prod.dlt.psu.edu
+   cap production  deploy BRANCH_NAME=master --hosts ss1prod.dlt.psu.edu
+   cap production  deploy BRANCH_NAME=master --hosts ss2prod.dlt.psu.edu
+   ```
 
 Include the bugfix in develop
 
