@@ -31,7 +31,7 @@ Merge your changes back into master and prepare to deploy them out to the server
 
 ## Deploy to Staging
 
-Test the deployment to staging... Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
+Test the deployment to staging. Have you changed the Data model?  Yes?  Go to Step 1.  No? Go to Step 2.
 
 1. `cap staging  deploy BRANCH_NAME=master`
 
@@ -46,7 +46,7 @@ Test the deployment to staging... Have you changed the Data model?  Yes?  Go to 
 
 ## Deploy to Production
 
-Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
+Have you changed the Data model?  Yes?  Go to Step 1.  No? Go to Step 2.
 
 1.  Deploy during the maintenance window
 
@@ -62,9 +62,10 @@ Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
    cap production  deploy BRANCH_NAME=master --hosts ss1prod.dlt.psu.edu
    cap production  deploy BRANCH_NAME=master --hosts ss2prod.dlt.psu.edu
    ```
+
 ## Post-Deploy Cleanup
 
-Include the bugfix in develop
+Include the new released version in the develop branch.
 
 1. `git fetch`
 
