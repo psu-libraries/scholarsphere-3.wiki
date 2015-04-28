@@ -6,11 +6,13 @@ Branching model for Hotfix based off: http://nvie.com/posts/a-successful-git-bra
 
 1. Pull latest into master: `git checkout master`, then `git pull origin master`
 
-1. Branch from **master**, not from develop: `git checkout -b SCM-NNN master`
+1. Branch from **master**, not from develop: `git checkout -b release-x.y.z master`
 
-Make changes and test.
+1. Make changes and test
 
-Merge changes back into master
+## Prepare to Deploy
+
+Merge your changes back into master and prepare to deploy them out to the servers.
 
 1. `git fetch`
 
@@ -18,9 +20,9 @@ Merge changes back into master
 
 1. `git pull origin master`
 
-1. `git merge SCM-NNN`
+1. `git merge release-x.y.z master`
 
-1. `git tag -a vN.x.y -m 'Hotfix for release vN.x.y'`    
+1. `git tag -a vx.y.z -m 'Hotfix for release vx.y.z'`    
     You can find the version numbers: https://github.com/psu-stewardship/scholarsphere/releases
 
 1. `git push origin master`
@@ -90,10 +92,10 @@ Include the bugfix in develop
 
 1. `git pull origin develop`
 
-1. `git merge SCM-NNNN`
+1. `git merge release-x.y.z master`
 
 Now the hotfix branch can be deleted
 
-1. `git branch -D SCM-NNNN`
+1. `git branch -D release-x.y.z master`
 
-1. `git push origin :SCM-NNNN`
+1. `git push origin :release-x.y.z master`
