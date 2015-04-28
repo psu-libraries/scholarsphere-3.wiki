@@ -1,6 +1,8 @@
 Branching model for Hotfix based off: http://nvie.com/posts/a-successful-git-branching-model/
 
-**Make sure to make hotfix changes in a separate branch so they can be merged back into develop and master separately.**
+**Make sure to make hotfix changes are in a separate branch so they can be merged back into develop and master separately.**
+
+## Prepare Branches
 
 1. Pull latest into master: `git checkout master`, then `git pull origin master`
 
