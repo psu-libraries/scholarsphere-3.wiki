@@ -42,8 +42,11 @@ Test the deployment to staging... Have you changed the Data model?  Yes?  Go to 
    cap staging  deploy BRANCH_NAME=master --hosts ss2staging.dlt.psu.edu
    ```
 
+## Deploying
 
-Then Deploy... Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
+### Production
+
+Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
 
 1.  Deploy during the maintenance window
 
@@ -59,6 +62,23 @@ Then Deploy... Have you changed the Data model?  Yes?  Go to Step 1  No? Go to S
    cap production  deploy BRANCH_NAME=master --hosts ss1prod.dlt.psu.edu
    cap production  deploy BRANCH_NAME=master --hosts ss2prod.dlt.psu.edu
    ```
+
+### Staging
+
+Have you changed the Data model?  Yes?  Go to Step 1  No? Go to Step 2
+
+1. `cap production  deploy BRANCH_NAME=master`
+
+1. Do a rolling deploy when you are ready
+
+  **Command must be run in sequence.  Do not run them at the same time**
+   ```
+   cap staging deploy BRANCH_NAME=master --hosts ssjobs1stage.dlt.psu.edu
+   cap staging deploy BRANCH_NAME=master --hosts ss1stage.dlt.psu.edu
+   cap staging deploy BRANCH_NAME=master --hosts ss2stage.dlt.psu.edu
+   ```
+
+## Post-Deploy Cleanup
 
 Include the bugfix in develop
 
