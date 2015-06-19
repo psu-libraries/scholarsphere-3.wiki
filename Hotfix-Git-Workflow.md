@@ -73,10 +73,10 @@ Include the new released version in the develop branch.
 
 1. `git pull origin develop`
 
-1. `git merge release-x.y.z master`
+1. `git merge release-x.y.z develop`
 
 Now the hotfix branch can be deleted
 
-1. `git branch -D release-x.y.z master`
+1. `git branch -d release-x.y.z`
 
-1. `git push origin :release-x.y.z master`
+1. `git push origin :release-x.y.z`
