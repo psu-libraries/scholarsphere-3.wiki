@@ -4,7 +4,11 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 Steps Before CAP
 
-1. None
+1. cap production rbenv:update_ruby_build BRANCH_NAME=master
+1. cap production rbenv:install BRANCH_NAME=master
+1. cap production passenger:install BRANCH_NAME=master
+1. cap production passenger:update_config BRANCH_NAME=master
+cap staging passenger:update_config
 
 Steps After CAP
 
@@ -18,7 +22,7 @@ Steps After CAP
 1. Update the index of any file in a collection pronto so we get the correct sizes in existing collections (takes about 35 minutes)
 
    ```
-      time RAILS_ENV=production bundle exec rake scholarsphere:solr:update_collection_generic_file_index
+      time RAILS_ENV=production bundle exec rake scholarsphere:update_collection_generic_file_index
    ```
 1. Upload a File and add it to a collection.  Make sure the collection size is the file size
 1. Load https://scholarsphere.psu.edu/collections/r781wk48c  Make sure the Collection contains 178 files and is 118MB
