@@ -8,7 +8,7 @@ Steps Before CAP
 1. cap production rbenv:install BRANCH_NAME=master
 1. cap production passenger:install BRANCH_NAME=master
 1. cap production passenger:update_config BRANCH_NAME=master
-cap staging passenger:update_config
+
 
 Steps After CAP
 
