@@ -4,12 +4,6 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 Steps Before CAP
 
-1. cap production rbenv:update_ruby_build BRANCH_NAME=master
-1. cap production rbenv:install BRANCH_NAME=master
-1. cap production passenger:install BRANCH_NAME=master
-1. cap production passenger:update_config BRANCH_NAME=master
-
-
 Steps After CAP
 
 1. If CAP gives this error: https://gist.github.com/cam156/faeb0dea921d0cc1af49 then on ss1prod & ss2prod
@@ -23,6 +17,7 @@ Steps After CAP
 
    ```
       time RAILS_ENV=production bundle exec rake scholarsphere:update_collection_generic_file_index
+      time RAILS_ENV=production bundle exec rake scholarsphere:fixup:update_upload_date
    ```
 1. Upload a File and add it to a collection.  Make sure the collection size is the file size
 1. Load https://scholarsphere.psu.edu/collections/r781wk48c  Make sure the Collection contains 178 files and is 118MB
