@@ -1,0 +1,82 @@
+# Testing the Home Page
+
+## *Test Script:*
+
+* Navigate to the Home Page
+
+  ### Not Logged In
+
+  * I should not see edit buttons 
+  * I should see Marketing text, Featured Items, Recent Items, Featured Researcher, and Word Cloud 
+
+    #### Marketing Text
+      
+      * Text should have white background and contain information
+
+    #### Featured Items
+
+      * Should be a list of items in the repository
+      * Be able to click on an item and go to show page
+
+    #### Recent Items
+
+      * should be a list of items most recently added to the repository
+      * Be able to click on an item and go to show page
+
+    #### Featured Researcher
+
+      * should see text about a researcher
+      * should be able to click on "view other featured..." and see a list of researchers
+
+    #### Word Cloud 
+
+      * Navigate to the halfway section of the page. You will notice the *"Explore"* section with the Tag Cloud.
+    1. Checking List vs Cloud view
+      * First click the button that says "List", you should see the Tag Cloud turn into a Tag List instead.
+      * Click the same button that now says "Cloud" and the list should revert back to the original cloud view.
+
+    1. Checking Tags
+      * Click a random tag and you will be redirected to a results page. Here you will find any files containing that tag as a keyword. Go through some of the results to verify that only those containing the tag clicked are displaying.
+      * Repeat this will multiple tags.
+
+    1. Checking View Order
+       Beneath the Tag Cloud there are 3 buttons. *Z-A*, *A-Z*, and *Rank*
+      * Click *Z-A* and see that the list changes order to reverse alphabetical.
+      * Click *A-Z* and see that the list changes order to alphabetical.
+      * Click *Rank* and see that the list changes order to most to least popular.
+        ** This can be seen by taking notice to the size of the text. The higher the ranking, the bigger the text.
+        ** Repeat these steps in List view as well.
+
+  ### Logged In As administrator
+
+  * I should see Edit buttons
+
+    #### Marketing Text
+      
+      * Text should have white background and contain information
+      * should have edit button
+      * clicking edit button should bring up editor
+      * changing and saving text in editor should change text
+
+    #### Featured Items
+
+      * Should be a list of items in the repository
+      * should be able to drag and drop item in the list to reposition
+
+    #### Recent Items
+
+      * should be a list of items most recently added to the repository
+      * Be able to click on an item and go to show page
+
+    #### Featured Researcher
+
+      * should see text about a researcher
+      * should be able to edit the researcher and change the text
+      * should be able to create a new researcher
+      * should be able to click on "view other featured..." and see the old researcher and the new researcher
+
+## **Last Tested**
+
+* 6/30/2015 - Carolyn Cole (cam156)
+* 7/13/2015 - Carolyn Cole (cam156)
+* 8/06/2015 - Carolyn Cole (cam156)
