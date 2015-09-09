@@ -8,7 +8,8 @@
   * Click ‘Select files…’ and navigate to the files to be uploaded
     * choose a few files of different formats (images, PDFs, word docs, binaries)
   * ‘Start Upload’
-    * should see the files being uploaded and be redirected to 'Apply Metadata' screen
+    * you should see the files being uploaded and be redirected to 'Apply Metadata' screen
+    * Check that the default license is Attribution-NonCommercial-NoDerivs 3.0 United States
   * Fill in bulk descriptions
   * Click on Show additional Fields
     * should see 9 additional fields
