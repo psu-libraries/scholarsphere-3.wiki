@@ -10,6 +10,7 @@
   * ‘Start Upload’
     * you should see the files being uploaded and be redirected to 'Apply Metadata' screen
     * Check that the default license is Attribution-NonCommercial-NoDerivs 3.0 United States
+    * Check that the creator is set to your name  (Last Name, First Name format)
   * Fill in bulk descriptions
   * Click on Show additional Fields
     * should see 9 additional fields
