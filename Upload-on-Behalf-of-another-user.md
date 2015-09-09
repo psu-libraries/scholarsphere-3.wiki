@@ -1,0 +1,20 @@
+**_To run this test you must be authorized as a proxy by someone else.  The other user can authorize proxies on their dashboard_**
+
+* Login using the Log In button at the top right of the page
+  * should be redirected to your dashboard
+* Click ‘Upload’ at the top left of the page
+  * should be on the ‘My Computer’ tab 
+  * you should see a 'On Behalf of' selection box
+* choose a user besides yourself from the 'On Behalf of' selection box
+* Agree to the ScholarSphere’s Deposit Agreement
+* Click ‘Select files…’ and navigate to the files to be uploaded
+  * choose a file to upload
+* Click ‘Start Upload’
+    * should see the files being uploaded and be redirected to 'Apply Metadata' screen
+* Fill in keyword
+* click Save
+   * You should be redirected to 'Files Shared With Me' listing
+
+## Test History
+* 9/9/2015 Carolyn Cole (cam156) 
+  
