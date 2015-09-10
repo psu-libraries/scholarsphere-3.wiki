@@ -6,6 +6,7 @@ This page links to all testing scripts for ScholarSphere
 * [[Static Pages]]
 * [[Upload from My Computer]]
 * [[Upload from Cloud Providers]]
+* [[File View, Edit, and Download]]
 * [[Collections]]
 * [[Facet Creation and Testing]]
 * [[Unified Search]]
