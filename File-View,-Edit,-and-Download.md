@@ -11,7 +11,7 @@
 
 ## Editing a file
 
-### Metadata
+### Editing Metadata
 
 * Assuming you are viewing the file you wish to edit, otherwise view that file using the steps above
 * click on the edit button which will be visible if you have edit permissions just under the thumbnail
@@ -23,7 +23,7 @@
 * click save
   * Go back to browse view (click breadcrumb) and verify entries
 
-### Upload a new Version
+### Uploading a new Version
 * In ‘Edit File’ select the “Versions’ tab
 * Click the Browse for a new version of the file (it can really be any file)
 * Choose a file
@@ -42,7 +42,7 @@
 * click Save version
   * You should see 'The file <title> has been updated.' 
 
-## Permissions
+### Editing Permissions
 
 * In ‘Edit File’ select the 'Permissions' tab
 * Switch visibility from Open Access to Penn State or Private
