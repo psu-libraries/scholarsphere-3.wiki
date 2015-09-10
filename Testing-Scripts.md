@@ -13,3 +13,4 @@ This page links to all testing scripts for ScholarSphere
 * [[Files Listing]]
 * [[File Transfer]]
 * [[Upload on Behalf of Another User]]
+* [[Editing Multiple Files]]
