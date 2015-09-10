@@ -15,3 +15,4 @@ This page links to all testing scripts for ScholarSphere
 * [[Upload on Behalf of Another User]]
 * [[Editing Multiple Files]]
 * [[User Profile]]
+* [[Dashboard]]
