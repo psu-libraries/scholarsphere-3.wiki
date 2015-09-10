@@ -1,4 +1,5 @@
 **_This test assumes you have already uploaded a few files and are on the My File Listing_**
+
 * Selected 3 files using check-boxes next to the files
 * Clicked 'Edit Selected' to edit all files
   * you should get redirected to "Batch Edit Descriptions" page
