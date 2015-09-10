@@ -82,7 +82,7 @@
 * 4/10/2015 - Joshua Solt (jls1058)
 * 4/11/2015 - Hector Correa (hjc14) - Release 2.2 [Everything passed except the thumbnail for the file that was updated from one version to another never refreshed. The new version was available for download and the restore worked, but the thumbnail was never updated to reflect the second version of the file.]
 * 4/11/2015 - Hector Correa (hjc14) - Release 2.2 [The thumbnail eventually updated. It just took a long time. This was probably because we were also uploading a 5GB file at the same time and the derivatives queue was slow to catch up]
-6/18/2015 - Carolyn Cole (cam156)
-7/1/2015   - Carolyn Cole (cam156)
-7/13/2015 - Carolyn Cole (cam156) - Error Found (https://github.com/psu-stewardship/scholarsphere/issues/180)
-8/07/2015 - Carolyn Cole (cam156)
+* 6/18/2015 - Carolyn Cole (cam156)
+* 7/1/2015   - Carolyn Cole (cam156)
+* 7/13/2015 - Carolyn Cole (cam156) - Error Found (https://github.com/psu-stewardship/scholarsphere/issues/180)
+* 8/07/2015 - Carolyn Cole (cam156)
