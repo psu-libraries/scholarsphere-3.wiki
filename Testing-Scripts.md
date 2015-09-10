@@ -10,5 +10,6 @@ This page links to all testing scripts for ScholarSphere
 * [[Collections]]
 * [[Facet Creation and Testing]]
 * [[Unified Search]]
+* [[Files Listing]]
 * [[File Transfer]]
 * [[Upload on Behalf of Another User]]
