@@ -8,7 +8,10 @@ Steps Before CAP
 ```
  cap production rbenv:update_ruby_build 
  cap production rbenv:setup
+ cap passenger:install
 ```
+1. Upgrade solr
+
 
 Steps After CAP
 
@@ -18,4 +21,9 @@ Steps After CAP
       sudo su - deploy
       cd scholarsphere/current
       touch tmp/restart.txt
+   ```
+1. Restart tomcat to pick up new configuration
+   ```
+     ssh ssrepo1prod
+     
    ```
