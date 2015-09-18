@@ -75,3 +75,4 @@ h2. *+Last tested:+*
 * 4/9/2015 - Joshua Solt (jls1058)
 * 4/11/2015 - Dan Coughlin (dmc186)
 * 8/07/2015 - Carolyn Cole (cam156)
+* 9/16/2015 - Nick Yingling (nty5001)
