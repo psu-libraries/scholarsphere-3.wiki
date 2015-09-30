@@ -4,13 +4,14 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 Steps Before CAP
 
+1. Upgrade solr
+1. Update confing file from core1 to collection1
 1. Upgrade Ruby
 ```
  cap production rbenv:update_ruby_build 
  cap production rbenv:setup
  cap passenger:install
 ```
-1. Upgrade solr
 
 
 Steps After CAP
