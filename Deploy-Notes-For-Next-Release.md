@@ -10,7 +10,8 @@ Steps Before CAP
 ```
  cap production rbenv:update_ruby_build 
  cap production rbenv:setup
- cap passenger:install
+ cap production passenger:install
+ cap production passenger:update_config
 ```
 
 
