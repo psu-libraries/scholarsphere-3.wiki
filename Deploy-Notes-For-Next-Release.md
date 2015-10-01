@@ -2,7 +2,7 @@ This page should be used to document the steps beyond `cap production deploy BRA
 
 NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks. This page is for one time steps for the next deployment.
 
-Steps Before CAP
+## Steps Before CAP
 
 1. Note Featured Works
   ```
@@ -20,11 +20,11 @@ Steps Before CAP
    cap production passenger:install
    cap production passenger:update_config
   ```
-CAP
+## CAP
 
 1. cap production deploy BRANCH_NAME=master
 
-Steps After CAP
+## Steps After CAP
 
 1. If CAP gives this error: https://gist.github.com/cam156/faeb0dea921d0cc1af49 then on ss1prod & ss2prod
 
