@@ -4,16 +4,25 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 Steps Before CAP
 
+1. Note Featured Works
+  ```
+     https://scholarsphere.psu.edu/files/x346f032w
+     https://scholarsphere.psu.edu/files/5712mx762
+     https://scholarsphere.psu.edu/files/x346f0157
+     https://scholarsphere.psu.edu/files/x346dz59x
+     https://scholarsphere.psu.edu/files/5712mv68z
+  ```
 1. Upgrade solr
-1. Update confing file from core1 to collection1
+1. Update config file from core1 to collection1
 1. Upgrade Ruby
-```
- cap production rbenv:update_ruby_build 
- cap production rbenv:setup
- cap production passenger:install
- cap production passenger:update_config
-```
+  ```
+   cap production rbenv:update_ruby_build 
+   cap production passenger:install
+   cap production passenger:update_config
+  ```
+CAP
 
+1. cap production deploy BRANCH_NAME=master
 
 Steps After CAP
 
