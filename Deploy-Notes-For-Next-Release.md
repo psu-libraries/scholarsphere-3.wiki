@@ -20,6 +20,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    cap production passenger:install
    cap production passenger:update_config
   ```
+
 ## CAP
 
 1. cap production deploy BRANCH_NAME=master
