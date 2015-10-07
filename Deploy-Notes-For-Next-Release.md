@@ -4,6 +4,14 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
+1. Note new files
+
+   ```
+     ssrepo1prod:8080/SSproductionSolr4F4/core1/select?q=*:*&rows-25000&fl=id&wt=csv&indent=true&sort-id+asc
+      copy all and store in prod-sort3.csv file
+     diff prod-sort3.csv stage-sort2.csv
+   ```
+
 1. Note Featured Works
   ```
      https://scholarsphere.psu.edu/files/x346f032w
@@ -15,6 +23,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Upgrade solr
 1. Update config file from core1 to collection1
 1. Upgrade Ruby
+
   ```
    cap production rbenv:update_ruby_build 
    cap production passenger:install
@@ -34,8 +43,15 @@ NOTE: Any steps that should be repeated for each release should be integrated in
       cd scholarsphere/current
       touch tmp/restart.txt
    ```
+
 1. Restart tomcat to pick up new configuration
    ```
      ssh ssrepo1prod
      
+   ```
+
+1. Re index new files
+   ```
+     ids = [ from step 1 before]
+     ids.each { |id| GenericFile.find(id).update_index }
    ```
