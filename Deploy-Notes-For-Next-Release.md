@@ -7,19 +7,20 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Note new files
 
    ```
-     ssrepo1prod:8080/SSproductionSolr4F4/core1/select?q=*:*&rows-25000&fl=id&wt=csv&indent=true&sort-id+asc
+     ssrepo1prod:8080/SSproductionSolr4F4/core1/select?q=*:*&rows=25000&fl=id&wt=csv&indent=true&sort=id+asc
       copy all and store in prod-sort3.csv file
      diff prod-sort3.csv stage-sort2.csv
    ```
 
 1. Note Featured Works
   ```
-     https://scholarsphere.psu.edu/files/x346f032w
-     https://scholarsphere.psu.edu/files/5712mx762
+     https://scholarsphere.psu.edu/files/x346f349p
      https://scholarsphere.psu.edu/files/x346f0157
+     https://scholarsphere.psu.edu/files/x346f3449  
      https://scholarsphere.psu.edu/files/x346dz59x
-     https://scholarsphere.psu.edu/files/5712mv68z
+     https://scholarsphere.psu.edu/files/x346f032w
   ```
+
 1. Upgrade solr
 1. Update config file from core1 to collection1
 1. Upgrade Ruby
