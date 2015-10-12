@@ -22,6 +22,6 @@ If solr still wil not restart because of a _org.apache.solr.common.SolrException
 ```
    cd /opt/heracles/solr
    find . -name \*lock
-   sudo rm ./SSqaSolr4/core1/data/index/write.lock
+   sudo rm ./SSqaSolr4/collection1/data/index/write.lock
    sudo /etc/init.d/tomcat restart
 ```
