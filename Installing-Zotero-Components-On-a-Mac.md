@@ -88,14 +88,14 @@
         ```
     1. configure the testing script
      
-      1. create an api key by https://www.zotero.org/settings/keys  **Make sure to check all the boxes for authorization**
+      1. create an api key by https://www.zotero.org/settings/keys  **Make sure to check  the boxes for "Allow write access"**
       
       1. update the testing script with the api key
  
        ```  
           cd mypubs
           vi config/default.json
-             _put in userid and apikey_
+             _replace the bogus userid and apikey with the one you created in the step above_
         ```
       1. run the test script (you should have arkivo-sufia running from step 5 and ScholarSphere running from step 6)
        
