@@ -3,6 +3,18 @@
   ```
     brew install node
   ```
+
+Alternatively, if a specific version of Node is required, you may want to install Node via nvm (similar to rvm, but for Node)https://github.com/creationix/nvm
+  ```
+    wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.29.0/install.sh | bash
+  ```
+
+Then install node via nvm
+  ```
+    nvm install 0.12
+    nvm use 0.12
+  ```
+
 1. Install arkivo-sufia
 
   **I am using my_apps to represent the directory above where you have scholarsphere currently installed**
@@ -12,6 +24,7 @@
     cd archivo-sufia
     npm install arkivo-sufia hiredis arkivo
   ```
+
 1. Configure arkivo-sufia
 
   ```
@@ -88,9 +101,9 @@
         ```
     1. configure the testing script
      
-      1. create an api key by https://www.zotero.org/settings/keys  **Make sure to check  the boxes for "Allow write access"**
+      1. create an api key (different from OAuth Client Key, and Client Secret) by https://www.zotero.org/settings/keys  **Make sure to check  the boxes for "Allow write access"**
       
-      1. update the testing script with the api key
+      1. update the testing script with the api key, and userID from Zotero (which will likely be a 6 digit number) found on https://www.zotero.org/settings/keys
  
        ```  
           cd mypubs
@@ -120,7 +133,7 @@
         1. edit to the user's profile and authorize zotero
         1. reload the user in the rails console and validate that it has an arkivo_subscription   
   1. I see "plugin sufia failed: connect ECONNREFUSED" in the arkivo-sufia window
-    1. you may need to set the url correctly look above the error for the url being used 
+    1. you may need to set the url correctly (scholarsphere/config/initializers/arkivo_constraint.rb is where this access is set to allow IP addresses access) look above the error for the url being used 
     1. you may need to run your server with an IPV 4 ip `rails s -b 127.0.0.1`
   1. I run the script and I see action in the archivo-sufia window with no errors, but files do not show up
     1. check to make sure the user configured in mypubs is the user you are looking at in scholarsphere
