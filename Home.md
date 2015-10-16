@@ -25,6 +25,7 @@
 * [[RVM to RBenv]]
 * [[Upgrading RBENV to a new version of ruby]]
 * Getting up and running with [[Fedora 4 version]]
+* [[Installing Zotero Components On a Mac]]
 
 ## Release Notes
 * [[Creating a Release Branch]]
