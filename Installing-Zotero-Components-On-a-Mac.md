@@ -100,7 +100,7 @@
           npm start
         ```
       1. check your my/files you should see a file appear
-      1. To delete the file run the tes script
+      1. To delete the file run the test script
          
          ```
            node --harmony deleteItems.js
@@ -109,15 +109,32 @@
          **check arkivo-sufia window for any errors**
          1. I see "Unhandled rejection Error: Forbidden" from the testing script
             you need to edit the user key on zotero and check `Allow write access` 
+         1. I run the test script and nothing happens on the arkivo-sufia window
+            check the subscriptions for arkivo-sufia `$(npm bin)/arkivo-subscriptions list` you should see the userID you configure in mypubs/config/default.json
+            if you do not see it the subscription was not made
+              1. check your resque for a failed "ARKIVO_SUBSCRIPTION" job
+                 1. make sure arkivo-sufia is running
+                 1. load the user in the rails console and clear the zotero conection for the user
+                 1. edit to the user's profile and authorize zotero
+                 1. reload the user in the rails console and validate that it has an arkivo_subscription   
          1. I see "plugin sufia failed: connect ECONNREFUSED" in the logs
             1. you may need to set the url correctly look above the error for the url being used 
             1. you may need to run your server with an IPV 4 ip `rails s -b 127.0.0.1`
-1. Clearing the zotero connection for a user
+1. Miscellaneous commands needed for testing
 
-   ```
-     > u = User.find_by(login:"cam156")
-     > u.arkivo_subscription = nil;
-     > u.zotero_token = nil;
-     > u.zotero_userid = nil;
-     > u.save
-   ```
+  1. Clearing the zotero connection for a user in the rails console
+
+     ```
+       rails c
+       > u = User.find_by(login:"cam156")
+       > u.arkivo_subscription = nil;
+       > u.zotero_token = nil;
+       > u.zotero_userid = nil;
+       > u.save
+     ```
+  
+  1. Deleting documents sent by the testing script so you can run it again
+     
+     ``` 
+       node --harmony deleteItems.js
+     ```
