@@ -49,13 +49,69 @@
 
   You will need an account on Zotero (see sites for the PSU account) and then go to [zotero oauth](https://www.zotero.org/oauth/apps) to generate or retrieve a key.
 
-  Once you have the Client Secret and Client Key edit config/zotero.yml to include them
+  Once you have the Client Secret and Client Key edit scholarsphere/config/zotero.yml to include them and restart your rails server
 
 1. Test the zotero Connection
 
-  Edit a user profile and you should see  Zotero Profile as an option
+  1. Edit a user profile and you should see "Zotero Profile" as an option
+  1. Click on "Link with Zotero"
+  1. Authorize with zotero and allow access
+  1. You should be redirected to your ScholarSphere profile and see "Successfully connected to Zotero!"
 
+1. Configure ScholarSphere for arkivo-sufia
 
+  ```
+    cd scholarsphere
+    cp config/arkivo.yml.sample config/arkivo.yml
+  ```
+   **Note: In development this is likely enough since the arkivo-sufia server is running on the same machine as scholarsphere.  In production you will need to edit the file to point to the running version of arkivo-sufia**
+
+1. Restart both your rails server and your resque jobs
+
+1. Testing arkivo-sufia connection
+
+     In the future zotero will have a way to publish items from the zotero screens.  Once published those items should automatically show up in /dashboard/files for a user that has connected with zotero.  Currently we can test the connection using a testing script called mypubs.
+
+    1. Download mypubs from https://zotero-temp.s3.amazonaws.com/mypubs/mypubs-tester-1.0.0.zip
+    1. unzip into a directory at the same level as arkivo-sufia
+     
+       ```
+        cd my_apps
+        unzip mypubs-tester-1.0.0.zip
+        ls my_apps
+           my_apps/scholarsphere
+           my_apps/arkivo-sufia
+           my_apps/mypubs
+        ```
+    1. configure the testing script
+     
+      1. create an api key by https://www.zotero.org/settings/keys  **Make sure to check all the boxes for authorization**
+      
+      1. update the testing script with the api key
+ 
+       ```  
+          cd mypubs
+          vi config/default.json
+             _put in userid and apikey_
+        ```
+      1. run the test script (you should have arkivo-sufia running from step 5 and ScholarSphere running from step 6)
+       
+        ```
+          npm start
+        ```
+      1. check your my/files you should see a file appear
+      1. To delete the file run the tes script
+         
+         ```
+           node --harmony deleteItems.js
+         ```
+      1. Trouble Shooting the connection
+         **check arkivo-sufia window for any errors**
+         1. I see "Unhandled rejection Error: Forbidden" from the testing script
+            you need to edit the user key on zotero and check `Allow write access` 
+         1. I see "plugin sufia failed: connect ECONNREFUSED" in the logs
+            1. you may need to set the url correctly look above the error for the url being used 
+            1. you may need to run your server with an IPV 4 ip `rails s -b 127.0.0.1`
 1. Clearing the zotero connection for a user
 
    ```
