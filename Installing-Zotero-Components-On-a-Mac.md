@@ -46,7 +46,8 @@
   ```
     DEBUG=arkivo:*,zotero* $(npm bin)/arkivo up
   ```
-
+  **The rest of the directions assume you leave this running**
+ 
 1. Configuring ScholarSphere for zotero
 
   You will need an account on Zotero (see sites for the PSU account) and then go to [zotero oauth](https://www.zotero.org/oauth/apps) to generate or retrieve a key.
