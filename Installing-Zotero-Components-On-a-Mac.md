@@ -5,7 +5,9 @@
   ```
 1. Install arkivo-sufia
 
+  **I am using my_apps to represent the directory above where you have scholarsphere currently installed**
   ```
+    cd my_apps
     mkdir arkivo-sufia
     cd archivo-sufia
     npm install arkivo-sufia hiredis arkivo
