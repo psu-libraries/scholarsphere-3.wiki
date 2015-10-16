@@ -108,20 +108,23 @@
          ```
            node --harmony deleteItems.js
          ```
-    1. Trouble Shooting the connection
-       1. I see "Unhandled rejection Error: Forbidden" from the testing script
-          1. you need to edit the user key on zotero and check `Allow write access` 
-       1. I run the test script and nothing happens on the arkivo-sufia window
-          check the subscriptions for arkivo-sufia `$(npm bin)/arkivo-subscriptions list` you should see the userID you configure in mypubs/config/default.json
-          1. I do not see my user in the list, the subscription was not made
-            1. check your resque for a failed "ARKIVO_SUBSCRIPTION" job
-               1. make sure arkivo-sufia is running
-               1. load the user in the rails console and clear the zotero conection for the user
-               1. edit to the user's profile and authorize zotero
-               1. reload the user in the rails console and validate that it has an arkivo_subscription   
-       1. I see "plugin sufia failed: connect ECONNREFUSED" in the arkivo-sufia window
-          1. you may need to set the url correctly look above the error for the url being used 
-          1. you may need to run your server with an IPV 4 ip `rails s -b 127.0.0.1`
+1. Trouble Shooting the connection
+  1. I see "Unhandled rejection Error: Forbidden" from the testing script
+    1. you need to edit the user key on zotero and check `Allow write access` 
+  1. I run the test script and nothing happens on the arkivo-sufia window
+    Check the subscriptions for arkivo-sufia `$(npm bin)/arkivo-subscriptions list` you should see the userID you configure in mypubs/config/default.json
+     1. I do not see my user in the list, the subscription was not made
+     1. Check your resque for a failed "ARKIVO_SUBSCRIPTION" job
+        1. make sure arkivo-sufia is running
+        1. load the user in the rails console and clear the zotero conection for the user
+        1. edit to the user's profile and authorize zotero
+        1. reload the user in the rails console and validate that it has an arkivo_subscription   
+  1. I see "plugin sufia failed: connect ECONNREFUSED" in the arkivo-sufia window
+    1. you may need to set the url correctly look above the error for the url being used 
+    1. you may need to run your server with an IPV 4 ip `rails s -b 127.0.0.1`
+  1. I run the script and I see action in the archivo-sufia window with no errors, but files do not show up
+    1. check to make sure the user configured in mypubs is the user you are looking at in scholarsphere
+      1. load the user in the rails console and compare zotero_userid with mypubs/config/default.json "userID"
 1. Miscellaneous commands needed for testing
 
   1. Clearing the zotero connection for a user in the rails console
