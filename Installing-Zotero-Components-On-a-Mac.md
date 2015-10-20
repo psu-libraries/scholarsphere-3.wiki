@@ -67,6 +67,14 @@ Then install node via nvm
 
   Once you have the Client Secret and Client Key edit scholarsphere/config/zotero.yml to include them and restart your rails server
 
+1. Create arkivo tokens for the existing users
+
+  This step may not be needed if you do not have any existing users locally, but will be needed on production systems.
+
+  ```
+    rake sufia:user:tokens
+  ```
+
 1. Test the zotero Connection
 
   1. Edit a user profile and you should see "Zotero Profile" as an option
