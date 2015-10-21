@@ -118,6 +118,11 @@ Then install node via nvm
           vi config/default.json
              _replace the bogus userid and apikey with the one you created in the step above_
         ```
+      1. install the dependencies
+
+        ```
+          npm install
+        ```
       1. run the test script (you should have arkivo-sufia running from step 5 and ScholarSphere running from step 6)
        
         ```
