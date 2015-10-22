@@ -21,7 +21,7 @@ Then install node via nvm
   ```
     cd my_apps
     mkdir arkivo-sufia
-    cd archivo-sufia
+    cd arkivo-sufia
     npm install arkivo-sufia hiredis arkivo
   ```
 
