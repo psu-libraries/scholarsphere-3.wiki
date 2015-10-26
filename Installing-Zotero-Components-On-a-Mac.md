@@ -113,10 +113,10 @@ Then install node via nvm
       
       1. update the testing script with the api key, and userID from Zotero (which will likely be a 6 digit number) found on https://www.zotero.org/settings/keys
  
-       ```  
-          cd mypubs
-          vi config/default.json
-             _replace the bogus userid and apikey with the one you created in the step above_
+        ```
+           cd mypubs 
+           vi config/default.json
+           _replace the bogus userid and apikey with the one you created in the step above_
         ```
 
       1. install the dependencies
