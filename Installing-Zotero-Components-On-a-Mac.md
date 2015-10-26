@@ -118,21 +118,25 @@ Then install node via nvm
           vi config/default.json
              _replace the bogus userid and apikey with the one you created in the step above_
         ```
+
       1. install the dependencies
 
         ```
-          npm install
+           npm install
         ```
+
       1. run the test script (you should have arkivo-sufia running from step 5 and ScholarSphere running from step 6)
-       
+
         ```
-          npm start
+           npm start
         ```
+
       1. check your my/files you should see a file appear
+
       1. To delete the file run the test script
-         
+
          ```
-           node --harmony deleteItems.js
+            node --harmony deleteItems.js
          ```
 1. Trouble Shooting the connection
   1. I see "Unhandled rejection Error: Forbidden" from the testing script
