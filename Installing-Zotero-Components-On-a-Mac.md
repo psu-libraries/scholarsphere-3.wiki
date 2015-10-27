@@ -4,7 +4,7 @@
     brew install node
   ```
 
-Alternatively, if a specific version of Node is required, you may want to install Node via nvm (similar to rvm, but for Node)https://github.com/creationix/nvm
+Alternatively, if a specific version of Node is required, you may want to install Node via nvm (similar to rvm, but for Node) https://github.com/creationix/nvm
   ```
     wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.29.0/install.sh | bash
   ```
