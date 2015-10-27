@@ -135,7 +135,7 @@ Homebrew currently installs Node.js version 0.12.7 which is the minimal required
            npm start
         ```
 
-      1. check your my/files you should see a file appear
+      1. In ScholarSphere, check your my/files you should see a file appear
 
       1. To delete the file run the test script
 
