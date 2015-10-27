@@ -72,9 +72,7 @@ Homebrew currently installs Node.js version 0.12.7 which is the minimal required
   You will need to leave ScholarSphere running. Make sure you run ScholarSphere with `rails s -b 127.0.0.1` because that's how Arkivo will attempt to communicate with it.
 
 1. Create arkivo tokens for the existing users
-
-  This step may not be needed if you do not have any existing users locally, but will be needed on production systems.
-
+  
   ```
     rake sufia:user:tokens
   ```
