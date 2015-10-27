@@ -15,6 +15,8 @@ Then install node via nvm
     nvm use 0.12
   ```
 
+Homebrew currently installs Node.js version 0.12.7 which is the minimal required by the Arkivo code. You shouldn't need to use nvm. Run `node --version` to see what version is on your system.
+
 1. Install arkivo-sufia
 
   **I am using my_apps to represent the directory above where you have scholarsphere currently installed**
@@ -66,6 +68,8 @@ Then install node via nvm
   You will need an account on Zotero (see sites for the PSU account) and then go to [zotero oauth](https://www.zotero.org/oauth/apps) to generate or retrieve a key.
 
   Once you have the Client Secret and Client Key edit scholarsphere/config/zotero.yml to include them and restart your rails server
+
+  You will need to leave ScholarSphere running. Make sure you run ScholarSphere with `rails s -b 127.0.0.1` because that's how Arkivo will attempt to communicate with it.
 
 1. Create arkivo tokens for the existing users
 
@@ -168,6 +172,8 @@ Then install node via nvm
        > u.zotero_userid = nil;
        > u.save
      ```
+
+    Re-run `rake sufia:user:tokens` to initialize the users and then re-connect the user profile to Zotero.
   
   1. Deleting documents sent by the testing script so you can run it again
      
