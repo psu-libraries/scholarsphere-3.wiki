@@ -88,3 +88,4 @@
 * 8/07/2015 - Carolyn Cole (cam156)
 * 9/16/2015 - Nick Yingling (nty5001)
 * 9/30/2015 - Nick Yingling (nty5001) - Fails at pagination view
+* 12/9/2015 - Nick Yingling (nty5001) - Fails at pagination (https://github.com/psu-stewardship/scholarsphere/issues/197)
