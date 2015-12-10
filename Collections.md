@@ -2,7 +2,7 @@
 
 ## The user should be able to create a empty collection
 
-* User should go to their dashborad
+* User should go to their dashboard
 * User should click the "Create Collection" button in the top left near upload
 * User should fill in the title and the description
 * User should be redirected to the collection page
@@ -84,3 +84,4 @@
 * 8/06/2015 - Carolyn Cole (cam156) 
 * 9/16/2015 - Nick Yingling (nty5001)
 * 9/30/2015 - Nick Yingling (nty5001)
+* 12/10/2015 - Nick Yingling (nty5001)
