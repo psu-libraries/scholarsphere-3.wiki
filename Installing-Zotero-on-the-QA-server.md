@@ -18,3 +18,21 @@ Configure for redis before step 3
   }
 }
 ```
+
+run arkivo on jobs
+
+```
+DEBUG=arkivo:*,zotero* $(npm bin)/arkivo up
+```
+
+
+Config files for scholarsphere
+
+```
+rm config/initializers/arkivo_constraint.rb
+ln -s /opt/heracles/deploy/scholarsphere/shared/config/initializers/arkivo_constraint.rb config/initializers/arkivo_constraint.rb 
+rm config/zotero.yml
+ln -s /opt/heracles/deploy/scholarsphere/shared/config/zotero.yml config/zotero.yml
+rm config/arkivo.yml
+ln -s /opt/heracles/deploy/scholarsphere/shared/config/arkivo.yml config/arkivo.yml
+```
