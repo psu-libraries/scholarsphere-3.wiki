@@ -21,6 +21,8 @@ ids.each do |id|
 end
 ```
 
+BE CAREFUL: Although you can delete a version of a file in Fedora by issuing a `curl -X DELETE` as shown below, be careful that this causes problems in ScholarSphere as documented in this ticket: https://github.com/projecthydra/active_fedora/issues/935
+
 Additionally you may want to restore a version of the file by deleting the last version of the file and completely removing the current version.  
 
 ```
