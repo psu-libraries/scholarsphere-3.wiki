@@ -38,3 +38,20 @@ rails c
 > gf.create_derivatives
 > gf.save
 ```
+
+Here is a way to deleting a version and side-stepping bug https://github.com/projecthydra/active_fedora/issues/935
+
+```
+id = "123456789"
+gf = GenericFile.find(id)
+
+# Find the version to delete. In this example, delete the first version:
+version_uri_to_delete = gf.content.versions.first.uri
+ActiveFedora.fedora.connection.delete(version_uri_to_delete)
+
+# Add a dummy "version0" to make sure the count of versions
+# does not change.
+dummy_version = "version0"
+versions_uri = version_uri_to_delete[0..version_uri_to_delete.rindex("/")-1]
+ActiveFedora.fedora.connection.post(versions_uri, nil, {slug: dummy_version})
+```
