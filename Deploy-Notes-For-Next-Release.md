@@ -7,17 +7,17 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Set up the config to match what the new deploy need on one machine (ss1prod)
 
    ```
-     cp /dlt/scholarsphere/config_staging/scholarsphere/secret_token.rb /dlt/scholarsphere/config_staging/scholarsphere/initializers/
-     cp /dlt/scholarsphere/config_staging/scholarsphere/sufia-secret.rb /dlt/scholarsphere/config_staging/scholarsphere/initializers/
+     cp /dlt/scholarsphere/config_production/scholarsphere/secret_token.rb /dlt/scholarsphere/config_production/scholarsphere/initializers/
+     cp /dlt/scholarsphere/config_production/scholarsphere/sufia-secret.rb /dlt/scholarsphere/config_production/scholarsphere/initializers/
    ```
 
 1. Set up the shared directory on each machine ss1prod, ss2prod, ssjobs1prod
 
    ```
      cd /opt/heracles/deploy/scholarsphere/shared
-     ln -s /dlt/scholarsphere/config_staging/scholarsphere config
+     ln -s /dlt/scholarsphere/config_production/scholarsphere config
      cd public
-     ln -s /dlt/scholarsphere/shared_staging/public/sitemap.xml sitemap.xml     
+     ln -s /dlt/scholarsphere/shared_production/public/sitemap.xml sitemap.xml     
    ```
 
 
