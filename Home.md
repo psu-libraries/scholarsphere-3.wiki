@@ -29,7 +29,6 @@
 * [[Installing Zotero Components On a Mac]]
 
 ## Release Notes
-* [[Creating a Release Branch]]
 * [[Tagging A Release Branch]]
 * [[Hotfix Git Workflow]]
 * [[Release Git Workflow]]
