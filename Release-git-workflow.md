@@ -1,3 +1,30 @@
+### Create the Release Branch
+
+#### Standard Releases
+
+Once all commits have been pushed to develop, and Travis is green, create the release branch from develop:
+```
+git checkout develop
+git pull origin develop
+git checkout -b release-<version #> develop
+git push origin -u release-<version #>
+```
+
+#### Hotfixes
+
+Hotfix releases are the same, except you'll take the release branch from what's currently in master instead of develop.
+
+```
+git checkout master
+git pull origin master
+git checkout -b release-<version #> master
+git push origin -u release-<version #>
+```
+
+### Deploy!
+
+Follow any specific instructions for deploying the release. Once it's successfully completed, you can proceed with cleanup and merge the release branch back into master.
+
 ### Merge Release Branch into Master, and Tag
 
 Assuming you don't have the master branch locally, you'll need to get that branch from the repository, which we assume is 'origin' if that is not the case then substitute 'origin' with the name of your repository. If you aren't sure of your repository name you can run `git remote -v` inside a git repo to see the names of your remote repositories.
