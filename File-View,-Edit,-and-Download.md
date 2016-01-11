@@ -62,30 +62,10 @@
      * click on the Download button in the Actions under the thumbnail of the item
 
 
+## Known Issues
+
+https://github.com/psu-stewardship/scholarsphere/issues/197
+
 ## Last Tested
 
-* 6/2/2014 - Joshua Solt(jls1058)
-* 6/11/2014 - Joshua Solt(jls1058)
-* 6/16/2014 - Joshua Solt(jls1058)
-* 7/1/2014 - Joshua Solt(jls1058)
-* 7/8/2014 - Joshua Solt(jls1058)
-* 7/22/2014 - Joshua Solt(jls1058)
-* 7/29/2014 - Joshua Solt (jls1058)
-* 8/5/2014 - Joshua Solt(jls1058)
-* 1/15/2015 - Joshua Solt(jls1058)
-* 1/19/2015 - Carolyn Cole (cam156) development fedora4
-* 3/5/2015 - Joshua Solt (jls1058)
-* 3/13/2015 - Joshua Solt (jls1058)
-* 3/17/2015 - Joshua Solt (jls1058) - Tested from a foreign IP
-* 3/25/2015 - Joshua Solt (jls1058)
-* 4/2/2015 - Carolyn Cole (cam156)
-* 4/10/2015 - Joshua Solt (jls1058)
-* 4/11/2015 - Hector Correa (hjc14) - Release 2.2 [Everything passed except the thumbnail for the file that was updated from one version to another never refreshed. The new version was available for download and the restore worked, but the thumbnail was never updated to reflect the second version of the file.]
-* 4/11/2015 - Hector Correa (hjc14) - Release 2.2 [The thumbnail eventually updated. It just took a long time. This was probably because we were also uploading a 5GB file at the same time and the derivatives queue was slow to catch up]
-* 6/18/2015 - Carolyn Cole (cam156)
-* 7/1/2015   - Carolyn Cole (cam156)
-* 7/13/2015 - Carolyn Cole (cam156) - Error Found (https://github.com/psu-stewardship/scholarsphere/issues/180)
-* 8/07/2015 - Carolyn Cole (cam156)
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001) - Fails at pagination view
-* 12/9/2015 - Nick Yingling (nty5001) - Fails at pagination (https://github.com/psu-stewardship/scholarsphere/issues/197)
+* 1/11/2016 - Adam Wead
