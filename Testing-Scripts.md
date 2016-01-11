@@ -17,3 +17,4 @@ This page links to all testing scripts for ScholarSphere
 * [[Editing Multiple Files]]
 * [[User Profile]]
 * [[Dashboard]]
+* [[Upload to SHARE Notify]]
