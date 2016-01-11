@@ -58,30 +58,6 @@
 * User should confirm deletion
 * Make sure files in the collection no longer point to the collection
 
-
-
-
 ## Last Tested
 
-* 6/2/2014 - Joshua Solt(jls1058)
-* 6/10/2014 - Joshua Solt(jls1058)
-* 6/17/2014 - Joshua Solt(jls1058)
-* 7/1/2014 - Joshua Solt(jls1058)
-* 7/8/2014 - Joshua Solt(jls1058)
-* 7/22/2014 - Joshua Solt(jls1058)
-* 7/30/2014 - Joshua Solt(jls1058)
-* 8/5/2014 - Joshua Solt(jls1058)
-* 1/15/2015 - Joshua Solt(jls1058)
-* 1/19/2015 - Carolyn Cole (cam156) development fedora4
-* 3/5/2015 - Joshua Solt (jls1058)
-* 3/13/2015 - Joshua Solt (jls1058)
-* 4/2/2015 - Carolyn Cole (cam156)
-* 4/10/2015 - Joshua Solt (jls1058)
-* 4/11/2015 - Michael Tribone (mat141)
-* 6/18/2015 - Carolyn Cole (cam156)
-* 7/1/2015   - Carolyn Cole (cam156) 
-* 7/13/2015   - Carolyn Cole (cam156)
-* 8/06/2015 - Carolyn Cole (cam156) 
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001)
-* 12/10/2015 - Nick Yingling (nty5001)
+* 01/11/2016
