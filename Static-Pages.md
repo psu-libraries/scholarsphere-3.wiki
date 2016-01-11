@@ -23,33 +23,4 @@
 
 ## Last Tested:
 
-* 6/2/2014 - Joshua Solt(jls1058)
-* 6/11/2014 - Joshua Solt(jls1058)
-* 6/16/2014 - Joshua Solt(jls1058)
-* 6/30/2014 - Joshua Solt(jls1058)
-* 7/7/2014 - Joshua Solt(jls1058)
-* 7/16/2014 - Joshua Solt(jls1058)
-* 7/21/2014 - Joshua Solt(jls1058)
-* 7/28/2014 - Joshua Solt(jls1058)
-* 8/4/2014 - Joshua Solt (jls1058)
-* 8/19/2014 - Joshua Solt (jls1058)
-* 10/24/2014 - Joshua Solt (jls1058)
-* 11/5/2014 - Joshua Solt (jls1058)
-* 12/2/2014 - Joshua Solt (jls1058)
-* 1/15/2015 - Joshua Solt (jls1058)
-* 1/19/2015 - Carolyn Cole (cam156) development fedora4
-* 2/5/2015 - Joshua Solt (jls1058)
-* 2/23/2015 - Joshua Solt (jls1058)
-* 3/9/2015 - Joshua Solt (jls1058)
-* 3/17/2015 - Joshua Solt (jls1058) - Tested from a foreign IP
-* 3/25/2015 - Joshua Solt (jls1058)
-* 4/3/2015 - Carolyn Cole (cam156)
-* 4/8/2015 - Joshua Solt (jls1058)
-* 4/11/2015 - Michael Tribone (mat141)
-* 6/18/2015 - Carolyn Cole
-* 7/1/2015   - Carolyn Cole
-* 7/13/2015   - Carolyn Cole
-* 8/07/2015 - Carolyn Cole
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001)
-* 12/9/2015 - Nick Yingling (nty5001)
+* 01/11/2016 - Adam Wead
