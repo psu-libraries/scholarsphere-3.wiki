@@ -1,5 +1,6 @@
 # Upload to SHARE Notify
 
+## Upload an eligible file to Scholarsphere
 1. Login using the Log In button at the top right of the page (you should be redirected to your dashboard)
 1. Click ‘Upload’ at the top left of the page
 1. From the ‘My Computer’ tab, sgree to the ScholarSphere’s Deposit Agreement and click ‘Select files…’ 
@@ -13,3 +14,37 @@
 1. After you are redirected to the dashboard files page, click on the file you just uploaded
 1. Verify that file characterization successfully executed and the file is set for 'Open Access' visibility; otherwise reload the page until complete
 1. Under _User Activity_, verify that you can see 'File was successfully sent to SHARE Notify'
+
+## Verify the file is in SHARE
+
+1. Go to SHARE's [Push API holding are on staging](https://staging.osf.io/api/v1/share/data/)
+  * you may need to obtain credentials from one of the Scholarsphere devs
+1. Go to the last page of results using the pagination browser at the top right of the screen
+1. Scroll to the very bottom of the last page of results and verify that your uploaded document is present
+1. Verify the metadata of the SHARE document:
+  * **docID** is the complete link to the file in Scholarsphere
+  * **source** is "scholarsphere"
+  * **updated** is the date the file was created in Scholarsphere, in iso8601 format
+  * **jsonData** should contain the following additional fields:
+    * **canonicalUri** same as docID
+    * **providerUris** same as docID
+    * **name** your name as it appears in the "Creator" field of Scholarsphere
+    * **email** your email
+    * **title** the descriptive title you entered when you uploaded the file
+
+## Notes
+The document's metadata is stored in JSON and would look something like:
+``` json
+        {
+            "id": 150,
+            "updated": "2016-01-11T15:05:46.032607Z",
+            "docID": "https://scholarsphere-qa.dlt.psu.edu/files/f1881k89j",
+            "source": "scholarsphere",
+            "jsonData": "{\"providerUpdatedDateTime\": \"2016-01-11T15:00:03Z\", \"shareProperties\": {\"source\": \"scholarsphere\", \"docID\": \"https://scholarsphere-qa.dlt.psu.edu/files/f1881k89j\"}, \"uris\": {\"canonicalUri\": \"https://scholarsphere-qa.dlt.psu.edu/files/f1881k89j\", \"providerUris\": [\"https://scholarsphere-qa.dlt.psu.edu/files/f1881k89j\"]}, \"contributors\": [{\"name\": \"Wead, Adam Garner\", \"email\": \"agw13@psu.ed\"}], \"title\": \"SHARE Notify QA test, Jan. 11, 2016\"}",
+            "status": "created"
+        }
+
+```
+
+## Last Tested
+* 01/11/16 - Adam Wead
