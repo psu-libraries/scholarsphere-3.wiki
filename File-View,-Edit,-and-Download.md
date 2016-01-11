@@ -9,7 +9,7 @@
   * Click all hyperlinks on page to confirm they work
   * Click on all share links (Facebook, Twitter, etc.)
 
-## Editing a file
+## Edit a file
 
 ### Editing Metadata
 
@@ -51,7 +51,7 @@
 * Logout and make sure file does not exist in activity
 * Set file back to Open Access and reload browser to confirm file appears
 
-## Downloading a file
+## Download a file
 
 * Log in using the ‘Login’ at the top right of the page
 * click on My Files
