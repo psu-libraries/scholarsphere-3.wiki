@@ -24,27 +24,4 @@
  
 ## Last Tested
 
-* 6/2/2014 - Joshua Solt(jls1058)
-* 6/11/2014 - Joshua Solt(jls1058)
-* 6/17/2014 - Joshua Solt(jls1058)
-* 6/30/2014 - Joshua Solt(jls1058)
-* 7/8/2014 - Joshua Solt(jls1058)
-* 7/22/2014 - Joshua Solt(jls1058)
-* 7/29/2014 - Joshua Solt(jls1058)
-* 8/5/2014 - Joshua Solt(jls1058)
-* 8/19/2014 - Joshua Solt (jls1058)
-* 12/4/2014 - Joshua Solt (jls1058)
-* 1/15/2015 - Joshua Solt (jls1058)
-* 2/5/2015 - Joshua Solt (jls1058)
-* 2/24/2015 - Joshua Solt (jls1058)
-* 3/10/2015 - Joshua Solt (jls1058)
-* 3/25/2015 - Joshua Solt (jls1058)
-* 4/2/2015 - Carolyn Cole (cam156)
-* 4/8/2015 - Joshua Solt (jls1058)
-* 4/11/2015 - Dan Coughlin (dmc186)
-* 7/1/2015   - Carolyn Cole (cam156)
-* 7/13/2015   - Carolyn Cole (cam156)
-* 8/07/2015 - Carolyn Cole (cam156)
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001)
-* 12/9/2015 - Nick Yingling (nty5001)
+* 01/11/16 - Adam Wead
