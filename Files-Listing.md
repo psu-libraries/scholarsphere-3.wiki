@@ -62,25 +62,6 @@
 
 **Repeat the above tests for each of the File listing.   Collection Listing Has only two actions Edit and Delete, and only has two facets Creator and Object Type** 
 
-
 ## Last tested
 
-* 6/3/2014 - Joshua Solt(jls1058)
-* 6/11/2014 - Joshua Solt(jls1058)
-* 6/16/2014 - Joshua Solt(jls1058)
-* 7/1/2014 - Joshua Solt(jls1058)
-* 7/9/2014 - Joshua Solt(jls1058)
-* 7/22/2014 - Joshua Solt(jls1058)
-* 7/30/2014 - Joshua Solt(jls1058)
-* 8/5/2014 - Joshua Solt(jls1058)
-* 3/5/2015 - Joshua Solt (jls1058)
-* 3/13/2015 - Joshua Solt (jls1058)
-* 4/3/2015 - Carolyn Cole (cam156)
-* 4/3/2015 - Hector Correa (hjc14)
-* 4/10/2015 - Joshua Solt (jls1058)
-* 4/11/2015 - Carolyn Cole (cam156)
-* 7/13/2015 - Carolyn Cole (cam156)
-* 8/07/2015 - Carolyn Cole (cam156) 
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001)
-* 12/10/2015 - Nick Yingling (nty5001)
+* 01/11/2016 - Adam Wead
