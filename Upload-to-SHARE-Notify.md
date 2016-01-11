@@ -33,7 +33,7 @@
     * **title** the descriptive title you entered when you uploaded the file
 
 ## Notes
-The document's metadata is stored in JSON and would look something like:
+The document's metadata is stored in JSON and contains long lines that do not wrap: 
 ``` json
         {
             "id": 150,
