@@ -25,27 +25,6 @@
 * Search for the key term 
   * You will see only files that others have shared with you
 
-
 ## Last Tested
-* 6/16/2014 - Joshua Solt(jls1058)
-* 6/30/2014 - Joshua Solt(jls1058)
-* 7/9/2014 - Joshua Solt(jls1058)
-* 7/21/2014 - Joshua Solt(jls1058)
-* 7/30/2014 - Joshua Solt (jls1058)
-* 8/4/2014 - Joshua Solt (jls1058)
-* 8/19/2014 - Joshua Solt (jls1058)
-* 9/4/2014 - Joshua Solt (jls1058)
-* 1/19/2015 - Carolyn Cole (cam156) Development fedora 4
-* 3/5/2015 - Joshua Solt (jls1058)
-* 3/13/2015 - Joshua Solt (jls1058)
-* 3/26/2015 - Joshua Solt (jls1058)
-* 4/2/2015 - Hector Correa (hjc14) - This currently fails for My Shares and My Collections because of two known bugs that are showing all collections/shares. This needs to be retested once these bugs have been fixed: https://github.com/psu-stewardship/scholarsphere/issues/93 and https://github.com/psu-stewardship/scholarsphere/issues/94
-* 4/10/2015 - Joshua Solt (jls1058)
-* 4/11/2015 - Hector Correa (hjc14) - Release 2.2
-* 6/18/2015 - Carolyn Cole (cam156)
-* 6/30/2015 - Carolyn Cole (cam156)
-* 7/13/2015 - Carolyn Cole (cam156)
-* 8/06/2015 - Carolyn Cole (cam156)
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001)
-* 12/10/2015 - Nick Yingling (nty5001)
+
+* 01/11/2016 - Adam Wead
