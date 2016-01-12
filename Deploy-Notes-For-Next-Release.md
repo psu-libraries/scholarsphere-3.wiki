@@ -4,13 +4,14 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-1. Merge release branch into master
+### Merge release branch into master
 ```
 git checkout master
 git merge release-2.5.0
 git push
 ```
-1. Update SHARE config
+
+### Update SHARE config
 ```
 vim /dlt/scholarsphere/config_production/scholarsphere/share_notify.yml
 ```
@@ -19,12 +20,13 @@ vim /dlt/scholarsphere/config_production/scholarsphere/share_notify.yml
 
 ## CAP
 
-1. bundle exec cap production deploy BRANCH_NAME=master
+`bundle exec cap production deploy BRANCH_NAME=master`
 
 ## Steps After CAP
 
-1. Restart resque on ssjobs1prod servers
+### Restart resque on ssjobs1prod servers
 
 ```
 ps -ax | grep resque | awk '{ print $1 }' | xargs kill -9
+bundle exec resque-pool -E production --daemon start
 ```
