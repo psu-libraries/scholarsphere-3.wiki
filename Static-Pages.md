@@ -19,6 +19,13 @@
 # Thank you for contacting us
 # ‘ScholarSphere Redmine’ copy of form submitted
 # ‘ScholarSphere Form’ copy of form submitted.
+* Test all links in the footer:
+  * ScholarSphere
+  * version - **Note:** Verify the version is correct and update the page if needed
+  * Penn State
+  * University Libraries
+  * Information Technology Services
+  * Accessibility
 
 
 ## Last Tested:
