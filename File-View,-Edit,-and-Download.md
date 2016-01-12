@@ -68,4 +68,5 @@ https://github.com/psu-stewardship/scholarsphere/issues/197
 
 ## Last Tested
 
-* 1/11/2016 - Adam Wead
+* 01/11/2016 - Adam Wead
+* 01/12/2016 - Adam Wead (staging)
