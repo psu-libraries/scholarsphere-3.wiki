@@ -30,3 +30,7 @@ vim /dlt/scholarsphere/config_production/scholarsphere/share_notify.yml
 ps -ax | grep resque | awk '{ print $1 }' | xargs kill -9
 bundle exec resque-pool -E production --daemon start
 ```
+
+### Push out all eligible documents to SHARE
+
+`RAILS_ENV=production bundle exec rake share:files` 
