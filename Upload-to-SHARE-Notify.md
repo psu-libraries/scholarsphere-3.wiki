@@ -32,6 +32,14 @@
     * **email** your email
     * **title** the descriptive title you entered when you uploaded the file
 
+## Test rake task
+
+1. Log into the server via SSH
+1. As the deploy user, `cd ~/scholarsphere/current`
+1. `RAILS_ENV=production bundle exec rake share:files`
+  * this takes up to an hour to run
+1. Verify task runs and check output against SHARE staging area above
+
 ## Notes
 The document's metadata is stored in JSON and contains long lines that do not wrap: 
 ``` json
@@ -45,6 +53,10 @@ The document's metadata is stored in JSON and contains long lines that do not wr
         }
 
 ```
+
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/232
 
 ## Last Tested
 * 01/11/16 - Adam Wead
