@@ -4,34 +4,27 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-1. Set up the config to match what the new deploy need on one machine (ss1prod)
-
-   ```
-     cp /dlt/scholarsphere/config_production/scholarsphere/secret_token.rb /dlt/scholarsphere/config_production/scholarsphere/initializers/
-     cp /dlt/scholarsphere/config_production/scholarsphere/sufia-secret.rb /dlt/scholarsphere/config_production/scholarsphere/initializers/
-   ```
-
-1. Set up the shared directory on each machine ss1prod, ss2prod, ssjobs1prod
-
-   ```
-     cd /opt/heracles/deploy/scholarsphere/shared
-     ln -s /dlt/scholarsphere/config_production/scholarsphere config
-     cd public
-     ln -s /dlt/scholarsphere/shared_production/public/sitemap.xml sitemap.xml     
-   ```
-
+1. Merge release branch into master
+```
+git checkout master
+git merge release-2.5.0
+git push
+```
+1. Update SHARE config
+```
+vim /dlt/scholarsphere/config_production/scholarsphere/share_notify.yml
+```
+* host: https://osf.io
+* token: production token
 
 ## CAP
 
-1. cap production deploy BRANCH_NAME=master
+1. bundle exec cap production deploy BRANCH_NAME=master
 
 ## Steps After CAP
 
-1. If CAP gives this error: https://gist.github.com/cam156/faeb0dea921d0cc1af49 then on ss1prod & ss2prod
+1. Restart resque on ssjobs1prod servers
 
-   ```
-      sudo su - deploy
-      cd scholarsphere/current
-      touch tmp/restart.txt
-   ```
-
+```
+ps -ax | grep resque | awk '{ print $1 }' | xargs kill -9
+```
