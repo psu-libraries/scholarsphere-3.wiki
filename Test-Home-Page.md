@@ -1,6 +1,6 @@
 # Testing the Home Page
 
-## *Test Script:*
+## Test Script
 
 * Navigate to the Home Page
 
@@ -75,12 +75,7 @@
       * should be able to create a new researcher
       * should be able to click on "view other featured..." and see the old researcher and the new researcher
 
-## **Last Tested**
+## Last Tested
 
-* 6/30/2015 - Carolyn Cole (cam156)
-* 7/13/2015 - Carolyn Cole (cam156)
-* 8/06/2015 - Carolyn Cole (cam156)
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001)
-* 12/9/2015 - Nick Yingling (nty5001) failed - Word Cloud
 * 01/11/2016 - Adam Wead
+* 01/12/2016 - Adam Wead (staging)
