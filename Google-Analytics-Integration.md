@@ -17,11 +17,13 @@
 </script>
      ```
      * Check the value being set to 'setAccount' should match the machine below
-        * 'scholarsphere-qa.dlt.psu.edu' => 'UA-33252017-3'
-        * 'scholarsphere-demo.dlt.psu.edu' => 'UA-33252017-4'
-        * 'scholarsphere.psu.edu' => 'UA-33252017-2'
+        * QA = UA-33252017-3
+        * demo = UA-33252017-4
+        * production = UA-33252017-2
+        * staging = UA-33252017-5
      * If the account numbers match Google Analytics is setup properly.
  
 ## Last Tested
 
 * 01/11/16 - Adam Wead
+* 01/12/16 - Adam Wead (staging)
