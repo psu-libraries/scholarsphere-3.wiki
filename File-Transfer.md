@@ -16,22 +16,10 @@
 * Upon Accepting, you can use the drop menu on the Accept button to change the depositor’s privileges
 * Going back to the dashboard you will see the new file that has been transferred to you, and its visibility is set to private
 
+## Known Issues
 
+* https://github.com/psu-stewardship/scholarsphere/issues/196
 
 ## Last Tested
 
-* 6/3/2014 - Joshua Solt(jls1058)
-* 6/17/2014 - Joshua Solt(jls1058)
-* 7/1/2014 - Joshua Solt(jls1058)
-* 1/19/2015 Carolyn Cole (cam156) development Fedora4
-* 3/5/2015 - Joshua Solt (jls1058)
-* 3/13/2015 - Joshua Solt (jls1058)
-* 4/2/2015 - Carolyn Cole (cam156)
-* 4/10/2015 - Joshua Solt (jls1058)
-* 6/18/2015 - Carolyn Cole (cam156)
-* 7/1/2015 - Carolyn Cole (cam156)
-* 7/13/2015 - Carolyn Cole (cam156)
-* 8/07/2015 - Carolyn Cole (cam156)
-* 9/16/2015 - Nick Yingling (nty5001)
-* 9/30/2015 - Nick Yingling (nty5001) - Failed - Comments are lost
-* 12/10/2015 - Nick Yingling (nty5001) - Failed - Comments are lost
+* 01/13/2016 - Adam Wead (staging)
