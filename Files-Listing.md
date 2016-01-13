@@ -62,6 +62,13 @@
 
 **Repeat the above tests for each of the File listing.   Collection Listing Has only two actions Edit and Delete, and only has two facets Creator and Object Type** 
 
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/234
+* https://github.com/psu-stewardship/scholarsphere/issues/235
+* https://github.com/psu-stewardship/scholarsphere/issues/236
+
 ## Last tested
 
 * 01/11/2016 - Adam Wead
+* 01/13/2016 - Adam Wead (staging)
