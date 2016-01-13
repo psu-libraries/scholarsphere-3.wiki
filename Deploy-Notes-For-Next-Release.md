@@ -4,11 +4,13 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-### Merge release branch into master
+### Merge release branch into master and tag
 ```
 git checkout master
 git merge release-2.5.0
+git tag -a v2.5.0 -m "Tagging release 2.5.0"
 git push
+git push --tags
 ```
 
 ### Update SHARE config
