@@ -75,7 +75,13 @@
       * should be able to create a new researcher
       * should be able to click on "view other featured..." and see the old researcher and the new researcher
 
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/228
+* https://github.com/psu-stewardship/scholarsphere/issues/237
+
 ## Last Tested
 
 * 01/11/2016 - Adam Wead
 * 01/12/2016 - Adam Wead (staging)
+* 01/14/2016 - Adam Wead (production)
