@@ -40,9 +40,10 @@ robots.txt is now a shared config file and should be linked accordingly:
 
 ## Steps After CAP
 
-### Restart resque on ssjobs1prod servers
+### Verify resque restarted
 
 ```
-ps -ax | grep resque | awk '{ print $1 }' | xargs kill -9
-bundle exec resque-pool -E production --daemon start
+ps -ef | grep resque
 ```
+
+Check the fifth column of the output for the time the processes started.
