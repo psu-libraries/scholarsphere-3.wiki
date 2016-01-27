@@ -53,3 +53,7 @@ ls -l ~/scholarsphere/current/public/robots.txt
 ```
 
 It should link to the proper file and have the right content.
+
+### Cleanup
+1. Merge release branch back into develop and delete release branch
+1. Notify on Yammer
