@@ -40,10 +40,16 @@ robots.txt is now a shared config file and should be linked accordingly:
 
 ## Steps After CAP
 
-### Verify resque restarted
+### Verify
 
 ```
-ps -ef | grep resque
+ps -ef | grep [resque, apache, passenger]
 ```
 
 Check the fifth column of the output for the time the processes started.
+
+```
+ls -l ~/scholarsphere/current/public/robots.txt
+```
+
+It should link to the proper file and have the right content.
