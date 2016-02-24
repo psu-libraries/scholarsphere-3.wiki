@@ -19,8 +19,13 @@
   * to test that you changes were applied open an incognito window and try to find your files.  
     * They should not be visible to you
 
+## Know issues
+
+  * https://github.com/psu-stewardship/scholarsphere/issues/263
+
 ## Last Tested
 
 * 01/11/2016 - Adam Wead
 * 01/13/2016 - Adam Wead (staging)
 * 01/27/2016 - Nick Yingling
+* 02/26/2016 - Carolyn Cole
