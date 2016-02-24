@@ -3,7 +3,7 @@
 * Go to the Home Page
 * Next to the search bar, you should see a drop down with All of ScholarSphere
 * Log In
-* Next to the search bar, you should see a drop down with All of Sufia, My Files, My Collections, My Highlights, and My Shares.
+* Next to the search bar, you should see a drop down with All of ScholarSphere, My Files, My Collections, My Highlights, and My Shares.
 * Type a term or keyword into the search field.
 * Select All of ScholarSphere
 * Search for the key term 
