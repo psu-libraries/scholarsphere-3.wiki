@@ -63,3 +63,4 @@ The document's metadata is stored in JSON and contains long lines that do not wr
 * 01/12/16 - Adam Wead (staging)
 * 01/25/16 - Adam Wead (staging)
 * 01/27/2016 - Nick Yingling
+* 02/24/2016 - Adam Wead
