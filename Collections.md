@@ -15,7 +15,7 @@
 * User should click on "Add to Collection"
 * User should see their collection in the list with a radio button next to it
 * User should select their collection radio button
-* User should click "Update Collection"
+* User should click "Add to Collection"
 * User should be redirected to the collection and the collection should show their files
 * Click the "Gallery" select box located just above "Items in this Collection"
   * Located next to the List view button
