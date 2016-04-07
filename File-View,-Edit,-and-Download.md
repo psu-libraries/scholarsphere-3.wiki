@@ -74,3 +74,4 @@ https://github.com/psu-stewardship/scholarsphere/issues/258
 * 01/12/2016 - Adam Wead (staging)
 * 01/26/2016 - Nick Yingling
 * 02/23/2016 - Carolyn Cole
+* 04/07/2016 - Nick Yingling
