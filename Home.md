@@ -19,6 +19,7 @@
 * [[Get unique values for a key from Solr]]
 * [[Sufia-Work-Flow]]
 * [[Replacing-content-in-a-version]]
+* [[Migration to PCDM]]
 
 ## Installation Notes
 
