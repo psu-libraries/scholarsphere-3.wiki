@@ -26,3 +26,7 @@ This is very WIP.
 # Testing Setup
 
 Can't recommend strongly enough that you use factories via FactoryGirl. If you're not, you may want to consider refactoring your current test suite to use them.
+
+## Fedora and Solr
+
+You can use fcrepo:start tasks by requiring fcrepo_wrapper/tasks. You can write your own solr:start task to build the appropriate cores for dev and test.
