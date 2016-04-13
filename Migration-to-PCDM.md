@@ -9,7 +9,7 @@ This is very WIP.
   * basically, just make these look like .internal_test_app in Sufia
   * rename your GenericFile class to FileSet
 * bundle exec rails g curation_concerns:work GenericWork
-  * this will fail on `config/initializers/curation_concerns.rb`
+  * this will fail on `config/initializers/curation_concerns.rb` see projecthydra/sufia#1818
   * copy from Sufia's .internal_test_app as needed
 * bundle exec rails g curation_concerns:install
   * this may do this the same as above
