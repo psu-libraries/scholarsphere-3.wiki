@@ -9,8 +9,19 @@ This is very WIP.
   * basically, just make these look like .internal_test_app in Sufia
   * rename your GenericFile class to FileSet
 * bundle exec rails g curation_concerns:work GenericWork
-  * this may fail on `config/initializers/curation_concerns.rb`
+  * this will fail on `config/initializers/curation_concerns.rb`
   * copy from Sufia's .internal_test_app as needed
+* bundle exec rails g curation_concerns:install
+  * this may do this the same as above
+* bundle exec rails g sufia:upgrade700
+  * keep new files
+  * note new migration files
+  * discard any changes previously applied
+* app/controllers
+  * move your GenericFilesController and tests to CurationConcerns::GenericWorksController
+  * new location is app/controllers/curation_concerns/generic_works_controller.rb (generated previously)
+  * note: projecthydra/sufia#1829
+
 
 # Testing Setup
 
