@@ -30,3 +30,7 @@ Can't recommend strongly enough that you use factories via FactoryGirl. If you'r
 ## Fedora and Solr
 
 You can use fcrepo:start tasks by requiring fcrepo_wrapper/tasks. You can write your own solr:start task to build the appropriate cores for dev and test.
+
+## Travis
+
+Not all the tests pass. I'm keeping a running tally of passing tests in `script/working_tests.sh` and updating that as I go. All tests listed in that script are expected to pass.
