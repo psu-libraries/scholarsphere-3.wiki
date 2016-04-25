@@ -41,6 +41,14 @@ This is very WIP.
   * update to >= 2.0.2
   * run `rails g hydra_batch_edit:install`
   * remove require in application.css
+* helpers
+``` ruby
+  include Blacklight::BlacklightHelperBehavior
+  include Blacklight::CatalogHelperBehavior
+  include CurationConcerns::MainAppHelpers
+  include Sufia::BlacklightOverride
+  include Sufia::SufiaHelperBehavior
+``` 
 
 # Testing Setup
 
