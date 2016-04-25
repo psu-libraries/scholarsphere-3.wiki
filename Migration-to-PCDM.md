@@ -37,6 +37,10 @@ This is very WIP.
   * user profile tab removed
   * homepage views are now under app/views/sufia
   * removed the word cloud
+* batch_edit
+  * update to >= 2.0.2
+  * run `rails g hydra_batch_edit:install`
+  * remove require in application.css
 
 # Testing Setup
 
