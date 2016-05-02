@@ -49,6 +49,8 @@ This is very WIP.
   include Sufia::BlacklightOverride
   include Sufia::SufiaHelperBehavior
 ``` 
+  * application require a a `SufiaHelper`
+* add `require 'resque/server' to config/routes.rb
 
 # Testing Setup
 
