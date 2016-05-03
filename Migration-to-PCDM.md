@@ -50,6 +50,7 @@ This is very WIP.
   include Sufia::SufiaHelperBehavior
 ``` 
   * application require a a `SufiaHelper`
+
 * add `require 'resque/server' to config/routes.rb
 * run simple_form generator
 * run backlight gallery generator
