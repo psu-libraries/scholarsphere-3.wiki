@@ -51,6 +51,10 @@ This is very WIP.
 ``` 
   * application require a a `SufiaHelper`
 * add `require 'resque/server' to config/routes.rb
+* run simple_form generator
+* run backlight gallery generator
+* nuke all CSS and replace with .internal_test_app defaults
+* remove any config/initializer/*secret* files use only config/secrets.yml
 
 # Testing Setup
 
