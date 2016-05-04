@@ -11,7 +11,7 @@ Other helpful deployment options
 * deploy to staging environment: `cap staging deploy`
 * deploy a specific branch, develop to qa environment: `cap qa deploy BRANCH_NAME=develop`
 * deploy a specific revision, in this case c9800f1, to staging environment: `cap -s revision=c9800f1 staging deploy`
-* deploy a specific tag, my_tag, to production environment: `cap -s tag=my_tag production deploy`
+* deploy a specific tag, my_tag, to production environment: `cap production deploy REVISION=my_tag`
 
 **_Note_** Prior to deploying for the first time, you need to setup your ssh key. The public key will be installed on the deployment systems to allow for access.
 
