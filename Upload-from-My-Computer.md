@@ -67,3 +67,4 @@ Test uploading 4 images or different files:
 * 01/26/2016 - Nick Yingling
 * 02/23/2016 - Adam Wead
 * 04/07/2016 - Nick Yingling
+* 05/20/2016 - Carolyn Cole
