@@ -95,6 +95,9 @@
     * you should be redirected to your profile page
     * you should see your new information on the profile tab
 
+## Known Issues
+  #306
+
 ## Last tested
 
 * 01/11/2016 - Adam Wead
@@ -102,3 +105,4 @@
 * 01/27/2016 - Nick Yingling
 * 02/24/2016 - Carolyn Cole
 * 04/06/2016 - Nick Yingling
+* 05/23/2016 - Carolyn Cole
