@@ -96,7 +96,7 @@
     * you should see your new information on the profile tab
 
 ## Known Issues
-  #306
+ [#306 X does not delete highlight](https://github.com/psu-stewardship/scholarsphere/issues/306)
 
 ## Last tested
 
