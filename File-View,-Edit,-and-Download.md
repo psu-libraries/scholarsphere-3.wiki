@@ -75,3 +75,4 @@ https://github.com/psu-stewardship/scholarsphere/issues/258
 * 01/26/2016 - Nick Yingling
 * 02/23/2016 - Carolyn Cole
 * 04/07/2016 - Nick Yingling
+* 05/23/2016 - Carolyn Cole
