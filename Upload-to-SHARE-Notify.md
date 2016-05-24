@@ -65,3 +65,4 @@ The document's metadata is stored in JSON and contains long lines that do not wr
 * 01/27/2016 - Nick Yingling
 * 02/24/2016 - Adam Wead
 * 04/06/2016 - Nick Yingling
+* 05/24/2016 - Carolyn Cole
