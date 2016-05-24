@@ -56,6 +56,8 @@ This is very WIP.
 * run backlight gallery generator
 * nuke all CSS and replace with .internal_test_app defaults
 * remove any config/initializer/*secret* files use only config/secrets.yml
+* copy new initializers such as `simple_form` and `simple_form_bootstrap`
+* convert any existing indexers to use class attributes on your models
 
 # Testing Setup
 
