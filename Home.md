@@ -30,7 +30,6 @@
 * [[Installing Zotero Components On a Mac]]
 
 ## Release Notes
-* [[Tagging A Release Branch]]
 * [[Hotfix Git Workflow]]
 * [[Release Git Workflow]]
 * [[Capistrano Deploy Notes]]
