@@ -9,7 +9,7 @@
   1. Permissions: Hector's code handles this, but the order may be invalid project_hydra/sufia/import_s6
   1. Thumbnails - We are thinking we are throwing away thumbnails and allowing Sufia 7 to regenerate thumbnails
   1. Make sure Encoding in metadata works during the migration 
-  1. Migrate related URLs if they point back into ScholarSphere
+  1. Migrate related URLs if they point back into ScholarSphere - do we even need this?
 1. Batch Becomes hasRelatedWork predicate on GenericWork (Need project_hydra/sufia/#1711)
 1. Activity - In Redis.  Need to migrate from Work ID to new File Set ID
 1. Audit logs - In MySQL. Need to migrate from Work ID to new File Set ID
