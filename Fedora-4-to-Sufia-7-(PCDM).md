@@ -1,3 +1,17 @@
+# Data migration plan
+1. Collection Becomes Collection
+1. GenericFile Becomes GenericWork & FileSet
+  1. Versions: Hector's code handles this, but the order may be invalid project_hydra/sufia/import_s6
+  1. Permissions: Hector's code handles this, but the order may be invalid project_hydra/sufia/import_s6
+  1. Thumbnails
+1. Batch Becomes hasRelatedWork predicate on GenericWork (Need project_hydra/sufia/#1711)
+1. Activity - In Redis.  Need to migrate from Work ID to new File Set ID
+1. Audits - In MySQL. Need to migrate from Work ID to new File Set ID
+1. Featured Works - In MYSQL. Database Migration
+1. Analytics - In MySQL.  Account for views of a work & views and downloads of a file set
+   1. May need to start with views of the work/fileset being a copy of the GenericFile views/downloads
+1. Thumbnail - We are thinking we are throwing away thumbnails and allowing Sufia 7 to regenerate thumbnails
+
 Below are the steps to audit the Fedora 4 to Sufia 7 (PCDM) migration. The basic workflow is as follows:
 
 1. Gather the list of all objects in the Fedora 4 repo and store them in a MySQL table. 
