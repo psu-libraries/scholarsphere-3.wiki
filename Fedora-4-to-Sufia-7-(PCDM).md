@@ -1,25 +1,37 @@
 # Data migration plan
 1. Collection Becomes Collection
+  1. Make sure Encoding in metadata works during the migration 
 1. GenericFile Becomes GenericWork & FileSet
+  1. GenericWork.id = GenericFile.id
   1. Versions: Hector's code handles this, but the order may be invalid project_hydra/sufia/import_s6
+     * make sure to keep the update and created dates
+     * import_current_version in import_s6 branch should use actor stack
   1. Permissions: Hector's code handles this, but the order may be invalid project_hydra/sufia/import_s6
-  1. Thumbnails
+  1. Thumbnails - We are thinking we are throwing away thumbnails and allowing Sufia 7 to regenerate thumbnails
+  1. Make sure Encoding in metadata works during the migration 
+  1. Migrate related URLs if they point back into ScholarSphere
 1. Batch Becomes hasRelatedWork predicate on GenericWork (Need project_hydra/sufia/#1711)
 1. Activity - In Redis.  Need to migrate from Work ID to new File Set ID
-1. Audits - In MySQL. Need to migrate from Work ID to new File Set ID
+1. Audit logs - In MySQL. Need to migrate from Work ID to new File Set ID
 1. Featured Works - In MYSQL. Database Migration
 1. Analytics - In MySQL.  Account for views of a work & views and downloads of a file set
    1. May need to start with views of the work/fileset being a copy of the GenericFile views/downloads
-1. Thumbnail - We are thinking we are throwing away thumbnails and allowing Sufia 7 to regenerate thumbnails
+
+# Code change
+1. Keep existing URLs valid - Alias /files to concern/generic_works
+1. Resource type is not a base term
+1. Shared File directory between web application machines is needed for thumbnails
+
 
 Below are the steps to audit the Fedora 4 to Sufia 7 (PCDM) migration. The basic workflow is as follows:
 
-1. Gather the list of all objects in the Fedora 4 repo and store them in a MySQL table. 
+1. Gather the list of all objects( Collections, GenericFiles, & map Batches) in the Fedora 4 repo and store them in a MySQL table. 
 2. Migrate the data.
-3. Loop through all the Fedora 4 objects in the MySQL table and make sure that (a) they exist in the Fedora 4 repo and (b) their model (Collection = Collection, GenericFile = GenericWork & FileSet) matches with their mapped model set.
+3. Loop through all the Fedora 4 objects in the MySQL table and make sure that (a) they exist in the Fedora 4 repo and (b) their model (Collection = Collection, GenericFile = GenericWork (with related works) & FileSet) matches with their mapped model set.
 
 You can perform steps 1 and 2 in whatever order. The only requirement to perform step 1 is that you have access (i.e. the URL) to a running Fedora 4 repo with the original data. 
 
+## left over need actual commands
 Steps 1 and 3 are accomplished via `rake tasks` **available in the code base that supports Fedora 4**. 
 
 STEP 1
