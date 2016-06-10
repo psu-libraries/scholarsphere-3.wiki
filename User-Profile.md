@@ -64,7 +64,7 @@
   * Refresh the page and the user should still be there
   * View your profile and view the proxies tab to see your new user proxy
 * Check adding or removing Highlight Designation (check contribution display to make sure any removed are gone).
-  * go to your File listing by clicking on the button with your name on it
+  * go to your File listing by clicking on the number of files next to "Deposited Files" in the left-hand column
   * find a file and under the action menu click highlight
   * go to your user profile by Clicking on "My Profile" In the drop down menu next to your name
   * the file should be showing on your profile
