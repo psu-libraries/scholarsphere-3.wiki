@@ -81,7 +81,7 @@
   * Click 'Open'
   * Click on 'Save Profile'
     * you should be redirected to your profile page
-    * you should see you picture in the top right corner
+    * you should see you picture in the top left corner
 * Delete your profile picture
   * Click on the 'Edit your Profile' in the top right corner
   * check the box next to 'Delete profile picture'
