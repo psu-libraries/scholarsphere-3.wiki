@@ -37,7 +37,7 @@
   * **NOTE: Clicking the email address should cause a pop-up to allow a user to select what application to use to send an email. However it does NOT work if any form of pop-up blocker is in use. For example: AdBlock Plus in both Chrome and Firefox would not allow it through.**
 * Click file numbers to see deposited items
   * you should get directed to the public search screen (All of ScholarSphere) and see the files and collections you have deposited
-* Type /users/ into URL bar
+* Click `View Users`
 * Click on a user id to view their profile
 * Click Follow
 * Click Unfollow
