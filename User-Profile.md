@@ -60,7 +60,7 @@
 * Click on the 'Edit your Profile' in the top right corner
 * Authorize a Proxy in the bottom left portion of the page
   * Search for a PennState User under Authorize Proxy
-  * You should see the user show up to the left.
+  * You should see the user show up to the right.
   * Refresh the page and the user should still be there
   * View your profile and view the proxies tab to see your new user proxy
 * Check adding or removing Highlight Designation (check contribution display to make sure any removed are gone).
