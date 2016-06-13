@@ -68,3 +68,4 @@ Test uploading 4 images or different files:
 * 02/23/2016 - Adam Wead
 * 04/07/2016 - Nick Yingling
 * 05/20/2016 - Carolyn Cole
+* 06/13/2016 - M.Tribone (staging)
