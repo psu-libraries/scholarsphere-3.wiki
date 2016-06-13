@@ -7,32 +7,17 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 ### Merge release branch into master and tag
 ```
 git checkout master
-git merge release-2.5.2
-git tag -a v2.5.0 -m "Tagging release 2.5.2"
+git merge release-2.7.0
+git tag -a v2.7.0 -m "Tagging release 2.7.0"
 git push
 git push --tags
 ```
+### Add arkivo tokens to existing users
 
-### Update Ruby
-
-Ensure that ~/.rbenv is pointing to master:
-
-    ssh [ss1prod, ss2prod, ssjobs1prod]
+    ssh ss1prod
     sudo su - deploy
-    cd .rbenv
-    git checkout master
-    git pull
 
-`bundle exec cap production rbenv:install_ruby`
-
-### Update Linked Files
-
-robots.txt is now a shared config file and should be linked accordingly:
-
-    [ss1prod, ss2prod, ssjobs1prod]
-    sudo su - deploy
-    cd ~/scholarsphere/shared/public
-    ln -s /dlt/scholarsphere/shared_production/public/robots.txt 
+`RAILS_ENV=production bundle exec rake sufia:user:tokens`
 
 ## CAP
 
