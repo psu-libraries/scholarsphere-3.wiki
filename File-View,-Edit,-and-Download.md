@@ -32,7 +32,7 @@
 * Click upload
    * At the top of the page you will see confirmation of the upload reading: The file *filename* has been updated.
 * Return to ‘browse view’ and verify the new version
-* Double check user activity by clicking your name at the top right, and selecting ‘Activity’ to see if it matches activity
+* Double check user activity by clicking your name at the top right and viewing ‘User Activity’ to see if it matches activity
 
 ### Reverting to Original
 
