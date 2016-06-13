@@ -38,7 +38,7 @@ Test uploading 4 images or different files:
 * Files show up in the ‘Recent Additions’ list
 * Global search
   * However, only finds files if a full name is used. Does not search partial entries
-* Dashboard search
+* My Files search
   * However, only finds files if a full name is used. Does not search partial entries
 * Using the check boxes, I was able to edit multiple files selected at the same time
   * Make changes to all fields and save after each one
