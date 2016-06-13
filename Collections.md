@@ -11,7 +11,8 @@
    * Should have zero bytes and zero total items
 
 * Collection should should up on the my collections page
-* User should select the check boxes next to some existing files in the files listing
+* Select "My Files" tab
+* Select the check boxes next to some existing files in the files listing
 * User should click on "Add to Collection"
 * User should see their collection in the list with a radio button next to it
 * User should select their collection radio button
