@@ -18,11 +18,8 @@
 * User should select their collection radio button
 * User should click "Add to Collection"
 * User should be redirected to the collection and the collection should show their files
-* Click the "Gallery" select box located just above "Items in this Collection"
-  * Located next to the List view button
-* Click on Gallery
+* Click the "Gallery" select box located to the right of the sort options
 * The files should show in Gallery View instead of a list view
-
 
 
 ## The user should be able to create a populated collection by selecting files from my files page
