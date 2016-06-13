@@ -35,7 +35,7 @@ Test uploading 4 images or different files:
 
 ## Testing Files
 
-* Files show up in the ‘Recently Uploaded’ list
+* Files show up in the ‘Recent Additions’ list
 * Global search
   * However, only finds files if a full name is used. Does not search partial entries
 * Dashboard search
