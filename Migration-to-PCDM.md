@@ -58,6 +58,8 @@ This is very WIP.
 * remove any config/initializer/*secret* files use only config/secrets.yml
 * copy new initializers such as `simple_form` and `simple_form_bootstrap`
 * convert any existing indexers to use class attributes on your models
+* update `config/intializers/mime_types.rb`
+* remove unused config options in `config/intializers/sufia.rb` as well as merge options form curation_concerns.rb config
 
 # Testing Setup
 
