@@ -20,6 +20,23 @@ Add scholarsphere.yml file with ffmpeg path settings according to:
     }
 ```
 
+And service_instance and virtual_host names according to:
+```
+    config.hosts_vhosts_map = {
+      'ss2test' => 'https://scholarsphere-test.dlt.psu.edu/',
+      'ss1demo' => 'https://scholarsphere-demo.dlt.psu.edu/',
+      'ss1qa' => 'https://scholarsphere-qa.dlt.psu.edu/',
+      'ss2qa' => 'https://scholarsphere-qa.dlt.psu.edu/',
+      'ssjobs1qa' => 'https://scholarsphere-qa.dlt.psu.edu/',
+      'ss1stage' => 'https://scholarsphere-staging.dlt.psu.edu/',
+      'ss2stage' => 'https://scholarsphere-staging.dlt.psu.edu/',
+      'ssjobs1stage' => 'https://scholarsphere-staging.dlt.psu.edu/',
+      'ss1prod' => 'https://scholarsphere.psu.edu/',
+      'ss2prod' => 'https://scholarsphere.psu.edu/',
+      'ssjobs1prod' => 'https://scholarsphere.psu.edu/'
+    }
+```
+
 ### Merge release branch into master and tag
 ```
 git checkout master
