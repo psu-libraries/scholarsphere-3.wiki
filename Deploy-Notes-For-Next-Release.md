@@ -49,6 +49,18 @@ Map stats_email according to:
     end
 ```
 
+update secrets.yml file with google_analytics_id:
+```
+    # Map hostnames onto Google Analytics tracking IDs
+    config.ga_host_map = {
+      'scholarsphere-test.dlt.psu.edu' => 'UA-33252017-1',
+      'scholarsphere.psu.edu' => 'UA-33252017-2',
+      'scholarsphere-qa.dlt.psu.edu' => 'UA-33252017-3',
+      'scholarsphere-demo.dlt.psu.edu' => 'UA-33252017-4',
+      'scholarsphere-staging.dlt.psu.edu' => 'UA-33252017-5'
+    }
+```
+
 ### Merge release branch into master and tag
 ```
 git checkout master
