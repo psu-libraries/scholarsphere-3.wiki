@@ -37,6 +37,18 @@ And service_instance and virtual_host names according to:
     }
 ```
 
+Map stats_email according to:
+```
+    def config.stats_email
+      vhost = ScholarSphere::Application.get_vhost_by_host[0]
+      if vhost == 'scholarsphere.psu.edu'
+        'ScholarSphere Stats <umg-up.its.sas.scholarsphere-email@groups.ucs.psu.edu>'
+      else
+        "\"ScholarSphere Stats #{vhost}\" <umg-up.its.sas.scholarsphere-qa-email@groups.ucs.psu.edu>"
+      end
+    end
+```
+
 ### Merge release branch into master and tag
 ```
 git checkout master
