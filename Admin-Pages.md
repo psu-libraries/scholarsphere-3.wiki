@@ -22,3 +22,4 @@
 * 04/07/2016 - Nick Yingling
 * 05/19/2016 - Carolyn Cole
 * 06/13/2016 - M.Tribone (staging)
+* 08/04/2016 - Carolyn Cole (local Sufia 7)
