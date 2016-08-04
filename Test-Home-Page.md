@@ -28,7 +28,7 @@
       * should see text about a researcher
       * should be able to click on "view other featured..." and see a list of researchers
 
-    #### Word Cloud 
+    #### Word Cloud (Removed in ScholarSphere 3.0)
 
       * Navigate to the halfway section of the page. You will notice the *"Explore"* section with the Tag Cloud.
     1. Checking List vs Cloud view
