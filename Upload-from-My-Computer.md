@@ -1,4 +1,4 @@
-## Batch File Upload
+## Batch File Upload (ScholarSphere 2.0 only)
 
 Test uploading 4 images or different files:
 
@@ -32,6 +32,39 @@ Test uploading 4 images or different files:
   * you should be redirected to the My File Listing
   * you should see your new files in your listing
   * you should also see your files in the recently uploaded   
+
+## Work creation and upload *(ScholarSphere 3.0 only)*
+
+Test uploading 4 images or different files:
+
+* Login using the Log In button at the top right of the page
+  * should be redirected to your dashboard
+* Click ‘Create Work’ at the top left of the page
+  * should be on the ‘My Computer’ tab 
+* Fill in required descriptions (Title, Creator, Keywords, and rights)
+  * Check that the default license is Attribution-NonCommercial-NoDerivs 3.0 United States
+  * Check that the creator is set to your name  (Last Name, First Name format)
+* Click on Show additional Fields
+  * should see 9 additional fields
+  * Subject, Language and Location should show auto completes
+* Click on the ‘Files’ tab
+* Click ‘Add Files’ and navigate to the files to be uploaded
+  * choose a few files of different formats (images, PDFs, word docs, binaries)
+* Choose the privacy of the file you are uploading in the left hand column
+  * private and Penn State files should not be visible when you are in an incognito window (not logged in)
+  * you can give permissions to individuals and groups.
+    * you should see a list of the UMGs you belong to in group selection
+    * select a group, a permission, and click the plus sign
+       * you should see the group added to the table of permissions
+    * find a user, a permission and click the plus sign
+       * you should see the user added to the table of permissions
+       * you should be able to auto complete on user id or user name (first or last)
+* Agree to the ScholarSphere’s Deposit Agreement
+* Click on Save ‘Save’ button
+  * you should see the files being uploaded and be redirected to 'Work Show Page' screen
+  * you should see your files in the work
+  * you should also see your work you my works listing  
+  * you should also see your work in the recently uploaded on the home page  
 
 ## Testing Files
 
