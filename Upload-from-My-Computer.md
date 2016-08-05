@@ -102,3 +102,4 @@ Test uploading 4 images or different files:
 * 04/07/2016 - Nick Yingling
 * 05/20/2016 - Carolyn Cole
 * 06/13/2016 - M.Tribone (staging)
+* 08/05/2016 - Carolyn Cole (local sufia 7)
