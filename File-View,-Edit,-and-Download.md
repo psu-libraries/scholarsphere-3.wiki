@@ -1,10 +1,21 @@
-## View a File
+## View a File (ScholarSphere 2.0)
 
 * Log in using the ‘Login’ at the top right of the page
 * click on My Files
 * select the file you wish to view
 * click the title or thumbnail of the file you wish to view
   * Check under ‘Description’ to see that all metadata fields have populated
+  * Click on all 'export to' links to confirm they are working
+  * Click all hyperlinks on page to confirm they work
+  * Click on all share links (Facebook, Twitter, etc.)
+
+## View a Work (ScholarSphere 3.0)
+
+* Log in using the ‘Login’ at the top right of the page
+* click on "View Works"
+* select the Work you wish to view
+* click the title or thumbnail of the file you wish to view
+  * Check under ‘Descriptions’ to see that all metadata fields have populated
   * Click on all 'export to' links to confirm they are working
   * Click all hyperlinks on page to confirm they work
   * Click on all share links (Facebook, Twitter, etc.)
