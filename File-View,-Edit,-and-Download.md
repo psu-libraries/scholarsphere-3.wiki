@@ -34,7 +34,7 @@
 * click save
   * Go back to browse view (click breadcrumb) and verify entries
 
-### Uploading a new Version
+### Uploading a new Version (ScholarSphere 2.0)
 * In ‘Edit File’ select the “Versions’ tab
 * Click the Browse for a new version of the file (it can really be any file)
 * Choose a file
@@ -45,10 +45,31 @@
 * Return to ‘browse view’ and verify the new version
 * Double check user activity by clicking your name at the top right and viewing ‘User Activity’ to see if it matches activity
 
-### Reverting to Original
+### Uploading a new Version (ScholarSphere 3.0)
+* On a work show page
+* In the file listing click on ‘Edit File’ 
+* select the “Versions’ tab
+* Click the Browse for a new version of the file (it can really be any file)
+* Choose a file
+* Click open
+   * you should see the file name beside the browse button
+* Click "upload new version"
+   * At the top of the page you will see confirmation of the upload reading: The file *filename* has been updated.
+* Double check user activity by clicking your name at the top right and viewing ‘User Activity’ to see if it matches activity
+
+### Reverting to Original (ScholarSphere 2.0)
 
 * In ‘Edit File’ select the 'Versions' tab
    * You should see a list of versions
+* Use the radio button beside the version to select it
+* click Save version
+  * You should see 'The file <title> has been updated.' 
+
+### Reverting to Original (ScholarSphere 3.0)
+
+* On a work show page
+* In the file listing click on ‘Edit File’ 
+* select the “Versions’ tab
 * Use the radio button beside the version to select it
 * click Save version
   * You should see 'The file <title> has been updated.' 
@@ -62,7 +83,7 @@
 * Logout and make sure file does not exist in activity
 * Set file back to Open Access and reload browser to confirm file appears
 
-## Download a file
+## Download a file (ScholarSphere 2.0)
 
 * Log in using the ‘Login’ at the top right of the page
 * click on My Files
@@ -71,6 +92,19 @@
    * OR from the file show screen
      * From the My Files Listing (should be at this screen after clicking save), click the name of the file you wish to download.
      * click on the Download button in the Actions under the thumbnail of the item
+
+
+## Download a file (ScholarSphere 3.0)
+
+* Log in using the ‘Login’ at the top right of the page
+* click on "View Works"
+* select the work you wish to download a file from
+* And I click on the work to go to the show page
+   * From the file listing choose Download File from the action drop down menu
+   * OR from the file show screen
+     * From the work show (should be at this screen after clicking save), click the name of the file you wish to download.
+     * click on the Download button in the Actions under the thumbnail of the item
+* You can also click the download under the thumbnail and download the representative object for the work
 
 
 ## Known Issues
@@ -88,3 +122,4 @@ https://github.com/psu-stewardship/scholarsphere/issues/258
 * 04/07/2016 - Nick Yingling
 * 05/23/2016 - Carolyn Cole
 * 06/13/2016 - M.Tribone (staging)
+* 08/05/2016 - Carolyn Cole (local sufia 7)
