@@ -1,10 +1,10 @@
-**This test should be applied to each file listing (My Files, My Hichlights, My Collections, and Files Shared With Me)**
+**This test should be applied to each file listing (My Files, My Highlights, My Collections, and Files Shared With Me)**
 
 **_This test assumes you have already uploaded some files_**
 * Login
   * you should be redirected to your dashboard 
-* Click on View Files
-  * you should be redirected to my file listing
+* Click on View Files (View Works for ScholarSphere 3.0)
+  * you should be redirected to my file listing (works listing ScholarSphere 3.0)
 * Checked Facet counts (in the Filter your files section)
   * **facets are based on the metadata you applied to the files you uploaded, since keywords are required you should at least see keywords as a facet.  In addition Object type and File Format are system generated and should always appear**
     *  Complete list of facets/filters: Resource Type, Creator, Keyword, Subject, Language, Location, Publisher, File Format, and Object Type 
