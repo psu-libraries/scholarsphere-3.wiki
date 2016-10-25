@@ -49,7 +49,6 @@
 * [[Object structure]]
 * [[Object metadata]]
 * [[Object relationships]]
-* [[Local authority control]]
 * [[Hydra components at 30K feet]]
 * [[Deployment environments]]
 * [[Fedora4 Migration]]
