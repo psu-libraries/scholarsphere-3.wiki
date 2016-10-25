@@ -36,6 +36,7 @@
 * [[Migrating to 1.5]]
 * [[Deploy-Notes-For-Next-Release]]
 * [[Fedora 3 to Fedora 4 Migration]]
+* [[Updating Authorities]]
 
 ## Version Control
 * [[Git basics]]
