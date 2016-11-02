@@ -4,4 +4,5 @@
 * Select the search dropdown on the home page and confirm text is visible
 * Perform system-wide search using an empty query and make sure that the collection and audio icons are visible, blue in color, and correctly positioned in the gallery, list, and masonry views. Make sure slideshow has been disabled. 
 * Ensure that the header logos, user utility links, toolbar, general navigation, and search bar are positioned correctly from mobile up to desktop and that all links are visible and easy to read.
+* Verify that the profile information has been moved from the sidebar and is in its own tab called "User info"
  
