@@ -2,6 +2,7 @@
 
 ## 11/18/2016
 * When you create a new work the creator is now defaulted to the depositor #349 
+  * Click on new work menu item
 * Collapsable details are now displayed in the My Works page (#459)
 * When uploading a file, there will be a "Uploading in progress" message (#373)
   * create new work
@@ -11,6 +12,9 @@
   * go to the user's dashboard after uploading a work
   * success message will appear in notifications
   * n.b. this duplicates similar messages in user activity, but if the upload fails, there will be a failure message in the notifications
+* Rights fields in work new and edit are single valued (#242)  
+  * Click on new work menu item
+  * edit an existing work
 
 
 ## 11/4/2016
