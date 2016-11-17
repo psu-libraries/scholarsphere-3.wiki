@@ -2,6 +2,16 @@
 
 ## 11/18/2016
 * When you create a new work the creator is now defaulted to the depositor #349 
+* Collapsable details are now displayed in the My Works page (#459)
+* When uploading a file, there will be a "Uploading in progress" message (#373)
+  * create new work
+  * select two or more files, preferably including one that is significantly larger than the others
+  * proceed with the work creation
+* Notifications after a file is uploaded (#311)
+  * go to the user's dashboard after uploading a work
+  * success message will appear in notifications
+  * n.b. this duplicates similar messages in user activity, but if the upload fails, there will be a failure message in the notifications
+
 
 ## 11/4/2016
 * Upload from Box imports successfully #383 can be closed
