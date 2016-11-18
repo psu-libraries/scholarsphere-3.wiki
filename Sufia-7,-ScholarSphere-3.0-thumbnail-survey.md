@@ -5,6 +5,14 @@
 * Want to use Font Awesome over images becuase they render faster and there is no additional image creation.
 
 
+## Plan 
+Create _index_media
+create _media
+override https://github.com/projectblacklight/blacklight/blob/master/app/views/catalog/_thumbnail.html.erb to use partials
+
+How do we remove the other overrides????
+
+
 Where do we display thumbnails in the system and when they are using the default item is it an icon or an image.
 
 * Home Page Featured Work
