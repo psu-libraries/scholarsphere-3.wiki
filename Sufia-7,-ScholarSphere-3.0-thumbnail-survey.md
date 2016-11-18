@@ -13,11 +13,31 @@ Where do we display thumbnails in the system and when they are using the default
   * _thumbnail_list_default.html
   * _thumbnail_list_collection.html
 * Work Show Page
-* Work Edit Page
+  * _media
+  * _audio
+  * _image
+* Work Show Page File listing
+  * _member
 * File Set Show page
+  * _audio
+  * _image
 * File Set Edit Page
+  * _image
+  * _audio
 * Collection Show page
-  * Work listing
+  * media_display
+* Collection Show Work listing
+  * show_document_list
+  * index_gallery
+  * index_masonry
 * Collection edit page
+  * media_display
+* Collection Show Work listing
+  * list_works
+  * index_gallery
+  * index_masonry
 * My Listings
+  * _list_collections
+  * _list_works
 * User profile featured items
+  * _contributions
