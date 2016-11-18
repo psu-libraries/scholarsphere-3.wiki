@@ -20,7 +20,7 @@ Where do we display thumbnails in the system and when they are using the default
 * Home Page Recently Uploaded
   * _recent_document
 * Search Results Maisonry
-  *_index_masonry
+  * _index_masonry
 * Search Results Gallery
   * _index_gallery.html
   * _index_gallery_collection_wrapper
