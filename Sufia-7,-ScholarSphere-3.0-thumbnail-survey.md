@@ -57,7 +57,7 @@ Where do we display thumbnails in the system and when they are using the default
 * User profile featured items
   * _contributions
 
-
+### Meeting notes Friday, December 2
 * Thinking about using thumbnail service
 * Part of presenter
 * Look at the view code for thumbnail path service
