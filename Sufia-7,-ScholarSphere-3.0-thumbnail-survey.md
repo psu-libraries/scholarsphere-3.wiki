@@ -59,3 +59,5 @@ Where do we display thumbnails in the system and when they are using the default
 
 
 Thinking about using thumbnail service
+part of presenter
+look at the view code for thumbnail path service
