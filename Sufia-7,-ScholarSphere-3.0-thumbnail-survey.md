@@ -68,4 +68,4 @@ Where do we display thumbnails in the system and when they are using the default
 * second update for collection thumbnail service
 * third nuke the font awesome icons and reduce the number used
 * fourth would be to make everything use the thumbnail path service for defaults
-* scholarsphere_thumbnail service, takes the presenter, give you the appropriate thumbnail path (modeled like CC thumbnail)
+* scholarsphere_thumbnail service, takes the presenter, give you the appropriate thumbnail path (modeled like CC thumbnail), extends CC thumbnail path service
