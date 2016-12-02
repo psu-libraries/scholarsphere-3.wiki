@@ -58,8 +58,13 @@ Where do we display thumbnails in the system and when they are using the default
   * _contributions
 
 
-Thinking about using thumbnail service
-part of presenter
-look at the view code for thumbnail path service
-concerns on how raster versus svg is handled
-thumbnailpath service is using the indexer
+* Thinking about using thumbnail service
+* Part of presenter
+* Look at the view code for thumbnail path service
+* concerns on how raster versus svg is handled
+* thumbnailpath service is using the indexer
+
+* first replace work.png with work.svg
+* second update for collection thumbnail service
+* third nuke the font awesome icons and reduce the number used
+* fourth would be to make everything use the thumbnail path service for defaults
