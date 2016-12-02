@@ -56,3 +56,6 @@ Where do we display thumbnails in the system and when they are using the default
   * _list_works
 * User profile featured items
   * _contributions
+
+
+Thinking about using thumbnail service
