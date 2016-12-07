@@ -3,6 +3,7 @@
 * Blacklight [render_thumbnail_tag](https://github.com/projectblacklight/blacklight/blob/dee8d794125306ec8d4ab834a6a45bcf9671c791/app/helpers/blacklight/catalog_helper_behavior.rb#L212) requires an image, because it only displays the thumbnail if it is an image
 * By default the thumbnail is using render_thumbnail_tag
 * Want to use Font Awesome over images because they render faster(?) and there is no additional image creation. Perhaps use SVG and ditch the font files.
+* Review work and collection icon PR from Sufia: https://github.com/projecthydra/sufia/commit/cde8f5948b11c2d84c9b2b63a1205ce18c9e57af
 
 
 ## Plan 
