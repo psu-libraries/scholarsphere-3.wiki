@@ -12,5 +12,9 @@ You can also clear out the database as an additional step:
 
     $ rails server
 
-Optionally, you can clear out the server's cache which will force css and javascript assets to be rebuilt afresh and remove all session data.
+Optionally, you can clear out the server's cache which will force css and javascript assets to be rebuilt afresh and remove all session data:
+
+    $ rm -Rf tmp/cache/*
+
+Note: Supervision may be required.
 
