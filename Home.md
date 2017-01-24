@@ -18,6 +18,7 @@
 * [[Sufia-Work-Flow]]
 * [[Replacing-content-in-a-version]]
 * [[Migration to PCDM]]
+* [[Managing Travis]]
 
 ## Installation Notes
 
