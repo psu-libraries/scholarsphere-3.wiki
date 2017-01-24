@@ -5,7 +5,7 @@
 * [[Generating trend stats]]
 * [Project basics and installation instructions](https://github.com/psu-stewardship/scholarsphere/blob/master/README.md)
 * [[Updating to PSU fork of Hydra-Jetty]]
-* [[Cleaning up Hydra-Jetty]]
+* [[Cleaning Up]]
 * [[Switching from SQLite to MySQL]]
 * [[Common Ruby patterns]]
 * [[Versions of software we run]]
