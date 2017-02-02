@@ -6,6 +6,6 @@
 
 [[Sprint Notes]]
 
-[[Fedora4 Migration]]
+[[Fedora 4 to Sufia 7 (PCDM) Migration Information]]
 
 [[Testing Scripts]]
