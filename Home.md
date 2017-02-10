@@ -37,6 +37,7 @@
 * [[Deploy-Notes-For-Next-Release]]
 * [[Fedora 3 to Fedora 4 Migration]]
 * [[Updating Authorities]]
+* [[Fedora 4 to Sufia 7 (PCDM) Migration Information]]
 
 ## Version Control
 * [[Git basics]]
