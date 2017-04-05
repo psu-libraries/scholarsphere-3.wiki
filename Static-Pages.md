@@ -15,10 +15,10 @@
     * Enter a subject
     * Enter a message
     * Click Send
-* Once sent you will (as tester) receive three emails:
-# Thank you for contacting us
-# ‘ScholarSphere Redmine’ copy of form submitted
-# ‘ScholarSphere Form’ copy of form submitted.
+* Once sent you will (as tester) receive two emails & a Jira ticket should be created:
+  1. Thank you for contacting us
+  1. ‘ScholarSphere Contact Form’ copy of form submitted.
+  1. https://servicedesk.css.psu.edu/browse/SCHSPHERE-2044?jql=project%20%3D%20SCHSPHERE
 * Test all links in the footer:
   * ScholarSphere
   * version - **Note:** Verify the version is correct and update the page if needed
@@ -38,3 +38,4 @@
 * 04/07/2016 - Nick Yingling
 * 05/20/2016 - Carolyn Cole
 * 06/13/2016 - M.Tribone (staging)
+* 04/05/2017 - Carolyn Cole (ss-new-qa)
