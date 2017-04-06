@@ -3,7 +3,7 @@
 
 * Create a collection or edit an existing one
 * Tag the collection with a unique identifier tag (I used "zzz")
-  * Keep in mind you cannot actually set a tag on collections, type "zzz" into the description.
+  * (ScholarSphere 2.0 restriction only) Keep in mind you cannot actually set a tag on collections, type "zzz" into the description.
 
 * From the homepage, use the search bar to search for your unique identifier tag ("zzz")
   * You will be sent to the Results page and should see both the collection and the file that were uploaded and tagged.
