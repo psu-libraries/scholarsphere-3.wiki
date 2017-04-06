@@ -50,7 +50,7 @@
   * you should be taken directly to the edit permissions page
 * Clicking chevron next to any file displays additional metadata about that file
 * "Select an Action" Menu
-  * Clicking "Single-Use Link to File" automatically placed the link on the clipboard
+  * Clicking "Single-Use Link to File" automatically placed the link on the clipboard (ScholarSphere 3.0 only At FileSet) 
     * Opened a new tab & pasted link to see the Data on the file selected. 
     * Refreshed page; Fails to reload (which is correct)
   * Clicking "Edit File" goes directly to the metadata edit page
