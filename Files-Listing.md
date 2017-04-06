@@ -54,7 +54,7 @@
     * Opened a new tab & pasted link to see the Data on the file selected. 
     * Refreshed page; Fails to reload (which is correct)
   * Clicking "Edit File" goes directly to the metadata edit page
-  * Clicking "Download File" will download file
+  * Clicking "Download File" will download file (ScholarSphere 3.0 at FileSet level)
   * Clicking "Delete File" will delete the file
   * Clicking Highlight File will highlight that file
     * to verify this can be seen by viewing your own profile and under "Contributions" you will see the Highlighted files.
