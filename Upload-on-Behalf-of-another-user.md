@@ -15,6 +15,11 @@
 * click Save
    * You should be redirected to 'Files Shared With Me' listing
 
+## Known Issues
+* https://github.com/psu-stewardship/scholarsphere/issues/742
+* https://github.com/psu-stewardship/scholarsphere/issues/588
+* https://github.com/psu-stewardship/scholarsphere/issues/587
+
 ## Test History
 
 * 01/11/2016 - Adam Wead
@@ -25,3 +30,4 @@
 * 05/23/2016 - Carolyn Cole
 * 06/10/2016 - M.Tribone (staging)
 * 08/08/2016 - Carolyn Cole (local sufia 7)
+* 04/06/2017 - Carolyn Cole (ss-new-qa)
