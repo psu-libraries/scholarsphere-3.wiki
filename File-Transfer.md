@@ -28,3 +28,4 @@
 * 04/06/2016 - Nick Yingling
 * 06/10/2016 - M.Tribone (staging)
 * 08/10/2016 - Carolyn Cole (local sufia 7)
+* 04/08/2017 - Carolyn Cole (ss-qa-new)
