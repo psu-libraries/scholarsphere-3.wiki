@@ -9,8 +9,9 @@
          * enter you zotero information from the previous step and click link
 
 
-1. Edit your User Profile
-
+1. Edit your User Profile on server
+   1. Click login
+   1. Under your name choose `Edit Profile`
    1. Clear your user account if already linked (you will not see a button to connect to zotero)
    1. Need to go to the rails console to do this on the correct server
       ```
