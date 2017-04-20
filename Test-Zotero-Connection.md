@@ -30,4 +30,4 @@
    * You should see a flash message that says `Successfully connected to Zotero!`
 
 1. Verify that there were no errors on the Resque queue
-
+   go to `/admin/queues/failed`  you should not see a failure.
