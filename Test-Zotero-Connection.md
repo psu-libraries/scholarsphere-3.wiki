@@ -5,6 +5,8 @@
       You need zotero 5 or better for the publish capabilities
       1. download and install the latest 5.0 version from: [zotero](https://www.zotero.org/support/5.0)
       2. connect application with zotero account
+         * edit preferences and choose the sync tab
+         * enter you zotero information from the previous step and click link
 
 
 1. Edit your User Profile
