@@ -25,3 +25,9 @@
          ```
 
 1. Click the link with Zotero
+
+   *should forward you to a zotero screen where you should login (if needed) and click "Allow Access" which should forward you back to ScholarSphere
+   * You should see a flash message that says `Successfully connected to Zotero!`
+
+1. Verify that there were no errors on the Resque queue
+
