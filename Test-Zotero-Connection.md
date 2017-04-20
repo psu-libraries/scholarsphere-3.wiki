@@ -14,13 +14,14 @@
    1. Under your name choose `Edit Profile`
    1. Clear your user account if already linked (you will not see a button to connect to zotero)
    1. Need to go to the rails console to do this on the correct server
-      ```
+         ```
          sudo su - deploy
          cd scholarsphere/current
          bundle exec rails c production
          user = User.find_by( login: "<your login>")
-         user.zotero_id = nil
-         user.arkivo_subscription
-
+         user.zotero_userid = nil
+         user.arkivo_subscription = nil
+         user.save
+         ```
 
 1. Click the link with Zotero
