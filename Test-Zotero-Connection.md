@@ -1,1 +1,23 @@
-# Test Zotero Connectivity
+1. Prerequisites (Only done once)
+   1. Create a zotero account
+   1. Install Zotero on your computer
+   
+      You need zotero 5 or better for the publish capabilities
+      1. download and install the latest 5.0 version from: [zotero](https://www.zotero.org/support/5.0)
+      2. connect application with zotero account
+
+
+1. Edit your User Profile
+
+   1. Clear your user account if already linked (you will not see a button to connect to zotero)
+   1. Need to go to the rails console to do this on the correct server
+      ```
+         sudo su - deploy
+         cd scholarsphere/current
+         bundle exec rails c production
+         user = User.find_by( login: "<your login>")
+         user.zotero_id = nil
+         user.arkivo_subscription
+
+
+1. Click the link with Zotero
