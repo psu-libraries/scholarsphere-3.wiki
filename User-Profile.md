@@ -3,15 +3,15 @@
   * you should see a list of users
 * click on one of the users
   * you should go to their profile page
-* Click contributions
+* Click contributions (Highlighted on ScholarSphere 3.0)
   * you may see a list of contributions if the user has chosen to highlight some of their work
-* Click profile tab
+* Click profile tab (User Infor on ScholarSphere 3.0)
   * you should see their PSU directory information
 * Click activity
   * you should see a list of actions the user has taken in ScholarSphere (uploading, editing, ect.)
-* Click follower(s)
+* Click follower(s) (ScholarSphere 2.0 only)
   * you should see a pop up window with a list of the people that have followed the user
-* Click following
+* Click following (ScholarSphere 2.0 only)
   * you should see a pop up window with a list of the people the users has followed
 * Click email address
   * you should get redirected to your mail client
@@ -21,7 +21,7 @@
 
 ## Authenticate (Log in)
 * Click "My Profile" In the drop down menu under your name
-* Click contributions
+* Click contributions (Highlighted ScholarSphere 3.0)
   * you should see any file you have highlighted
 * Click profile
   * you should see you PSU information
