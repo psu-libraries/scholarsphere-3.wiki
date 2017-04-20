@@ -31,3 +31,7 @@
 
 1. Verify that there were no errors on the Resque queue
    go to `/admin/queues/failed`  you should not see a failure.
+
+1. Publish a paper with zotero
+
+1. See that paper show up under My Works
