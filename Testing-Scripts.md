@@ -17,3 +17,4 @@ This page links to all testing scripts for ScholarSphere
 * [[User Profile]]
 * [[Dashboard]]
 * [[Upload to SHARE Notify (Not working due to share API change no need to test)]]
+* [[Test Zotero Connection]]
