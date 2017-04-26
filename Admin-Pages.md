@@ -1,5 +1,5 @@
  **_All URLS are relative to the server in this test_**
-* Connect to https://scholarsphere-qa.dlt.psu.edu/
+* Connect to https://scholarsphere-qa.libraries.psu.edu/
   * **Do NOT log in**
 * Edit the URL to add admin/queues
  * You should see:  Page Not Found
