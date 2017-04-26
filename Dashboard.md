@@ -1,4 +1,7 @@
-* Login to the system using the button in the top right
+## Login
+
+Login to the system using the button in the top right
+
   * you should be redirected to your dashboard
   * if you are already logged in click Dashboard from the navigation menu and select My Dashboard
 
@@ -42,11 +45,20 @@ You should see some information about your activity in a box on the left side of
     * verify that you are taken to the edit profile page
     * click the back button
 
+## User Activity - Underneath the top-four buttons
+
+You should see a list of your recent activity about deposited works
+  
+  * click links to your name
+    * you should be redirected to your profile page
+    * click the back button
+  * click links to works
+  * click links to the files
 
 
 ## User Notifications - Below the activity listing
 
-  * You should see a list of your recent notifications about uploads finishing ect.
+  * You should see a list of your recent notifications about uploads finishing etc.
   * click the link to 'See all notifications'
     * you should be redirected to your notifications page
   * click the back button
@@ -79,3 +91,4 @@ You should see some information about your activity in a box on the left side of
 * 05/24/2016 - Carolyn Cole
 * 06/10/2016 - M.Tribone (staging)
 * 08/10/2016 - Carolyn Cole (local sufia 7)
+* 04/26/2017 - Adam Wead (new staging, SS 3.0)
