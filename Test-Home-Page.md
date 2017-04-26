@@ -11,7 +11,7 @@
 
     #### Marketing Text
       
-      * Text should have white background and contain information
+      * Text should be white with a teal background and contain information
 
     #### Featured Items
 
