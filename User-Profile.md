@@ -98,6 +98,7 @@
 
 ## Known Issues
  [#801 Telephone link under My Profile doesn't do anything](https://github.com/psu-stewardship/scholarsphere/issues/801)
+[#802 Can't upload avatar pictures](https://github.com/psu-stewardship/scholarsphere/issues/802)
 
 ## Last tested
 
