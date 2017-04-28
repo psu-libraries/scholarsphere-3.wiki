@@ -1,27 +1,29 @@
 **_This test assumes you have already uploaded a few files and are on the My File Listing_**
 
-* Selected 3 files using check-boxes next to the files
-* Clicked 'Edit Selected' to edit all files
+* Select 3 files using check-boxes next to the files
+* Click 'Edit Selected' to edit all files
   * you should get redirected to "Batch Edit Descriptions" page
   * you should see the correct files list at the top of the page
 * Test the Descriptions Tab
   * Opened 'Creator' tab **(repeat for all sections)**
     * you should see a form with the existing Creators for the files filled in
       * this is a combined list, so if each file had a different creator you will see 3 creators in the list
-  * changed creator name
+  * change creator name
   * click save
     * you should see a spinning wheel while the changes are applied
     * you should then see  Changes applied to all 3 files
   * to test that you changes were applied search for the term you just added and make sure all you files are found
 * Test the Permissions Tab
-  * Changed to Private Visibility
-    * Changes applied to all 3 files
-  * to test that you changes were applied open an incognito window and try to find your files.  
-    * They should not be visible to you
+  * Change to Penn State Visibility
+    * go back to My Files
+    * verify changes were applied to all 3 files
+  * Open a new batch edit page with the same three files
+    * add an additional user with View/Download permissions and click "Save"
+    * reload the page using the the browser and verify the new user has access
 
 ## Know issues
 
-  * https://github.com/psu-stewardship/scholarsphere/issues/263
+  * [#803: Batch Edit: Adding additional user and group permissions is not working](https://github.com/psu-stewardship/scholarsphere/issues/803)
 
 ## Last Tested
 
@@ -33,3 +35,4 @@
 * 05/23/2016 - Carolyn Cole
 * 06/10/2016 - M.Tribone (staging)
 * 08/10/2016 - Carolyn Cole ( local sufia 7)
+* 04/28/2017 - Adam Wead (3.0 staging)
