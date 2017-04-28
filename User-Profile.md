@@ -97,7 +97,7 @@
     * you should see your new information on the profile tab
 
 ## Known Issues
- [#306 X does not delete highlight](https://github.com/psu-stewardship/scholarsphere/issues/306)
+ [#801 Telephone link under My Profile doesn't do anything](https://github.com/psu-stewardship/scholarsphere/issues/801)
 
 ## Last tested
 
