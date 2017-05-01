@@ -83,11 +83,9 @@ Test uploading 4 images or different files:
 * Using the check boxes, I was able to delete multiple works at the same time
 
 * Check all options using ‘Action’ Drop Menu for each file uploaded
-  * Single-use Link
-  * Edit File
-  * Download File
-  * Delete File
-  * Highlight File
+  * Edit Work
+  * Delete Work
+  * Highlight Work
   * Un-Highlight File
     * Works both in Profile Edit and in Drop Menu
   * Transfer Ownership
