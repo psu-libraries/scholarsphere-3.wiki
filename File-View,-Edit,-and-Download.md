@@ -47,15 +47,14 @@
 
 ### Uploading a new Version (ScholarSphere 3.0)
 * On a work show page
-* In the file listing click on ‘Edit File’ 
-* select the “Versions’ tab
-* Click the Browse for a new version of the file (it can really be any file)
-* Choose a file
+* In the Items listing click select the “Versions’ option from the dropdown
+* Choose a file (it can really be any file)
 * Click open
-   * you should see the file name beside the browse button
+   * you should see the file name beside the choose file button
 * Click "upload new version"
    * At the top of the page you will see confirmation of the upload reading: The file *filename* has been updated.
-* Double check user activity by clicking your name at the top right and viewing ‘User Activity’ to see if it matches activity
+* Double check user activity by clicking your name at the top right and selecting "View Profile'
+  * Select ‘Activity’ tab to see if it matches activity
 
 ### Reverting to Original (ScholarSphere 2.0)
 
