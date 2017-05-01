@@ -43,11 +43,12 @@
   * you will be redirected back to the ScholarSphere page and a spinner should show up when you move your mouse
 * You will then see a list of files in your drop box account
 * Select one or more files
-* Click Submit
 * You will see your files in the file listing on the tab
 * Accept the Deposit Agreement
 * Click Save
+* You will see the save progress bar
 * You will be forwarded to the work show page
+* Reload the page
 * Download the file and review it to make sure everything uploaded correctly
 
 
