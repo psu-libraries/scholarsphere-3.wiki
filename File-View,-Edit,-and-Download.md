@@ -67,11 +67,11 @@
 ### Reverting to Original (ScholarSphere 3.0)
 
 * On a work show page
-* In the file listing click on ‘Edit File’ 
-* select the “Versions’ tab
+* In the Items listing click select the “Versions’ option from the dropdown
 * Use the radio button beside the version to select it
 * click Save version
   * You should see 'The file <title> has been updated.' 
+  * Make sure to refresh the browser to see the change
 
 ### Editing Permissions
 
