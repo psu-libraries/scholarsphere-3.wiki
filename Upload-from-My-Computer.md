@@ -51,6 +51,7 @@ Test uploading 4 images or different files:
 * Click ‘Add Files’ and navigate to the files to be uploaded
   * choose a few files of different formats (images, PDFs, word docs, binaries)
   * click the ‘Upload all local files’ button
+  * you should see the files being uploaded
 * Choose the privacy of the file you are uploading in the right hand widget
   * private and Penn State files should not be visible when you are in an incognito window (not logged in)
   * you can give permissions to individuals and groups.
@@ -62,9 +63,9 @@ Test uploading 4 images or different files:
        * you should be able to auto complete on user id or user name (first or last)
 * Agree to the ScholarSphere’s Deposit Agreement
 * Click on Save ‘Save’ button
-  * you should see the files being uploaded and be redirected to 'Work Show Page' screen
-  * you should see your files in the work
-  * you should also see your work you my works listing  
+  * you should see the saving progress bar and be redirected to 'Work Show Page' screen
+  * you should see the message "Uploading in progress" under Items
+  * you should also see your work under "My Files" OR "Shared with Me" if uploaded on behalf of someone else 
   * you should also see your work in the recently uploaded on the home page  
 
 ## Testing Files
