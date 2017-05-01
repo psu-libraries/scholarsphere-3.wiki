@@ -73,14 +73,14 @@ Test uploading 4 images or different files:
 * Files show up in the ‘Recent Additions’ list
 * Global search
   * However, only finds files if a full name is used. Does not search partial entries
-* My Files search
-  * However, only finds files if a full name is used. Does not search partial entries
-* Using the check boxes, I was able to edit multiple files selected at the same time
+* My Works search
+  * However, only finds works if a full name is used. Does not search partial entries
+* Using the check boxes, I was able to edit multiple works selected at the same time
   * Make changes to all fields and save after each one
-  * Confirm all changes are made to files
+  * Confirm all changes are made to works
   * Remove some of the changes and save after each one
-  * Confirm all changes are made to files
-* Using the check boxes, I was able to delete multiple files at the same time
+  * Confirm all changes are made to works
+* Using the check boxes, I was able to delete multiple works at the same time
 
 * Check all options using ‘Action’ Drop Menu for each file uploaded
   * Single-use Link
