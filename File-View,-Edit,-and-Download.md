@@ -15,7 +15,7 @@
 * click on "View Works"
 * select the Work you wish to view
 * click the title or thumbnail of the file you wish to view
-  * Check under ‘Descriptions’ to see that all metadata fields have populated
+  * Check under ‘Metadata’ to see that all metadata fields have populated
   * Click on all 'export to' links to confirm they are working
   * Click all hyperlinks on page to confirm they work
   * Click on all share links (Facebook, Twitter, etc.)
