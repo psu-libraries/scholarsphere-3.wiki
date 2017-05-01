@@ -25,9 +25,8 @@
 ### Editing Metadata
 
 * Assuming you are viewing the file you wish to edit, otherwise view that file using the steps above
-* click on the edit button which will be visible if you have edit permissions just under the thumbnail
-  * you can also Click ‘edit file’ from the ‘Select an Action’ drop menu
-* Add info to empty fields in Descriptions
+* click on the edit button, which will be visible if you have edit permissions, above the thumbnail
+* Add info to empty fields under Metadata
 * Make sure that the Subject field autocompletes
 * Make sure that the Language field autocompletes
 * Make sure that the Location field autocompletes
