@@ -50,6 +50,7 @@ Test uploading 4 images or different files:
 * Click on the ‘Files’ tab
 * Click ‘Add Files’ and navigate to the files to be uploaded
   * choose a few files of different formats (images, PDFs, word docs, binaries)
+  * click the ‘Upload all local files’ button
 * Choose the privacy of the file you are uploading in the right hand widget
   * private and Penn State files should not be visible when you are in an incognito window (not logged in)
   * you can give permissions to individuals and groups.
