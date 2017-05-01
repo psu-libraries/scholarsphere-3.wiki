@@ -12,25 +12,25 @@
    * Should have zero bytes and zero total items
 
 * Collection should should up on the my collections page
-* Select "My Files" tab
-* Select the check boxes next to some existing files in the files listing
+* Select "My Works" tab
+* Select the check boxes next to some existing works in the works listing
 * User should click on "Add to Collection"
 * User should see their collection in the list with a radio button next to it
 * User should select their collection radio button
 * User should click "Add to Collection"
-* User should be redirected to the collection and the collection should show their files
-* Click the "Gallery" select box located to the right of the sort options
-* The files should show in Gallery View instead of a list view
+* User should be redirected to the collection and the collection should show their works
 
 
-## The user should be able to create a populated collection by selecting files from my files page
+## The user should be able to create a populated collection by selecting works from my works page
 
-* User should go to my files
-* User should select files
+* User should go to my works
+* User should select works
 * User should click "Add to Collection"
 * User should click "Create New Collection"
 * User should fill in  title
-* User should click "create collection"
+* User should fill in description
+* User should fill in keyword
+* User should click "create new collection"
 * User should be redirected to the collection show page
 * The collection should include the selected files
 
