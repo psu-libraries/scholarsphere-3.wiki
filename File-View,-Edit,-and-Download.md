@@ -98,7 +98,6 @@
 * Log in using the ‘Login’ at the top right of the page
 * click on "View Works"
 * select the work you wish to download a file from
-* And I click on the work to go to the show page
    * From the file listing choose Download File from the action drop down menu
    * OR from the file show screen
      * From the work show (should be at this screen after clicking save), click the name of the file you wish to download.
