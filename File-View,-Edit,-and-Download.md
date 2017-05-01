@@ -5,7 +5,7 @@
 * select the file you wish to view
 * click the title or thumbnail of the file you wish to view
   * Check under ‘Description’ to see that all metadata fields have populated
-  * Click on all 'export to' links to confirm they are working
+  * Click on all 'Citations' links (EndNote, Zotero, Mendeley) to confirm they are working
   * Click all hyperlinks on page to confirm they work
   * Click on all share links (Facebook, Twitter, etc.)
 
