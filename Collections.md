@@ -5,9 +5,10 @@
 * User should go to their dashboard
 * User should click the "Create Collection" button in the top left near upload
 * User should fill in the title and the description
+* Select "Create Empty Collection" button
 * User should be redirected to the collection page
 
-   * Collection should show descrption and title
+   * Collection should show description and title
    * Should have zero bytes and zero total items
 
 * Collection should should up on the my collections page
