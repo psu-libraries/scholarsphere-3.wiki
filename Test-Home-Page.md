@@ -53,7 +53,7 @@
 
     #### Marketing Text
       
-      * Text should have white background and contain information
+      * Text should be white with a teal background and contain information
       * should have edit button
       * clicking edit button should bring up editor
       * changing and saving text in editor should change text
