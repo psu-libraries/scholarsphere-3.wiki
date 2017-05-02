@@ -8,7 +8,7 @@
 * Select "Create Empty Collection" button
 * User should be redirected to the collection page
 
-   * Collection should show description and title
+   * Collection should show title, description, and keyword
    * Should have zero bytes and zero total items
 
 * Collection should should up on the my collections page
