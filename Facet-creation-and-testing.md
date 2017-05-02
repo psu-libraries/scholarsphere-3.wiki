@@ -14,7 +14,7 @@
 * On the left side of the page is the facets list. Open the "Object Type" facet and click the "X" next to "Generic Work" to show all results again
 
 * On the left side of the page is the facets list. Open the "Object Type" facet and select "Collection"
-* This will keep the search parameters of "zzz" but only show the collection tagged with it. Notice the file is not showing
+* This will keep the search parameters of "zzz" but only show the collection tagged with it. Notice the work is not showing
 * On the left side of the page is the facets list. Open the "Object Type" facet and click the "X" next to "Collection" to show all results again
 
 ## Last tested
@@ -28,3 +28,4 @@
 * 06/13/2016 - M.Tribone (staging)
 * 08/09/2016 - Carolyn Cole (local sufia 7)
 * 04/06/2017 - Carolyn Cole (ss-qa-new)
+* 05/02/2017 - M.Tribone (ss-stage-new)
