@@ -32,14 +32,14 @@
 * User should fill in keyword
 * User should click "create new collection"
 * User should be redirected to the collection show page
-* The collection should include the selected files
+* The collection should include the selected works
 
-## The user should be able to remove a file from a collection by going to the collection edit page
+## The user should be able to remove a work from a collection by going to the collection edit page
 
 * User should go to my collections page
 * User should select edit collection in the action drop down for a collection
-* User should choose Remove From Collection in the action menu for the file
-* User should be redirected to the show page with the file removed
+* User should choose Remove From Collection in the action menu for the work
+* User should be redirected to the show page with the work removed
 
 ## The user should be able to edit collection metadata
 
