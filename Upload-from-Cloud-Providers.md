@@ -65,3 +65,4 @@
 * 08/08/2016 - Carolyn Cole (local sufia 7)
 * 04/06/2017 - Carolyn Cole (ss-qa-new) Box and drop box could not connect based on urls being passed.  Files System could also not connect based on directory structure no existing.
 * 05/01/2017 - M.Tribone (ss-stage-new)
+* 05/23/2017 - Carolyn Cole (ss-stage-new) saw #830 while testing 
