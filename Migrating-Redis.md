@@ -11,10 +11,13 @@ Copying data from production can be done without stopping Redis, but for the fin
     `cd /var/lib/redis`
 
 1. Stop Redis, copy the data, and restart
-
-    `service redis stop`
-    `cp /scholarsphere/ssrepo1prod/redis/dump.rdb .`
-    `service redis start`
+    ```
+    sudo service redis stop
+    sudo cp -p /scholarsphere/ssrepo1prod/redis/dump.rdb .
+    sudo chown redis *
+    sudo chgrp redis *
+    sudo service redis start
+    ```
 
 1. Login to Redis via `redis-cli` and from the Redis command line:
 
@@ -25,11 +28,11 @@ You should see at least 190,958 keys and some with names like "GenericFile:70795
 ## Migrating
 
 From the web server that is connected to the repo server which you synced data to in the above process:
-
-1. `cd ~/scholarsphere/current` 
-1. `RAILS_ENV=production bundle exec rake -T redis`
-1. Wait about 10 minutes
-1. Verify
+   ```
+   cd ~/scholarsphere/current 
+   RAILS_ENV=production bundle exec rake scholarsphere:redis:migrate
+   ```
+   Wait about 10 minutes & Verify
 
 ## Verifying Redis data migration
 
