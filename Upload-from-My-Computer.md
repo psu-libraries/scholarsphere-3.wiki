@@ -106,3 +106,4 @@ Test uploading 4 images or different files:
 * 04/05/2017 - Carolyn Cole (ss-qa-new)  Upload fails due to upload directory not being shared between servers
 * 04/06/2017 - Carolyn Cole (ss-qa-new) Upload fails to fits.sh being missing
 * 05/01/2017 - M.Tribone (ss-stage-new)
+* 05/23/2017 - Carolyn Cole (ss-stage-new) 
