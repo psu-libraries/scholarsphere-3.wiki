@@ -18,6 +18,7 @@
 ## Known Issues
 * https://github.com/psu-stewardship/scholarsphere/issues/742
 * https://github.com/psu-stewardship/scholarsphere/issues/587
+* https://github.com/psu-stewardship/scholarsphere/issues/830
 
 ## Test History
 
