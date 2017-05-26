@@ -57,6 +57,10 @@
 * User should confirm deletion
 * Make sure files in the collection no longer point to the collection
 
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/886
+
 ## Last Tested
 
 * 01/11/2016 - Adam Wead
@@ -70,3 +74,4 @@
 * 04/06/2016 - Carolyn Cole (ss-qa-new) Bytes failed the works do not have size
 * 04/28/2016 - Carolyn Cole (ss-stage-new) 
 * 05/01/2017 - M.Tribone (ss-stage-new)
+* 05/26/2017 - awead (ss-stage-new)
