@@ -107,9 +107,9 @@
 
 ## Known Issues
 
-https://github.com/psu-stewardship/scholarsphere/issues/197
-https://github.com/psu-stewardship/scholarsphere/issues/257
-https://github.com/psu-stewardship/scholarsphere/issues/258
+* https://github.com/psu-stewardship/scholarsphere/issues/197
+* https://github.com/psu-stewardship/scholarsphere/issues/257
+* https://github.com/psu-stewardship/scholarsphere/issues/258
 
 ## Last Tested
 
@@ -122,3 +122,4 @@ https://github.com/psu-stewardship/scholarsphere/issues/258
 * 06/13/2016 - M.Tribone (staging)
 * 08/05/2016 - Carolyn Cole (local sufia 7)
 * 05/01/2017 - M. Tribone (ss-stage-new)
+* 05/26/2017 - awead (ss-stage-new)
