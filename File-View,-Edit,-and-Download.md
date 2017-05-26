@@ -110,6 +110,7 @@
 * https://github.com/psu-stewardship/scholarsphere/issues/197
 * https://github.com/psu-stewardship/scholarsphere/issues/257
 * https://github.com/psu-stewardship/scholarsphere/issues/258
+* https://github.com/psu-stewardship/scholarsphere/issues/885
 
 ## Last Tested
 
