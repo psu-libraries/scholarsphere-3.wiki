@@ -66,6 +66,7 @@
 
 * https://github.com/psu-stewardship/scholarsphere/issues/234
 * https://github.com/psu-stewardship/scholarsphere/issues/235
+* https://github.com/psu-stewardship/scholarsphere/issues/887
 
 ## Last tested
 
