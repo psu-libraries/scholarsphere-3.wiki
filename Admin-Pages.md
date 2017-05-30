@@ -11,6 +11,9 @@
 * Edit the URL to be admin/stats
   * You should see:  Statistics for Scholarsphere
 
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/889
 
 ## Last tested
 
@@ -26,3 +29,4 @@
 * 04/05/2017 - Carolyn Cole (ss-new-qa)
 * 05/01/2017 - M.Tribone (ss-new-stage)
 * 05/23/2017 - Carolyn Cole (ss-stage-new)
+* 05/30/2017 - Adam Wead (ss-qa-new)
