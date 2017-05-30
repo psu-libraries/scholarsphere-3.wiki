@@ -91,6 +91,9 @@ Test uploading 4 images or different files:
   * Transfer Ownership
     * Cannot transfer ownership to myself
 
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/890
 
 ## Last Tested
 
