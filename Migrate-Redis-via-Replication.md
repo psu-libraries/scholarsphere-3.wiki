@@ -4,7 +4,7 @@ This method of syncing data will cover the process of [replication](https://redi
 The Redis version being used for this set of instructions is 3.2.3. As of May, 30th 2017, this is the version that is being used on our (new) prod, stage, and qa environments.
 
 # Set up Redis for Replication
-In order to replicate data from the source to the target server, a one line change must be made to the `redis.conf` file of the target server and the service must be restarted. To perform these changes, follow the step-by-step instructions below.
+In order to replicate data from the source to the target server, a one line change must be made to the `redis.conf` file of the target server and the service on that same machine must be restarted. To perform these changes, follow the step-by-step instructions below.
 
 1. `ssh -p {port} {user}@{server}.{domain}.{extension}`
 1. `sudo vim /etc/redis.conf`
