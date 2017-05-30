@@ -3,7 +3,7 @@ This method of syncing data will cover the process of [replication](https://redi
 
 The Redis version being used for this set of instructions is 3.2.3. As of May, 30th 2017, this is the version that is being used on our (new) prod, stage, and qa environments.
 
-# Instructions for setting up Redis
+# Set up Redis for Replication
 In order to replicate data from the source to the target server, a one line change must be made to the `redis.conf` file of the target server and the service must be restarted. To perform these changes, follow the step-by-step instructions below.
 
 1. `ssh -p {port} {user}@{server}.{domain}.{extension}`
@@ -13,5 +13,13 @@ In order to replicate data from the source to the target server, a one line chan
 1. Restart the redis service: `sudo systemctl restart redis`
 1. Finished! (replication seems to be nearly instantaneous)
 
-# Confirming replication has been successful
-There ar
+# Confirm Successful Replication
+1. Compare file sizes between the source and target servers: `ls -l /var/lib/redis/dump.rdb`.
+1. From any machine with redis-cli installed: `redis-cli -h {source machine fqdn/ip} -p 6379 info`
+1. Verify that under the `# Replication` section, the role is set to master (`role:master`), that there is one connected slave (`connected_slaves:1`), and that the appropriate ip is listed (`slave0:ip={ip address}`).
+1. Also note the number of databases and keys under the `Keyspace` heading: (`db{n}:keys={num}`).
+1. From any machine with redis-cli installed: `redis-cli -h {target machine fqdn/ip} -p 6379 info`
+1. Verify that under the `# Replication` section, the role is set to slave (`role:slave`) and that the master host, port, and link status have appropriate values (`master_host:{fqdn}`, `master_port:6379`, `master_link_status:up`).
+1. Also note the number of databases and keys under the `Keyspace` heading: (`db{n}:keys={num}`).
+1. Compare the number of databases and keys from the source and target servers.
+1. Pick a few keys and check their value on both servers: `redis-cli -h {source/target machine fqdn/ip} -p 6379 hgetall scholarsphere:events:{num}`. The results should be the same.
