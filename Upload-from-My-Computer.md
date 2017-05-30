@@ -110,3 +110,4 @@ Test uploading 4 images or different files:
 * 04/06/2017 - Carolyn Cole (ss-qa-new) Upload fails to fits.sh being missing
 * 05/01/2017 - M.Tribone (ss-stage-new)
 * 05/23/2017 - Carolyn Cole (ss-stage-new) 
+* 05/30/2017 - Adam Wead (ss-qa-new)
