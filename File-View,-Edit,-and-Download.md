@@ -124,4 +124,5 @@
 * 06/13/2016 - M.Tribone (staging)
 * 08/05/2016 - Carolyn Cole (local sufia 7)
 * 05/01/2017 - M. Tribone (ss-stage-new)
-* 05/26/2017 - awead (ss-stage-new)
+* 05/26/2017 - Adam Wead (ss-stage-new)
+* 05/30/2017 - Adam Wead (ss-qa-new)
