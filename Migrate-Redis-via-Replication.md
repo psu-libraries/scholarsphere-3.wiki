@@ -22,4 +22,4 @@ In order to replicate data from the source to the target server, a one line chan
 1. Verify that under the `# Replication` section, the role is set to slave (`role:slave`) and that the master host, port, and link status have appropriate values (`master_host:{fqdn}`, `master_port:6379`, `master_link_status:up`).
 1. Also note the number of databases and keys under the `Keyspace` heading: (`db{n}:keys={num}`).
 1. Compare the number of databases and keys from the source and target servers.
-1. Pick a few keys and check their value on both servers: `redis-cli -h {source/target machine fqdn/ip} -p 6379 hgetall scholarsphere:events:{num}`. The results should be the same.
+1. Scan either server (`redis-cli -h {fqdn} -p 6379 --scan`), then pick a few keys and check their value on both servers: `redis-cli -h {source/target machine fqdn/ip} -p 6379 hgetall scholarsphere:events:{num}`. The results should be the same.
