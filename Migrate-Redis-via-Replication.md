@@ -1,4 +1,4 @@
-# Syncing Data Between Source and Target Servers
+# Syncing Data Between Servers
 This method of syncing data will cover the process of [replication](https://redis.io/topics/replication) which sets a master/slave relationship between source and target servers. For details on how to, instead, sync Redis data by copying the binary *.rdb file, see the "[Migrating Redis](https://github.com/psu-stewardship/scholarsphere/wiki/Migrating-Redis)" instructions on the Scholarsphere github wiki.
 
 The Redis version being used for this set of instructions is 3.2.3. As of May, 30th 2017, this is the version that is being used on our (new) prod, stage, and qa environments.
