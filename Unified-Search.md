@@ -38,4 +38,4 @@
 * 04/06/2017 - Carolyn Cole (ss-qa-new)
 * 05/02/2017 - M. Tribone (ss-stage-new)
 * 05/26/2017 - Adam Wead (ss-stage-new)
-* 05/31/2017 - Adam Wead
+* 05/31/2017 - Adam Wead (ss-qa-new)
