@@ -74,4 +74,5 @@
 * 04/06/2016 - Carolyn Cole (ss-qa-new) Bytes failed the works do not have size
 * 04/28/2016 - Carolyn Cole (ss-stage-new) 
 * 05/01/2017 - M.Tribone (ss-stage-new)
-* 05/26/2017 - awead (ss-stage-new)
+* 05/26/2017 - Adam Wead (ss-stage-new)
+* 05/31/2017 - Adam Wead (ss-qa-new)
