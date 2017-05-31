@@ -35,3 +35,7 @@
 1. Publish a paper with zotero
 
 1. See that paper show up under My Works
+
+Last Tested
+-------------
+05-31-2017 Carolyn Cole (ss-qa-new)
