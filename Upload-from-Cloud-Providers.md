@@ -67,3 +67,4 @@
 * 05/01/2017 - M.Tribone (ss-stage-new)
 * 05/23/2017 - Carolyn Cole (ss-stage-new) saw #830 while testing
 * 05/30/2017 - Adam Wead (ss-qa-new)
+* 05/31/2017 - pke (ss-prod-new)
