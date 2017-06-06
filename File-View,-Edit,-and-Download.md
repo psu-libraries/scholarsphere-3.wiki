@@ -98,14 +98,14 @@
 * Login using the 'login' menu at the top right of the page
 * Click on 'View Works'
 * Select the work you wish to operate on via either:
-** Clicking the work's thumbnail
-** Clicking the work's title
-** Clicking 'Select an action' next to the particular item
-** Checking the box next to the particular item, then clicking 'Edit Selected'
+   * Clicking the work's thumbnail
+   * Clicking the work's title
+   * Clicking 'Select an action' next to the particular item
+   * Checking the box next to the particular item, then clicking 'Edit Selected'
 * Download the work's thumbnail image by clicking the 'Download image' button under the thumbnail on the right side.
 * Download one of the work's files via within the file-set, either:
-** Clicking the file's thumbnail image or title (loads the file's page) then clicking the 'Download image' button
-** Clicking 'Select an action' drop down menu for the particular file, then selecting 'Download'
+   * Clicking the file's thumbnail image or title (loads the file's page) then clicking the 'Download image' button
+   * Clicking 'Select an action' drop down menu for the particular file, then selecting 'Download'
 
 ## Known Issues
 
