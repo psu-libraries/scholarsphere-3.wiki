@@ -38,3 +38,4 @@
 * 04/28/2017 - Adam Wead (3.0 staging)
 * 05/25/2017 - M.Tribone (ss-stage-new)
 * 05/31/2017 - Carolyn Cole (ss-qa-new)
+* 06/06/2017 - M.Tribone (ss-libraries)
