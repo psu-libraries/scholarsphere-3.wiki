@@ -51,7 +51,7 @@
   * Clicking "Single-Use Link to File" automatically placed the link on the clipboard (ScholarSphere 3.0 only At FileSet) 
     * Opened a new tab & pasted link to see the Data on the file selected. 
     * Refreshed page; Fails to reload (which is correct)
-  * Clicking "Edit File" goes directly to the metadata edit page
+  * Clicking "Edit File" goes directly to the metadata edit page for both work and fileset
   * Clicking "Download File" will download file (ScholarSphere 3.0 at FileSet level)
   * Clicking "Delete File" will delete the file
   * Clicking Highlight File will highlight that file
