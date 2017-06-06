@@ -95,4 +95,4 @@
 * 05/23/2017 - Carolyn Cole (ss-new-stage)
 * 05/30/2017 - awead (ss-new-qa)
 * 05/31/2017 - pke (ss-new-prod)
-* 06/06/2017 - J. Patterson (ss-new-prod)
+* 06/06/2017 - Justin Patterson (ss-new-prod)
