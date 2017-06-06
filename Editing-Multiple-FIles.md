@@ -13,7 +13,7 @@
     * you should see a spinning wheel while the changes are applied
     * you should then see  Changes applied to all 3 files
   * to test that you changes were applied search for the term you just added and make sure all you files are found
-* Test the Permissions Tab
+* Test the Collaborators Tab
   * Change to Penn State Visibility
     * go back to My Files
     * verify changes were applied to all 3 files
