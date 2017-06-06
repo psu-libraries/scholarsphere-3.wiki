@@ -4,7 +4,7 @@
 * Click 'Edit Selected' to edit all files
   * you should get redirected to "Batch Edit Descriptions" page
   * you should see the correct files list at the top of the page
-* Test the Descriptions Tab
+* Test the Metadata Tab
   * Opened 'Creator' tab **(repeat for all sections)**
     * you should see a form with the existing Creators for the files filled in
       * this is a combined list, so if each file had a different creator you will see 3 creators in the list
