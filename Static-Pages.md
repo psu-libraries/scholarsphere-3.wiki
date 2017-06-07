@@ -44,3 +44,4 @@
 * 05/23/2017 - Carolyn Cole (ss-stage-new)
 * 05/30/2017 - Adam Wead (ss-qa-new)
 * 05/31/2017 - pke (ss-prod-new)
+* 06/06/2017 - jkc103 (ss-prod-new)
