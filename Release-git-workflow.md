@@ -21,9 +21,9 @@ git checkout -b release-<version #> master
 git push origin -u release-<version #>
 ```
 
-### Deploy!
+### Deploy and Test!
 
-Follow any specific instructions for deploying the release. Once it's successfully completed, you can proceed with cleanup and merge the release branch back into master.
+Follow any specific instructions for deploying the release the staging server. Once it's successfully completed, you can proceed with cleanup and merge the release branch back into master.
 
 ### Merge Release Branch into Master, and Tag
 
