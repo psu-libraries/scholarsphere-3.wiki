@@ -1,12 +1,12 @@
-## Minimal Set of Testing scripts.
-These script should be run with every release.
+## Minimal Set of Testing Scripts
+These scripts should be run with every release.
 
 * [[Upload from My Computer]]
 * [[Upload from Cloud Providers]]
 * [[File View, Edit, and Download]]
 * [[Collections]]
 
-## Full System Testing script
+## Full System Testing Scripts
 These should be run for major releases or when the component in the script has been change
 
 * [[Test Home Page]]
