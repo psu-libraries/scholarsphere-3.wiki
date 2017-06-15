@@ -1,11 +1,13 @@
-Minimal Set of Testing scripts
+## Minimal Set of Testing scripts.
+These script should be run with every release.
 
 * [[Upload from My Computer]]
 * [[Upload from Cloud Providers]]
 * [[File View, Edit, and Download]]
 * [[Collections]]
 
-This page links to all testing scripts for ScholarSphere
+## Full System Testing script
+These should be run for major releases or when the component in the script has been change
 
 * [[Test Home Page]]
 * [[Google Analytics Integration]]
