@@ -41,6 +41,7 @@
 ### Release addition information
 * [[Capistrano Deploy Notes]]
 * [[Updating Authorities]]
+* [[Rolling git deploy]]
 
 ## Version Control
 * [[Git basics]]
