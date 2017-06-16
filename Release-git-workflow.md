@@ -22,23 +22,17 @@ cap stage_new deploy BRANCH_NAME=release-<version #>
 
 Assuming you don't have the master branch locally, you'll need to get that branch from the repository, which we assume is 'origin' if that is not the case then substitute 'origin' with the name of your repository. If you aren't sure of your repository name you can run `git remote -v` inside a git repo to see the names of your remote repositories.
 
-1. Get remote branches (without merging them)
-`git fetch origin`
-1. Checkout master branch for merging
-`git checkout origin/master -b master`
-1. Merge release branch into master
-`git merge rel-<1.x.0>`
-1. Run spec tests
-`rspec`
-1. Tag master branch with release 
-`git tag -a -m "Tagging release 1.x.0" v1.x.0`
-1. Push changes made to master to remote repository
-`git push origin master`
-1. Push tags to remote repository
-`git push origin --tags`
+```
+git checkout master
+git pull origin master
+git merge rel-<version #>
+rspec
+git tag -a -m "Tagging release <version #>" v<version #>
+git push origin master
+git push origin --tags
 
 ### Deploy to production:
-1. deploy branch to environment:
+
 `cap production deploy BRANCH_NAME=master`
 
 [[Capistrano Deploy Notes]]
