@@ -8,22 +8,17 @@ git checkout develop
 git pull origin develop
 git checkout -b release-<version #> develop
 git push origin -u release-<version #>
+rspec
 ```
 
-#### Hotfixes
 
-Hotfix releases are the same, except you'll take the release branch from what's currently in master instead of develop.
+### Deploy to stage and Test!
+
+Deploy the release the stage server and test using the [[Testing Scripts]].
 
 ```
-git checkout master
-git pull origin master
-git checkout -b release-<version #> master
-git push origin -u release-<version #>
+cap stage_new deploy BRANCH_NAME=release-<version #>
 ```
-
-### Deploy and Test!
-
-Follow any specific instructions for deploying the release the staging server. Once it's successfully completed, you can proceed with cleanup and merge the release branch back into master.
 
 ### Merge Release Branch into Master, and Tag
 
@@ -47,10 +42,6 @@ Assuming you don't have the master branch locally, you'll need to get that branc
 ### Deploy to production:
 1. deploy branch to environment:
 `cap production deploy BRANCH_NAME=master`
-
-### Don't forget to deploy to demo, after production release.
-1. deploy branch to demo:
-`cap demo deploy BRANCH_NAME=master`
 
 [[Capistrano Deploy Notes]]
 
