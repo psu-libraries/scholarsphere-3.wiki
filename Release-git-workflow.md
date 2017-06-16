@@ -1,3 +1,4 @@
+## At Least 1 day before deployment
 ### Create the Release Branch
 
 Once all commits have been pushed to develop, and Travis is green, create the release branch from develop:
@@ -31,11 +32,14 @@ git tag -a -m "Tagging release <version #>" v<version #>
 git push origin master
 git push origin --tags
 ```
-
+## On the day of deployment during the maintenance window
 ### Deploy to production:
 
 `cap production deploy BRANCH_NAME=master`
 
+run a set of quick tests uploading and delete a new work to verify the deployment.
+
+## Later on the day of deployment
 [[Capistrano Deploy Notes]]
 
 ### Merge Release branch back into Development
