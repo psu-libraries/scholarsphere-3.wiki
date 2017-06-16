@@ -1,7 +1,5 @@
 ### Create the Release Branch
 
-#### Standard Releases
-
 Once all commits have been pushed to develop, and Travis is green, create the release branch from develop:
 ```
 git checkout develop
