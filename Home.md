@@ -36,6 +36,7 @@
    * [[Hotfix Git Workflow]]
    * [[Release Git Workflow]]
    * [[Deploy-Notes-For-Next-Release]]
+1. Mark implementation in Service Now
 
 
 ### Release addition information
