@@ -30,11 +30,16 @@
 * [[Installing Authorities]]
 
 ## Release Notes
-* [[Hotfix Git Workflow]]
-* [[Release Git Workflow]]
+1. Add a Standard change in Service Now
+1. Put out an ITS alert
+1. Follow the correct workflow for your release
+   * [[Hotfix Git Workflow]]
+   * [[Release Git Workflow]]
+   * [[Deploy-Notes-For-Next-Release]]
+
+
+### Release addition information
 * [[Capistrano Deploy Notes]]
-* [[Migrating to 1.5]]
-* [[Deploy-Notes-For-Next-Release]]
 * [[Fedora 3 to Fedora 4 Migration]]
 * [[Updating Authorities]]
 * [[Fedora 4 to Sufia 7 (PCDM) Migration Information]]
