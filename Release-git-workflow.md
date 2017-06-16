@@ -30,6 +30,7 @@ rspec
 git tag -a -m "Tagging release <version #>" v<version #>
 git push origin master
 git push origin --tags
+```
 
 ### Deploy to production:
 
