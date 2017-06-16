@@ -33,16 +33,7 @@ Merge your changes back into master and prepare to deploy them out to the server
 
 Test the deployment to staging. Have you changed the Data model?  Yes?  Go to Step 1.  No? Go to Step 2.
 
-1. `cap staging  deploy BRANCH_NAME=master`
-
-1. Do a rolling deploy when you are ready
-
-  **Command must be run in sequence.  Do not run them at the same time**
-   ```
-   cap staging deploy BRANCH_NAME=master --hosts ssjobs1staging.dlt.psu.edu
-   cap staging deploy BRANCH_NAME=master --hosts ss1staging.dlt.psu.edu
-   cap staging deploy BRANCH_NAME=master --hosts ss2staging.dlt.psu.edu
-   ```
+1. `cap stage_new  deploy BRANCH_NAME=master`
 
 ## Deploy to Production
 
@@ -51,16 +42,7 @@ Have you changed the Data model?  Yes?  Go to Step 1.  No? Go to Step 2.
 1.  Deploy during the maintenance window
 
    ```
-   cap production  deploy BRANCH_NAME=master
-   ```
-
-1. Do a rolling deploy when you are ready
-
-  **Command must be run in sequence.  Do not run them at the same time**
-   ```
-   cap production  deploy BRANCH_NAME=master --hosts ssjobs1prod.dlt.psu.edu
-   cap production  deploy BRANCH_NAME=master --hosts ss1prod.dlt.psu.edu
-   cap production  deploy BRANCH_NAME=master --hosts ss2prod.dlt.psu.edu
+   cap prod_new  deploy BRANCH_NAME=master
    ```
 
 ## Post-Deploy Cleanup
