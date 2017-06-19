@@ -37,7 +37,7 @@ git push origin --tags
 
 `cap production deploy BRANCH_NAME=master`
 
-Run through the (sanity checks)[Testing-Scripts#sanity-checks] to ensure everything is working properly. If anything doesn't work, execute a roll back via Capistrano. Notes TDB.
+Run through the [sanity checks](https://github.com/psu-stewardship/scholarsphere/wiki/Testing-Scripts#sanity-checks) to ensure everything is working properly. If anything doesn't work, execute a roll back via Capistrano. Notes TDB.
 
 ## Later on the day of deployment
 [[Capistrano Deploy Notes]]
