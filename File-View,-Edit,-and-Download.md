@@ -70,7 +70,6 @@
 
 * https://github.com/psu-stewardship/scholarsphere/issues/197
 * https://github.com/psu-stewardship/scholarsphere/issues/257
-* https://github.com/psu-stewardship/scholarsphere/issues/258
 * https://github.com/psu-stewardship/scholarsphere/issues/885
 * https://github.com/psu-stewardship/scholarsphere/issues/892
 
@@ -88,5 +87,6 @@
 * 05/26/2017 - Adam Wead (ss-stage-new)
 * 05/30/2017 - Adam Wead (ss-qa-new)
 * 06/06/2017 - Kieran Etienne (ss-prod-new)
+* 06/19/2017 - Carolyn Cole (ss-qa-new)
 
 Return to [[Testing Scripts]]
