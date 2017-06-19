@@ -23,3 +23,15 @@ These should be run for major releases or when the component in the script has b
 * [[Dashboard]]
 * [[Upload to SHARE Notify (Not working due to share API change no need to test)]]
 * [[Test Zotero Connection]]
+
+## Sanity Checks
+
+A short list of tasks that can be run immediately after a new release is deployed to production. This is to check that the system is performing correctly, and assumes that the more thorough list of tests above has already been done in the other environments.
+
+1. Create a work
+1. Search and view the work
+1. Download its file
+1. Create a collection
+1. Add the work to the collection
+1. Delete the work
+1. Delete the collection
