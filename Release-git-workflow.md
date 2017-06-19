@@ -37,7 +37,7 @@ git push origin --tags
 
 `cap production deploy BRANCH_NAME=master`
 
-run a set of quick tests uploading and delete a new work to verify the deployment.
+Run through the (sanity checks)[Testing-Scripts#sanity-checks] to ensure everything is working properly. If anything doesn't work, execute a roll back via Capistrano. Notes TDB.
 
 ## Later on the day of deployment
 [[Capistrano Deploy Notes]]
