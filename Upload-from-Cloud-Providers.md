@@ -51,6 +51,10 @@
 * Reload the page
 * Download the file and review it to make sure everything uploaded correctly
 
+## Known Issues
+
+* https://github.com/psu-stewardship/scholarsphere/issues/958
+
 
 ## Last Tested:
 
