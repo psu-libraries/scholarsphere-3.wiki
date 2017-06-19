@@ -64,17 +64,6 @@
 
 ## Last Tested
 
-* 01/11/2016 - Adam Wead
-* 01/12/2016 - Adam Wead (staging)
-* 01/26/2016 - Nick Yingling
-* 2/24/2016 - Carolyn Cole
-* 04/07/2016 - Nick Yingling
-* 05/23/2016 - Carolyn Cole
-* 06/13/2016 - M.Tribone (staging)
-* 08/09/2016 - Carolyn Cole (local sufia 7)
-* 04/06/2016 - Carolyn Cole (ss-qa-new) Bytes failed the works do not have size
-* 04/28/2016 - Carolyn Cole (ss-stage-new) 
-* 05/01/2017 - M.Tribone (ss-stage-new)
-* 05/26/2017 - Adam Wead (ss-stage-new)
-* 05/31/2017 - Adam Wead (ss-qa-new)
-* 06/06/2017 - Kieran Etienne (ss-prod-new)
+Enter the date, your name, release number, and the server you're testing.
+
+* 06/19/2017 - Adam Wead - 3.0.3 (qa)
