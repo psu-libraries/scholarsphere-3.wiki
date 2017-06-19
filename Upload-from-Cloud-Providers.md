@@ -72,5 +72,6 @@
 * 05/23/2017 - Carolyn Cole (ss-stage-new) saw #830 while testing
 * 05/30/2017 - Adam Wead (ss-qa-new)
 * 05/31/2017 - pke (ss-prod-new)
+* 06/19/2017 - M.Tribone (ss-qa-new)
 
 Return to [[Testing Scripts]]
