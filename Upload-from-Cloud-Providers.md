@@ -33,7 +33,7 @@
 * Apply Metadata (same as the [[Upload from My Computer]])
   * My Computer and Cloud Providers
 * click on the files tab
-* Click on Browse Cloud Files
+* Click on Add Cloud Files
   * I should get a Pop up with Drop Box and Box
 * Click on Drop Box (or Box) at the top left of the window that opens
 * Click Connect to Drop Box (or Box) to allow access 
