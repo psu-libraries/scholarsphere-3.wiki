@@ -35,7 +35,7 @@ git push origin --tags
 ## On the day of deployment during the maintenance window
 ### Deploy to production:
 
-`cap production deploy BRANCH_NAME=master`
+`cap prod_new deploy BRANCH_NAME=master`
 
 Run through the [sanity checks](https://github.com/psu-stewardship/scholarsphere/wiki/Testing-Scripts#sanity-checks) to ensure everything is working properly. If anything doesn't work, execute a roll back via Capistrano. Notes TDB.
 
