@@ -61,5 +61,6 @@ Test uploading 4 images or different files:
 Enter the date, your name, release number, and the server you're testing.
 
 * 06/19/2017 - Adam Wead - 3.0.3 (qa)
+* 06/28/2017 - Adam Wead - 3.0.4 (stage)
 
 Return to [[Testing Scripts]]
