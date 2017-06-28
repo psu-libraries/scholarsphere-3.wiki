@@ -10,7 +10,6 @@ git push origin -u release-<version #>
 rspec
 ```
 
-
 ### Deploy to stage and Test!
 
 Deploy the release the stage server and test using the [[Testing Scripts]].
@@ -26,7 +25,7 @@ Assuming you don't have the master branch locally, you'll need to get that branc
 ```
 git checkout master
 git pull origin master
-git merge rel-<version #>
+git merge rel-<version #> --no-ff
 rspec
 git tag -a -m "Tagging release <version #>" v<version #>
 git push origin master
@@ -50,7 +49,7 @@ Run through the [sanity checks](https://github.com/psu-stewardship/scholarsphere
 `git pull origin develop`
 
 1. Merge release branch
-`git merge rel-1.x.0`
+`git merge rel-1.x.0` --no-ff
 
 1. Run tests
 `rspec`
