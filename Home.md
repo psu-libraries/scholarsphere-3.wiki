@@ -38,6 +38,8 @@
    * [[Deploy-Notes-For-Next-Release]]
 1. Mark implementation in Service Now
 
+  **Need to roll back? [[Deployment-Rollback-Procedure]]**
+
 
 ### Release addition information
 * [[Capistrano Deploy Notes]]
