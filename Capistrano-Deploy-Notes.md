@@ -2,13 +2,13 @@ This Wiki Page includes both [Normal Deployment](#normal) and [Update ruby versi
 
 <a name="normal"></a>
 ## Normal Deployment
-Deploy command where environment is one of qa|staging|demo|production:
+Deploy command where environment is one of qa_new|stage_new|prod_new:
 `cap [environment] deploy`
 
 This is not to be confused with Rails' environment such as development, test, production. Capistrano deploys to Rails' production environment, but using a server environment of our choosing.
 
 Other helpful deployment options
-* deploy to staging environment: `cap staging deploy`
+* deploy to stage environment: `cap stage_new deploy`
 * deploy a specific branch, develop to qa environment: `cap qa deploy BRANCH_NAME=develop`
 * deploy a specific revision, in this case c9800f1, to staging environment: `cap -s revision=c9800f1 staging deploy`
 * deploy a specific tag, my_tag, to production environment: `cap production deploy REVISION=my_tag`
