@@ -68,6 +68,7 @@ Enter the date, your name, release number, and the server you're testing.
 
 * 06/19/2017 - Adam Wead - 3.0.3 (qa)
 * 06/28/2017 - Adam Wead - 3.0.4 (staging)
+* 07/14/2017 - Carolyn Cole - 3.0.5 (qa)
 
 
 Return to [[Testing Scripts]]
