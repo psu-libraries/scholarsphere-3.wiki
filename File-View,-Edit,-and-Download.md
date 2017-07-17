@@ -69,7 +69,6 @@
 ## Known Issues
 
 * https://github.com/psu-stewardship/scholarsphere/issues/197
-* https://github.com/psu-stewardship/scholarsphere/issues/257
 * https://github.com/psu-stewardship/scholarsphere/issues/885
 * https://github.com/psu-stewardship/scholarsphere/issues/892
 
@@ -78,5 +77,6 @@
 Enter the date, your name, release number, and the server you're testing.
 
 * 06/28/2017 - Adam Wead - 3.0.4 (stage)
+* 07/17/2017 - Carolyn Cole - 3.0.5 (qa)
 
 Return to [[Testing Scripts]]
