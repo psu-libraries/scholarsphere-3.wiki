@@ -12,7 +12,7 @@ Once all commits have been pushed to develop, and Travis is green, create the re
 ```
 git checkout develop
 git pull origin develop
-git checkout -b release-<version #> develop
+git checkout -b release-<version #>
 git push origin -u release-<version #>
 rspec
 ```
