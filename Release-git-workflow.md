@@ -14,7 +14,7 @@ git checkout develop
 git pull origin develop
 git checkout -b release-<version #>
 git push origin -u release-<version #>
-rspec
+bundle exec rspec
 ```
 
 At this point, any additional commits for this release should be made to the release branch and not develop.
