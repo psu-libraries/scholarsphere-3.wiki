@@ -32,3 +32,4 @@
 * 05/30/2017 - Adam Wead (ss-qa-new)
 * 05/31/2017 - pke (ss-prod-new)
 * 06/06/2017 - jkc103 (ss-prod-new)
+* 08/22/2017 - Kieran Etienne (stage)
