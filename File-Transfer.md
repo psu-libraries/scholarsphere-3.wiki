@@ -32,3 +32,4 @@
 * 05/25/2017 - M.Tribone (ss-stage-new)
 * 05/31/2017 - Adam Wead (ss-qa-new)
 * 06/06/2017 - Adam Wead (prod-new)
+* 08/22/2017 - Kieran Etienne (stage)
