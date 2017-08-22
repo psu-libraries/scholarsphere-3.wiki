@@ -96,3 +96,4 @@
 * 05/30/2017 - awead (ss-new-qa)
 * 05/31/2017 - pke (ss-new-prod)
 * 06/06/2017 - Justin Patterson (ss-new-prod)
+* 08/22/2017 - Kieran Etienne (stage)
