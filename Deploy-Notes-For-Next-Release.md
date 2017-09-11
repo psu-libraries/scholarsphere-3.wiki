@@ -26,6 +26,12 @@ Put all works into the default Admin Set
 RAILS_ENV=production bundle exec rake sufia:migrate:move_all_works_to_admin_set
 ```
 
+Query Google for a report since the beginning of June
+```
+RAILS_ENV=production bundle exec rake scholarsphere:stats:user_stats['2017-06-01']
+```
+
+
 ### Verify
 
 ### Cleanup
