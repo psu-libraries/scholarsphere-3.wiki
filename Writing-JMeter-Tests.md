@@ -105,7 +105,24 @@ In this document, we'll create a sample test to illustrate basic capture, handli
 1. In the JMeter toolbar, click the `Start` button. The `Start` button will become grey while the `Stop` button becomes red. The play is complete when the buttons revert to their original colors.
 
 ### Adding WebAccess User Authentication
-1. Ensure that the `/opt/apache-jmeter-3.2/scholarsphere-1.jmx` test plan is loaded (follow "Replaying the Basic Test Plan" steps 1 through 4.
+1. Add JMeter \*.crt file to your web browser.
+	1. Chromium / Chrome
+		1. Open `chrome://settings/certificates`
+		1. Click the `Authorities` tab
+		1. Click `IMPORT`
+		1. Browse to your jmeter's bin directory (`/opt/apache-jmeter-3.2/bin`).
+		1. Select `ApacheJMeterTemporaryRootCA.crt`
+		1. Click `Open`
+		1. Check `Trust this certificate for identifying websites`
+		1. Click `OK` - This creates an entry titled "org-_ DO NOT INSTALL unless this is your certificate (JMeter root CA)"
+		1. If you receive the message `Certificate Authority Import Error`, you will need to clear out the old cert (they only last 7 days by default).
+			1. Open `chrome://settings/certificates`
+			1. Click the down arrow next to "org-_ DO NOT INSTALL unless this is your certificate (JMeter root CA)"
+			1. Click the "hamburger menu"
+			1. Select `Delete`
+			1. Click `OK`
+			1. Re-add the certificate through the above instructions.
+	1. [ please contribute instructions for other browsers ]
 1. 
 
 ### Adding File Uploads
