@@ -78,6 +78,7 @@ To ensure that web traffic intended for Jmeter does not prevent normal web traff
 In this document, we'll create a sample test to illustrate basic capture, handling user authentication, and uploading files.
 
 ### Writing a Basic Test plan
+This set of steps is a guide through creating a basic test plan.
 1. Right click `Test Plan`.
 1. Go to `Add` -> `Threads (Users)` -> Select the `Thread Group` entry.
 1. Right click `Thread Group`.
@@ -94,38 +95,68 @@ In this document, we'll create a sample test to illustrate basic capture, handli
 1. Within the web browser configured with the jmeter proxy, click the `FoxyProxy` plugin icon and select "Use Proxy Default for all URLs" (this turns the proxy on).
 1. Use your proxied browser to navigate to "scholarsphere.psu.edu".
 1. At this point, you may need to hit instruct your browser to proceed to the specified url despite potential security issues. This is due to the site using https rather than http.
+	1. Click `Proceed to scholarsphere.psu.edu (unsafe)` (this is the Chromium/Chrome message version).
 1. Within Jmeter's right hand window pane, click the `stop` button.
 1. Save the test plan. For our purposes, let's save it as "scholarsphere-1.jmx" within JMeter's working directory: `/opt/apache-jmeter-3.2/scholarsphere-1.jmx`.
 
-### Replaying the Basic Test Plan
-1. In the JMeter toolbar (located at the top of the window), click the `New` button or click `File` -> `New` to ensure that any previous test plan data is cleared.
-1. In the JMeter toolbar, click the `Open` button or click `File` -> `Open` and select the previously saved `/opt/apache-jmeter-3.2/scholarsphere-1.jmx` test plan.
-1. If the menu appears that asks "Do you wish to save before clearing the test plan?", select `No`.
-1. (Optional) Ensure that the `Thread Group` item is selected, then select the `Expand All` button. This displays all steps in the test plan.
-1. In the JMeter toolbar, click the `Start` button. The `Start` button will become grey while the `Stop` button becomes red. The play is complete when the buttons revert to their original colors.
-
 ### Adding WebAccess User Authentication
+In this section, we'll setup an https cert to allow for user authentication and login into an auth protected website.
 1. Add JMeter \*.crt file to your web browser.
 	1. Chromium / Chrome
-		1. Open `chrome://settings/certificates`
-		1. Click the `Authorities` tab
-		1. Click `IMPORT`
+		1. Open `chrome://settings/certificates`.
+		1. Click the `Authorities` tab.
+		1. Click `IMPORT`.
 		1. Browse to your jmeter's bin directory (`/opt/apache-jmeter-3.2/bin`).
-		1. Select `ApacheJMeterTemporaryRootCA.crt`
-		1. Click `Open`
-		1. Check `Trust this certificate for identifying websites`
-		1. Click `OK` - This creates an entry titled "org-_ DO NOT INSTALL unless this is your certificate (JMeter root CA)"
-		1. If you receive the message `Certificate Authority Import Error`, you will need to clear out the old cert (they only last 7 days by default).
-			1. Open `chrome://settings/certificates`
-			1. Click the down arrow next to "org-_ DO NOT INSTALL unless this is your certificate (JMeter root CA)"
-			1. Click the "hamburger menu"
-			1. Select `Delete`
-			1. Click `OK`
+		1. Select `ApacheJMeterTemporaryRootCA.crt`.
+		1. Click `Open`.
+		1. Check `Trust this certificate for identifying websites`.
+		1. Click `OK` - This creates an entry titled "org-_ DO NOT INSTALL unless this is your certificate (JMeter root CA)".
+		1. If you receive the message `Certificate Authority Import Error`, you will need to clear out the old cert (they last 7 days).
+			1. Open `chrome://settings/certificates`.
+			1. Click the down arrow next to "org-_ DO NOT INSTALL unless this is your certificate (JMeter root CA)".
+			1. Click the "hamburger menu".
+			1. Select `Delete`.
+			1. Click `OK`.
 			1. Re-add the certificate through the above instructions.
 	1. [ please contribute instructions for other browsers ]
-1. 
+1. Open the previous \*.jmx file (`/opt/apache-jmeter-3.2/scholarsphere-1.jmx`).
+1. Expand all lines by clicking the `Expand All` button (a "+") in the top menu bar.
+1. Right click the `HTTP(S) Test Script Recorder`.
+1. Click the large green `Start` button.
+1. Click `OK` at the cert message.
+1. In your browser, navigate to `scholarsphere.psu.edu/login`.
+	1. You may need to proceed past a warning message again at this point.
+		1. Click `Advanced` (chromium/chrome).
+		1. Click `Proceed to scholarsphere.psu.edu (unsafe)` (chromium/chrome).
+1. Enter your psu id and password in the webaccess login prompt.
+1. Complete the Duo authentication interaction.
+1. Back within JMeter, select `File` -> `Save Test Plan as`.
+1. Name the file `scholarsphere-2.jmx` and save within the same `/opt/apache-jmeter-3.2` directory.
 
-### Adding File Uploads
+### Performing a Complex Task with File Uploads
+This next section will guide you through a more complex task requiring more steps and uploading binary data.
+1. Choose a file (perhaps an jpg image file) and move it to a location below your jmeter application's directory (`/opt/apache-jmeter-3.2`). I'll use `sample.png`.
+1. Open the previous \*.jmx file (`/opt/apache-jmeter-3.2/scholarsphere-1.jmx`).
+1. Expand all lines by clicking the `Expand All` button (a "+") in the top menu bar.
+1. Right click the `HTTP(S) Test Script Recorder`.
+1. Click the large green `Start` button.
+1. Click `OK` at the cert message.
+1. In your browser, navigate to `scholarsphere.psu.edu/concern/generic_works/new`.
+1. Fill out the required metadata.
+1. Click on either `Files` near the top of the page under `Add New Work` or `Add Files` on the right hand column under `Requirements`.
+1. Click `Add files` under the `Add Local Files` heading.
+1. Browse to your jmeter application's root directory and select your sample image (e.g. `sample.png`).
+1. Click 'Upload all local files`.
+1. In the right-hand column near the bottom, check the `I have read and agree to the deposit agreement` checkbox.
+1. Click `Save`.
+1. Back in jmeter, click the large red `Stop` button.
+
+### Replaying a Test Plan
+1. In the JMeter toolbar (located at the top of the window), click the `New` button or click `File` -> `New` to ensure that any previous test plan data is cleared.
+1. In the JMeter toolbar, click the `Open` button or click `File` -> `Open` and select the previously saved `/opt/apache-jmeter-3.2/scholarsphere-#.jmx` test plan.
+1. If the menu appears that asks "Do you wish to save before clearing the test plan?", select `No`.
+1. (Optional) Ensure that the `Thread Group` item is selected, then select the `Expand All` button. This displays all steps in the test plan.
+1. In the JMeter toolbar at the top of the screen, click the `Start` button. The `Start` button will become grey while the `Stop` button becomes red. The play is complete when the buttons revert to their original colors.
 
 # Resources
 * https://www.guru99.com/how-to-use-jmeter-for-http-proxy-server-testing.html
