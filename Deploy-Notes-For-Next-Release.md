@@ -11,6 +11,27 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps After CAP
 
+
+Query Google for a report since the beginning of June
+```
+RAILS_ENV=production bundle exec rake scholarsphere:stats:user_stats['2017-06-01']
+```
+
+Update Titles
+```
+ RAILS_ENV=production bundle exec rake scholarsphere:migrate_titles:dry_run
+ RAILS_ENV=production bundle exec rake scholarsphere:migrate_titles:run
+ RAILS_ENV=production bundle exec rake scholarsphere:migrate_titles:dry_run
+```
+
+### Verify
+
+### Cleanup
+1. Merge release branch back into develop and delete release branch
+1. Notify on Yammer
+
+
+## Steps for Sufia 7.3 (keeping for later)
 Load the workflows
 ```
 RAILS_ENV=production bundle exec rake curation_concerns:workflow:load
@@ -25,15 +46,3 @@ Put all works into the default Admin Set
 ```
 RAILS_ENV=production bundle exec rake sufia:migrate:move_all_works_to_admin_set
 ```
-
-Query Google for a report since the beginning of June
-```
-RAILS_ENV=production bundle exec rake scholarsphere:stats:user_stats['2017-06-01']
-```
-
-
-### Verify
-
-### Cleanup
-1. Merge release branch back into develop and delete release branch
-1. Notify on Yammer
