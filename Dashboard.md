@@ -7,7 +7,7 @@ Login to the system using the button in the top right
 
 ## Actions
 
-  * You should see four buttons across the top of your screen "Create Work", "Create Collection", "View Collections", and "View Files"
+  * You should see four buttons across the top of your screen "Create Work", "Create Collection", "View Collections", and "View Works"
   * Click on "Create Work"
     * you should get redirected to the Add New Work page
   * Click the back button
