@@ -32,6 +32,17 @@
 1. Verify that there were no errors on the Resque queue
    go to `/admin/queues/failed`  you should not see a failure.
 
+   You may also verify that the user record has a zotero_id and an arkivo subscription set
+         ```
+         sudo su - deploy
+         cd scholarsphere/current
+         bundle exec rails c production
+         user = User.find_by( login: "<your login>")
+         user.zotero_userid # should have a value now
+         user.arkivo_subscription # should also have a value
+         ```
+
+
 1. Publish a paper with zotero
 
 1. See that paper show up under My Works
