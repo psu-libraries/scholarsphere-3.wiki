@@ -6,6 +6,8 @@
 * click the title or thumbnail of the file you wish to view
   * Check under ‘Metadata’ to see that all metadata fields have populated
   * Click on all 'Citations' links (EndNote, Zotero, Mendeley) to confirm they are working
+    * Endnote will download a file
+    * Zotero and Mendeley will return a SS page with info about embedded metadata
   * Click all hyperlinks on page to confirm they work
   * Click on all share links (Facebook, Twitter, etc.)
 
