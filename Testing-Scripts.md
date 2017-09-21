@@ -18,7 +18,7 @@ These should be run for major releases or when the component in the script has b
 * [[Files Listing]]
 * [[File Transfer]]
 * [[Upload on Behalf of Another User]]
-* [[Editing Multiple Files]]
+* [[Editing Multiple Works]]
 * [[User Profile]]
 * [[Dashboard]]
 * [[Upload to SHARE Notify (Not working due to share API change no need to test)]]
