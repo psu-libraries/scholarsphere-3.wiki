@@ -6,7 +6,7 @@ Test uploading 4 images or different files:
   * should be redirected to your dashboard
 * Click ‘Create Work’ at the top left of the page
   * should be under ‘My Dashboard’ heading with an icon 
-* Fill in required descriptions (Title, Creator, Keywords, Rights, and Resource Type)
+* Fill in required descriptions (Title, Creator, Keywords, Rights, Abstract or Summary, and Resource Type)
   * Check that the default license is Attribution-NonCommercial-NoDerivs 3.0 United States
   * Check that the creator is set to your name  (Last Name, First Name format)
 * Click on Show additional Fields
