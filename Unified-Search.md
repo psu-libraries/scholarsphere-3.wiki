@@ -3,24 +3,19 @@
 * Go to the Home Page
 * Next to the search bar, you should see a drop down with All of ScholarSphere
 * Log In
-* (ScholarSphere 2.0) Next to the search bar, you should see a drop down with All of ScholarSphere, My Files, My Collections, My Highlights, and My Shares. 
-* (ScholarSphere 3.0) Next to the search bar, you should see a drop down with All of ScholarSphere, My Works, My Collections, and My Shares. 
+* Next to the search bar, you should see a drop down with All of ScholarSphere, My Works, My Collections, and My Shares. 
 * Type a term or keyword into the search field.
 * Select All of ScholarSphere
   * Search for the key term 
     * You will see both files that belong to you and other's public files
 
-* Select My Files (My Works in 3.0)
+* Select My Works
   * Search for the key term 
     * You will see only Files you have edit access to
 
 * Select My Collections
   * Search for the key term 
     * You will see only collections you have edit access
-
-* Select My Highlights (Unavailable in ScholarSphere 3.0)
-  * Search for the key term 
-    * You will see only files you have highlighted
 
 * Select My Shares
   * Search for the key term 
@@ -41,3 +36,4 @@
 * 05/31/2017 - Adam Wead (ss-qa-new)
 * 06/06/2017 - Dan Coughlin (ss-prod-new)
 * 08/22/2017 - Kieran Etienne (stage)
+* 08/21/2017 - Adam Wead (qa)
