@@ -27,10 +27,10 @@ Test uploading 4 images or different files:
      * you should see the user added to the table of permissions
      * you should be able to auto complete on user id or user name (first or last)
 * Agree to the ScholarSphere’s Deposit Agreement
-* Click on Save ‘Save’ button
+* Click on "Save" button
   * you should see the saving progress bar and be redirected to 'Work Show Page' screen
   * you should see the message "Uploading in progress" under Items
-  * you should also see your work under "My Files" OR "Shared with Me" if uploaded on behalf of someone else 
+  * you should also see your work under "My Works" OR "Shared with Me" if uploaded on behalf of someone else 
   * you should also see your work in the recently uploaded on the home page  
 
 ## Testing Files
