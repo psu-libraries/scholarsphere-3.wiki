@@ -64,6 +64,7 @@
 
 * https://github.com/psu-stewardship/scholarsphere/issues/234
 * https://github.com/psu-stewardship/scholarsphere/issues/235
+* Missing facet: https://github.com/psu-stewardship/scholarsphere/issues/1043
 
 ## Last tested
 
