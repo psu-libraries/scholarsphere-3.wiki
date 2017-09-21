@@ -41,3 +41,4 @@
 * 05/31/2017 - pke (ss-new-prod)
 * 06/06/2017 - Justin Patterson (ss-new-prod)
 * 08/22/2017 - Kieran Etienne (stage)
+* 09/21/2017 - M.Tribone - 3.1 (qa-libraries)
