@@ -14,10 +14,9 @@
 * To review incoming transfers, select 'transfer requests' from the drop menu next to your username
 * Here, you may Accept or Reject the file transfer
 * Upon Accepting, you can use the drop menu on the Accept button to change the depositor’s privileges
-* Going back to the dashboard you will see the new file that has been transferred to you, and its visibility is set to private
+* Going back to the dashboard you will see the new file that has been transferred to you
 
 ## Known Issues
-
 
 ## Last Tested
 
@@ -33,3 +32,4 @@
 * 05/31/2017 - Adam Wead (ss-qa-new)
 * 06/06/2017 - Adam Wead (prod-new)
 * 08/22/2017 - Kieran Etienne (stage)
+* 08/21/2017 - Adam Wead (qa)
