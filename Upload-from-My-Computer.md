@@ -47,11 +47,11 @@ Test uploading 4 images or different files:
   * Confirm all changes are made to works
 * Using the check boxes, I was able to delete multiple works at the same time
 
-* Check all options using ‘Action’ Drop Menu for each file uploaded
+* Check all options using ‘Action’ Drop Menu for each work uploaded
   * Edit Work
   * Delete Work
   * Highlight Work
-  * Un-Highlight File
+  * Un-Highlight Work
     * Works both in Profile Edit and in Drop Menu
   * Transfer Ownership
     * Cannot transfer ownership to myself
