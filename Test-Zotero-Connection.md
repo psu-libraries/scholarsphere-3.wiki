@@ -13,6 +13,13 @@
    1. Click login
    1. Under your name choose `Edit Profile`
    1. Clear your user account if already linked (you will not see a button to connect to zotero)
+      on the server in the rails console (`bundle exec rails c production`)
+      ```
+      u = User.find_by(login:'cam156')
+      u.arkivo_subscription = nil
+      u.zotero_userid = nil
+      u.save
+      ``` 
    1. Need to go to the rails console to do this on the correct server
          ```
          sudo su - deploy
