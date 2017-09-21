@@ -13,13 +13,15 @@
     * should see the files being uploaded and be redirected to 'Apply Metadata' screen
 * Fill in keyword
 * click Save
-   * You should be redirected to 'Files Shared With Me' listing
+   * You should be redirected to Work show view
+* Go to the "Shared With Me" list
+   * You should see the work here
+* Go to "My Works"
+   * You should not see the work here
 
 ## Known Issues
 * https://github.com/psu-stewardship/scholarsphere/issues/742
 * https://github.com/psu-stewardship/scholarsphere/issues/587
-* https://github.com/psu-stewardship/scholarsphere/issues/830
-* https://github.com/psu-stewardship/scholarsphere/issues/895
 
 ## Test History
 
@@ -36,3 +38,4 @@
 * 05/25/2017 - M.Tribone (ss-stage-new)
 * 05/31/2017 - Adam Wead (ss-qa-new)
 * 06/06/2017 - Adam Wead (prod-new)
+* 09/21/2017 - Carolyn Cole (ss-qa-new)
