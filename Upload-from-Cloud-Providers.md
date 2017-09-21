@@ -6,7 +6,7 @@
   * My Computer and Cloud Providers
 * click on the files tab
 * Click on Add Cloud Files
-  * I should get a Pop up with Drop Box and Box
+  * I should get a modal with File System, Drop Box and Box
 * Click on Drop Box (or Box) at the top left of the window that opens
 * Click Connect to Drop Box (or Box) to allow access 
   * you will get redirected to a page that allows access to you files from the selected provider
