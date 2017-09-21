@@ -1,8 +1,8 @@
-**_This test assumes you have already uploaded a few files and are on the My File Listing_**
+**_This test assumes you have already uploaded a few files and are on the My Works Listing_**
 
-* Select 3 files using check-boxes next to the files
-* Click 'Edit Selected' to edit all files
-  * you should get redirected to "Batch Edit Descriptions" page
+* Select 3 work using check-boxes next to the files
+* Click 'Edit Selected' to edit all work
+  * you should get redirected to "Batch Edit" page
   * you should see the correct files list at the top of the page
 * Test the Metadata Tab
   * Opened 'Creator' tab **(repeat for all sections)**
@@ -23,8 +23,8 @@
 
 ## Know issues
 
-  * [#803: Batch Edit: Adding additional user and group permissions is not working](https://github.com/psu-stewardship/scholarsphere/issues/803)
-
+  * [#1044 Batch Edit for Rights does not change the field](https://github.com/psu-stewardship/scholarsphere/issues/1044)
+  * [#1045: Batch Edit: Setting embargo and lease does not work](https://github.com/psu-stewardship/scholarsphere/issues/1045)
 ## Last Tested
 
 * 01/11/2016 - Adam Wead
@@ -40,3 +40,4 @@
 * 05/31/2017 - Carolyn Cole (ss-qa-new)
 * 06/06/2017 - M.Tribone (ss-libraries)
 * 08/22/2017 - Kieran Etienne (stage)
+* 09/21/2017 - Carolyn Cole (ss-qa-new)
