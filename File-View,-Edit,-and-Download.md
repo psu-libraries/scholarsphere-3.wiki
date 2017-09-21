@@ -35,6 +35,7 @@
    * At the top of the page you will see confirmation of the upload reading: The file *filename* has been updated.
 * Double check user activity by clicking your name at the top right and selecting "View Profile'
   * Select ‘Activity’ tab to see if it matches activity
+* Special Note - Make sure to wait a bit or press `ctrl` and the refresh button OR `command-r`
 
 ### Reverting to Original
 
