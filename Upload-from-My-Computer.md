@@ -63,5 +63,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 06/19/2017 - Adam Wead - 3.0.3 (qa)
 * 06/28/2017 - Adam Wead - 3.0.4 (stage)
 * 07/13/2017 - M.Tribone - 3.0.5 (qa-new)
+* 09/21/2017 - M.Tribone - 3.1   (qa-libraries)
 
 Return to [[Testing Scripts]]
