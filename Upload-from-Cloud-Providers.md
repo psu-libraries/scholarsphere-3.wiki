@@ -21,7 +21,7 @@
 * You will see the save progress bar
 * You will be forwarded to the work show page
 * Reload the page
-* Download the file and review it to make sure everything uploaded correctly
+* Download the representative media and review it to make sure everything uploaded correctly
 
 ## Known Issues
 
