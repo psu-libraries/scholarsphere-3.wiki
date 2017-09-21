@@ -95,3 +95,4 @@ You should see a list of your recent activity about deposited works
 * 05/23/2017 - M.Tribone (ss-stage-new)
 * 05/31/2017 - Carolyn Cole (ss-qa-new)
 * 08/22/2017 - Kieran Etienne (stage)
+* 09/21/2017 - Carolyn Cole (ss-qa-new)
