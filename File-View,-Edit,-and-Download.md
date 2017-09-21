@@ -48,25 +48,25 @@
 
 ### Editing Visibility
 
-* Select ‘Edit File’ 
-* Switch visibility from Public to Penn State or Private
-* Open new browser but do not log in and confirm file cannot be seen
-* Login with the new browser and confirm file exists in latest activity
-* Logout and make sure file does not exist in activity
-* Set file back to Open Access and reload browser to confirm file appears
+* Select "Edit" from the work show page 
+* Switch visibility from Public to Penn State or Embargo or Lease
+* Open new browser but do not log in and confirm work cannot be seen
+* Login with the new browser and confirm work exists in latest activity
+* Logout and make sure work does not exist in activity
+* Set work back to Open Access and reload browser to confirm file appears
 
-## Download a file (ScholarSphere 3.0)
+## Download a Work
 
 * Login using the 'login' menu at the top right of the page
 * Click on 'View Works'
-* Select the work you wish to operate on via either:
+* Select a work you wish to operate on via either:
    * Clicking the work's thumbnail
    * Clicking the work's title
    * Clicking 'Select an action' next to the particular item
    * Checking the box next to the particular item, then clicking 'Edit Selected'
-* Download the work's thumbnail image by clicking the 'Download image' button under the thumbnail on the right side.
-* Download one of the work's files via within the file-set, either:
-   * Clicking the file's thumbnail image or title (loads the file's page) then clicking the 'Download image' button
+* Download the work's representative fileset by clicking the 'Download xxx' button under the thumbnail on the right side.
+* Download one of the work's filesets, either:
+   * Clicking the file's thumbnail image or title (loads the file's page) then clicking the 'Download xxx' button
    * Clicking 'Select an action' drop down menu for the particular file, then selecting 'Download'
 
 ## Known Issues
@@ -82,5 +82,6 @@ Enter the date, your name, release number, and the server you're testing.
 
 * 06/28/2017 - Adam Wead - 3.0.4 (stage)
 * 07/17/2017 - Carolyn Cole - 3.0.5 (qa)
+* 09/21/2017 - M.Tribone      3.1 (qa-libraries)
 
 Return to [[Testing Scripts]]
