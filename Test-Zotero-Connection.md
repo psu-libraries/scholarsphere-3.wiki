@@ -44,7 +44,7 @@
 
 
 1. Publish a paper with zotero
-   1. In the Zotero Client take one of the document from My Library and Drag and drop it into My Publications.  *Note: the item must have a pdf attachment*
+   1. In the Zotero Client take one of the document from My Library and Drag and drop it into My Publications.  **Note: the item must have a pdf attachment**
       1. Fill out the form checking: "Include files" and "I created..."
       1. Click Next
       1. Choose "No, only publish..."
