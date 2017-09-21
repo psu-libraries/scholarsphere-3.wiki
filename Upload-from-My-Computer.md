@@ -5,7 +5,7 @@ Test uploading 4 images or different files:
 * Login using the Log In button at the top right of the page
   * should be redirected to your dashboard
 * Click ‘Create Work’ at the top left of the page
-  * should be on the ‘Metadata’ tab 
+  * should be under ‘My Dashboard’ heading with an icon 
 * Fill in required descriptions (Title, Creator, Keywords, Rights, and Resource Type)
   * Check that the default license is Attribution-NonCommercial-NoDerivs 3.0 United States
   * Check that the creator is set to your name  (Last Name, First Name format)
