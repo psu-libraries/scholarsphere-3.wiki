@@ -13,12 +13,12 @@
       
       * Text should be white with a teal background and contain information
 
-    #### Featured Items
+    #### Featured Works
 
-      * Should be a list of items in the repository
+      * Should be a list of works in the repository
       * Be able to click on an item and go to show page
 
-    #### Recent Items
+    #### Recent Additions
 
       * should be a list of items most recently added to the repository
       * Be able to click on an item and go to show page
@@ -27,25 +27,6 @@
 
       * should see text about a researcher
       * should be able to click on "view other featured..." and see a list of researchers
-
-    #### Word Cloud (Removed in ScholarSphere 3.0)
-
-      * Navigate to the halfway section of the page. You will notice the *"Explore"* section with the Tag Cloud.
-    1. Checking List vs Cloud view
-      * First click the button that says "List", you should see the Tag Cloud turn into a Tag List instead.
-      * Click the same button that now says "Cloud" and the list should revert back to the original cloud view.
-
-    1. Checking Tags
-      * Click a random tag and you will be redirected to a results page. Here you will find any files containing that tag as a keyword. Go through some of the results to verify that only those containing the tag clicked are displaying.
-      * Repeat this will multiple tags.
-
-    1. Checking View Order
-       Beneath the Tag Cloud there are 3 buttons. *Z-A*, *A-Z*, and *Rank*
-      * Click *Z-A* and see that the list changes order to reverse alphabetical.
-      * Click *A-Z* and see that the list changes order to alphabetical.
-      * Click *Rank* and see that the list changes order to most to least popular.
-        ** This can be seen by taking notice to the size of the text. The higher the ranking, the bigger the text.
-        ** Repeat these steps in List view as well.
 
   ### Logged In As administrator
 
@@ -97,3 +78,4 @@
 * 05/31/2017 - pke (ss-new-prod)
 * 06/06/2017 - Justin Patterson (ss-new-prod)
 * 08/22/2017 - Kieran Etienne (stage)
+* 09/21/2017 - M.Tribone - 3.1 (qa-libraries)
