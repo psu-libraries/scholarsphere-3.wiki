@@ -1,10 +1,10 @@
-**This test should be applied to each file listing (My Files, My Highlights, My Collections, and Files Shared With Me)**
+**This test should be applied to each file listing (My Works, My Highlights, My Collections, and Shared With Me)**
 
 **_This test assumes you have already uploaded some files_**
 * Login
   * you should be redirected to your dashboard 
-* Click on View Files (View Works for ScholarSphere 3.0)
-  * you should be redirected to my file listing (works listing ScholarSphere 3.0)
+* Click on View Works
+  * you should be redirected to my work listing
 * Checked Facet counts (in the Filter your files section)
   * **facets are based on the metadata you applied to the files you uploaded, since keywords are required you should at least see keywords as a facet.  In addition Object type and File Format are system generated and should always appear**
     *  Complete list of facets/filters: Resource Type, Creator, Keyword, Subject, Language, Location, Publisher, File Format, and Object Type 
@@ -36,8 +36,8 @@
   * Change the sort by selection and click refresh
     * Checked for changes in sort order
 * Searching My Dashboard
-  * The  search bar should have the file listing you are on as the default search context
-    * on the 'My File Listing' 'My Files' should be the default search context
+  * The  search bar should have the listing you are on as the default search context
+    * on the 'My Works' page, 'My Works', should be the default search context
   * Searched by partial titles, no results displayed unless exact words used. 
   * Searched by File Format and checked results
   * Searched by Resource Type and checked results
@@ -58,7 +58,7 @@
     * to verify this can be seen by viewing your own profile and under "Contributions" you will see the Highlighted files.
   * Clicking Transfer Ownership of File goes to transfer ownership page
 
-**Repeat the above tests for each of the File listing.   Collection Listing Has only two actions Edit and Delete, and only has two facets Creator and Object Type** 
+**Repeat the above tests for each of the listing.   Collection Listing Has only two actions Edit and Delete, and only has two facets Creator and Object Type** 
 
 ## Known Issues
 
