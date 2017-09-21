@@ -46,10 +46,10 @@
   * You should see 'The file <title> has been updated.' 
   * Make sure to refresh the browser to see the change
 
-### Editing Permissions
+### Editing Visibility
 
-* In ‘Edit File’ select the 'Permissions' tab
-* Switch visibility from Open Access to Penn State or Private
+* Select ‘Edit File’ 
+* Switch visibility from Public to Penn State or Private
 * Open new browser but do not log in and confirm file cannot be seen
 * Login with the new browser and confirm file exists in latest activity
 * Logout and make sure file does not exist in activity
