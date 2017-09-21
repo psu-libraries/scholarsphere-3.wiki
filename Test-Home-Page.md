@@ -7,7 +7,7 @@
   ### Not Logged In
 
   * I should not see edit buttons 
-  * I should see Marketing text, Featured Items, Recent Items, Featured Researcher
+  * I should see Marketing text, Featured Works, Recent Additions, Featured Researcher
 
     #### Marketing Text
       
