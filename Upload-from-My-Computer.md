@@ -33,9 +33,9 @@ Test uploading 4 images or different files:
   * you should also see your work under "My Works" OR "Shared with Me" if uploaded on behalf of someone else 
   * you should also see your work in the recently uploaded on the home page  
 
-## Testing Files
+## Testing Works
 
-* Files show up in the ‘Recent Additions’ list
+* Work show up in the ‘Recent Additions’ list
 * Global search
   * However, only finds files if a full name is used. Does not search partial entries
 * My Works search
