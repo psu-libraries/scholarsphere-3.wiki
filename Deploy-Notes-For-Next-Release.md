@@ -11,6 +11,12 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps After CAP
 
+Verify that file_viwe_stats and work_view_stats still have their primary key and auto_increment
+```
+RAILS_ENV=production bundle exec rails db
+> describe work_view_stats;
+> describe file_view_stats;
+```
 
 Query Google for a report since the beginning of June
 ```
