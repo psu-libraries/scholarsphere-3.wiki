@@ -18,6 +18,15 @@ RAILS_ENV=production bundle exec rails db
 > describe file_view_stats;
 ```
 
+Fix table(s) if needed (I really do not think we need this but to be certain this is documented I am putting the steps I took on QA here)
+```
+# needed if the other two steps fail due to conflict in ids
+# SET @rank:=0;
+# update work_view_stats set id=@rank:=@rank+1;
+alter table work_view_stats add primary key(id);
+ALTER TABLE work_view_stats MODIFY COLUMN id INT NOT NULL AUTO_INCREMENT;
+```
+
 Query Google for a report since the beginning of June
 ```
 RAILS_ENV=production bundle exec rake scholarsphere:stats:user_stats['2017-06-01']
