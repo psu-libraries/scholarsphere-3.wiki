@@ -27,17 +27,19 @@ alter table work_view_stats add primary key(id);
 ALTER TABLE work_view_stats MODIFY COLUMN id INT NOT NULL AUTO_INCREMENT;
 ```
 
-Query Google for a report since the beginning of June
-```
-RAILS_ENV=production bundle exec rake scholarsphere:stats:user_stats['2017-06-01']
-```
-
 Update Titles
 ```
  RAILS_ENV=production bundle exec rake scholarsphere:migrate_titles:dry_run
  RAILS_ENV=production bundle exec rake scholarsphere:migrate_titles:run
  RAILS_ENV=production bundle exec rake scholarsphere:migrate_titles:dry_run
 ```
+
+
+Query Google for a report since the beginning of June (runs for more than an hour)
+```
+RAILS_ENV=production bundle exec rake scholarsphere:stats:user_stats['2017-06-01']
+```
+
 
 ### Verify
 
