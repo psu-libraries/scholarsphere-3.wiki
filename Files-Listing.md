@@ -39,7 +39,7 @@
   * The  search bar should have the listing you are on as the default search context
     * on the 'My Works' page, 'My Works', should be the default search context
   * Searched by partial titles, no results displayed unless exact words used. 
-  * Searched by File Format and checked results
+  * Searched by Format and checked results
   * Searched by Resource Type and checked results
   * Searched by Keywords and checked results
   * Searched by Creator and checked results
