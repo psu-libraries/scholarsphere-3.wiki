@@ -9,10 +9,10 @@
   * **facets are based on the metadata you applied to the files you uploaded, since keywords are required you should at least see keywords as a facet.  In addition Object type and Format are system generated and should always appear**
     *  Complete list of facets/filters: Resource Type, Creator, Keyword, Subject, Language, Location, Publisher, Format, and Object Type 
   * Add totals for each facet and checked against records on the listing
-  * Upload additional files and check to make sure the counts are still accurate
-  * Deleted some of the files and check to make sure the counts are still accurate
+  * Upload additional works and check to make sure the counts are still accurate
+  * Deleted some of the works and check to make sure the counts are still accurate
   * Check More facets ( This requires that you have a facet with more than 20 items in it.)
-    * Edit a file
+    * Edit a work
     * add a keyword for each of the letters A-Z
       * click the plus sign beside the text box to add additional fields
     * click save
