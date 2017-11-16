@@ -41,3 +41,4 @@
 * 06/06/2017 - M.Tribone (ss-libraries)
 * 08/22/2017 - Kieran Etienne (stage)
 * 09/21/2017 - Carolyn Cole (ss-qa-new)
+* 11/16/2017 - Carolyn Cole (ss-qa-new)
