@@ -33,3 +33,4 @@
 * 06/06/2017 - Adam Wead (prod-new)
 * 08/21/2017 - Adam Wead (qa)
 * 08/22/2017 - Kieran Etienne (stage)
+* 11/16/2017 - Kieran Etienne (qa)
