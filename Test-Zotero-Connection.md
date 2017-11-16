@@ -54,6 +54,11 @@
 
 Last Tested
 -------------
-05-31-2017 Carolyn Cole (ss-qa-new)
-06-06-2017 Carolyn Cole (ss-prod-new)
-09-21-2017 Carolyn Cole (ss-qa-new)
+* 05-31-2017 Carolyn Cole (ss-qa-new)
+* 06-06-2017 Carolyn Cole (ss-prod-new)
+* 09-21-2017 Carolyn Cole (ss-qa-new)
+* 11-16-2017 Carolyn Cole (ss-qa-new)
+
+Known Issues
+--------------
+* https://github.com/psu-stewardship/scholarsphere/issues/1092
