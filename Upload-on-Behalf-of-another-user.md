@@ -2,8 +2,8 @@
 
 * Login using the Log In button at the top right of the page
   * should be redirected to your dashboard
-* Click ‘Upload’ at the top left of the page
-  * should be on the ‘My Computer’ tab 
+* Click ‘Upload’ ('Create Work' for SS-3.X) at the top left (right) of the page
+  * should be on the ‘My Computer’ ('Metadata' for SS-3.X) tab 
   * you should see a 'On Behalf of' selection box
 * choose a user besides yourself from the 'On Behalf of' selection box
 * Agree to the ScholarSphere’s Deposit Agreement
@@ -39,3 +39,4 @@
 * 05/31/2017 - Adam Wead (ss-qa-new)
 * 06/06/2017 - Adam Wead (prod-new)
 * 09/21/2017 - Carolyn Cole (ss-qa-new)
+* 11/16/2017 - Kieran Etienne (ss-qa-new)
