@@ -1,6 +1,6 @@
 * Log in using the ‘Login’ at the top right of the page
   * you should be redirected to your dashboard
-* Click on My Files
+* Click on View Works
   * you should be redirected to your file listing
 * On a File, Under the ‘Select an action’ drop menu, select ‘Transfer Ownership of File’
    * This option will not be available for any file that is not owned by the user logged in
