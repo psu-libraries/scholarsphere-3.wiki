@@ -6,7 +6,7 @@
 * Click on View Works
   * you should be redirected to my work listing
 * Checked Facet counts (in the "Filter your works" section)
-  * **facets are based on the metadata you applied to the files you uploaded, since keywords are required you should at least see keywords as a facet.  In addition Object type and File Format are system generated and should always appear**
+  * **facets are based on the metadata you applied to the files you uploaded, since keywords are required you should at least see keywords as a facet.  In addition Object type and Format are system generated and should always appear**
     *  Complete list of facets/filters: Resource Type, Creator, Keyword, Subject, Language, Location, Publisher, Format, and Object Type 
   * Add totals for each facet and checked against records on the listing
   * Upload additional files and check to make sure the counts are still accurate
