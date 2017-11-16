@@ -2,7 +2,7 @@
   * you should be redirected to your dashboard
 * Click on View Works
   * you should be redirected to your file listing
-* On a File, Under the ‘Select an action’ drop menu, select ‘Transfer Ownership of File’
+* On a Work, Under the ‘Select an action’ drop menu, select ‘Transfer Ownership of Work’
    * This option will not be available for any file that is not owned by the user logged in
 * Type at least two characters of the access ID of the person you want to transfer the file to
    * You can search by Access ID or First name or Last name
