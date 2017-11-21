@@ -25,7 +25,7 @@
 
 ## Known Issues
 
-* https://github.com/psu-stewardship/scholarsphere/issues/958
+* Dropbox is currently not supported. See: https://github.com/psu-stewardship/scholarsphere/issues/862
 
 ## Last Tested
 
