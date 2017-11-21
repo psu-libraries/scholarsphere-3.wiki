@@ -26,7 +26,7 @@
   * Go back to browse view (click breadcrumb) and verify entries
 
 ### Uploading a new Version
-* On a work show page
+* On a fileset show page
 * In the Items listing click select the “Versions’ option from the dropdown
 * Choose a file (it can really be any file)
 * Click open
