@@ -21,11 +21,6 @@ Create the default admin set
 RAILS_ENV=production bundle exec rake sufia:default_admin_set:create
 ```
 
-Put all works into the default Admin Set
-```
-RAILS_ENV=production bundle exec rake sufia:migrate:move_all_works_to_admin_set
-```
-
 generate creators and aliases
 ```
 RAILS_ENV=production bundle exec rails c
