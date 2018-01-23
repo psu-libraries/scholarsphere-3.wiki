@@ -11,7 +11,7 @@
    * Collection should show title, description, keyword, creator display name
    * Should have zero bytes and zero total items
 
-* Collection should should up on the my collections page
+* Collection should show up on the my collections page
 * Select "My Works" tab
 * Select the check boxes next to some existing works in the works listing
 * User should click on "Add to Collection"
