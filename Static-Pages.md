@@ -48,5 +48,6 @@
 * 08/22/2017 - Kieran Etienne (stage)
 * 09/21/2017 - Adam Wead (qa)
 * 11/16/2017 - Kieran Etienne (qa)
+* 01/23/2018 - M.Tribone (stage-libraries)
 
 Return to [[Testing Scripts]]
