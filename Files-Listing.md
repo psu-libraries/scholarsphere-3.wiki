@@ -32,10 +32,10 @@
   * you must have more than 10 files to see the page numbers
   * Changed number of results displayed per page by selecting "show <n> per page" and click refresh
   * look at the pages numbers displayed at the bottom of the listing and make sure there are the correct number of pages
-* Changed the sort order of My Dashboard items
+* Changed the sort order of My Works items
   * Change the sort by selection and click refresh
     * Checked for changes in sort order
-* Searching My Dashboard
+* Searching My Works, Collections, Highlights
   * The  search bar should have the listing you are on as the default search context
     * on the 'My Works' page, 'My Works', should be the default search context
   * Searched by partial titles, no results displayed unless exact words used. 
