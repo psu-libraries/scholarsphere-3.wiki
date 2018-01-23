@@ -46,7 +46,7 @@
     * Again, NO results will show up unless the search word is typed out fully and correctly, no partial words are searched.
   * Search for text within a text, PDF, or Word document
     * you should see the document in the search results
-* Clicking chevron next to any file displays additional metadata about that file
+* Clicking chevron next to any work or collection displays additional metadata
 * "Select an Action" Menu
   * Clicking "Single-Use Link to File" automatically placed the link on the clipboard (ScholarSphere 3.0 only At FileSet) 
     * Opened a new tab & pasted link to see the Data on the file selected. 
