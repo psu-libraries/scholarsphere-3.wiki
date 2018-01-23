@@ -21,10 +21,6 @@
     * add an additional user with View/Download permissions and click "Save"
     * reload the page using the the browser and verify the new user has access
 
-## Know issues
-
-  * [#1044 Batch Edit for Rights does not change the field](https://github.com/psu-stewardship/scholarsphere/issues/1044)
-  * [#1045: Batch Edit: Setting embargo and lease does not work](https://github.com/psu-stewardship/scholarsphere/issues/1045)
 ## Last Tested
 
 * 01/11/2016 - Adam Wead
@@ -42,3 +38,6 @@
 * 08/22/2017 - Kieran Etienne (stage)
 * 09/21/2017 - Carolyn Cole (ss-qa-new)
 * 11/16/2017 - Carolyn Cole (ss-qa-new)
+* 01/23/2018 - Adam Wead (staging)
+
+Return to [[Testing Scripts]]
