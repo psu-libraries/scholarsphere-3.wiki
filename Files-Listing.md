@@ -83,3 +83,4 @@
 * 08/22/2017 - Kieran Etienne (stage)
 * 08/21/2017 - Adam Wead (qa)
 * 11/16/2017 - Dan Coughlin (qa)
+* 01/23/2018 - M.Tribone (stage-libraries)
