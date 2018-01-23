@@ -25,14 +25,6 @@
 
 ## Test History
 
-* 01/11/2016 - Adam Wead
-* 01/13/2016 - Adam Wead (staging)
-* 01/27/2016 - Nick Yingling
-* 02/24/2016 - Carolyn Cole
-* 04/06/2016 - Nick Yingling
-* 05/23/2016 - Carolyn Cole
-* 06/10/2016 - M.Tribone (staging)
-* 08/08/2016 - Carolyn Cole (local sufia 7)
 * 04/06/2017 - Carolyn Cole (ss-new-qa)
 * 05/02/2017 - M.Tribone (ss-stage-new)
 * 05/25/2017 - M.Tribone (ss-stage-new)
@@ -40,3 +32,6 @@
 * 06/06/2017 - Adam Wead (prod-new)
 * 09/21/2017 - Carolyn Cole (ss-qa-new)
 * 11/16/2017 - Kieran Etienne (ss-qa-new)
+* 01/23/2018 - Adam Wead (staging)
+
+Return to [[Testing Scripts]]
