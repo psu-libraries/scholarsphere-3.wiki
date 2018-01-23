@@ -55,7 +55,7 @@
   * Clicking "Download File" will download file (ScholarSphere 3.0 at FileSet level)
   * Clicking "Delete File" will delete the file
   * Clicking Highlight Work will highlight that file
-    * to verify this can be seen by viewing your own profile and under "Contributions" you will see the Highlighted files.
+    * to verify this can be seen by viewing your own profile and under "Highlighted" you will see the Highlighted files.
   * Clicking Transfer Ownership of File goes to transfer ownership page
 
 **Repeat the above tests for each of the listing.   Collection Listing Has only two actions Edit and Delete, and only has two facets Creator and Object Type** 
