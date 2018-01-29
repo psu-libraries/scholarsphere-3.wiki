@@ -34,6 +34,14 @@
 * User should be redirected to the collection show page
 * The collection should include the selected works
 
+## The user should be able to add new works to an existing collection
+
+* Goto my collections
+* Choose a collection just recently created in one of the previous steps
+* From the collection's show page, click "Add new works"
+* Follow the process for uploading a new file and click "Save"
+* Verify that the new work is created and that it is added to the existing collection
+
 ## The user should be able to remove a work from a collection by going to the collection edit page
 
 * User should go to my collections page
