@@ -22,6 +22,7 @@
 ## Known Issues
 * https://github.com/psu-stewardship/scholarsphere/issues/742
 * https://github.com/psu-stewardship/scholarsphere/issues/587
+* https://github.com/psu-stewardship/scholarsphere/issues/1179
 
 ## Test History
 
@@ -33,5 +34,6 @@
 * 09/21/2017 - Carolyn Cole (ss-qa-new)
 * 11/16/2017 - Kieran Etienne (ss-qa-new)
 * 01/23/2018 - Adam Wead (staging)
+* 02/21/2018 - Adam Wead (staging)
 
 Return to [[Testing Scripts]]
