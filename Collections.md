@@ -69,6 +69,7 @@
 
 * https://github.com/psu-stewardship/scholarsphere/issues/665
 * https://github.com/psu-stewardship/scholarsphere/issues/995
+* https://github.com/psu-stewardship/scholarsphere/issues/1172
 
 ## Last Tested
 
@@ -79,6 +80,7 @@ Enter the date, your name, release number, and the server you're testing.
 * 07/14/2017 - Carolyn Cole - 3.0.5 (qa)
 * 09/21/2017 - M.Tribone -    3.1 (qa-libraries)
 * 01/23/2018 - M.Tribone - 3.3 (staging)
+* 02/21/2018 - Adam Wead - 3.3 (staging)
 
 
 Return to [[Testing Scripts]]
