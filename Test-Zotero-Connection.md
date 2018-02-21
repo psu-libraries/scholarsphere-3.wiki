@@ -59,6 +59,7 @@ Last Tested
 * 09-21-2017 Carolyn Cole (ss-qa-new)
 * 11-16-2017 Carolyn Cole (ss-qa-new)
 * 01-24-2018 Mike Tribone (staging)
+* 02-21-2018 Kieran Etienne (stage)
 
 Known Issues
 --------------
