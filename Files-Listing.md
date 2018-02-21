@@ -65,6 +65,7 @@
 * https://github.com/psu-stewardship/scholarsphere/issues/234
 * https://github.com/psu-stewardship/scholarsphere/issues/235
 * Missing facet: https://github.com/psu-stewardship/scholarsphere/issues/1043
+* Extracted Text and Search https://github.com/psu-stewardship/scholarsphere/issues/1180
 
 ## Last tested
 
@@ -84,5 +85,6 @@
 * 08/21/2017 - Adam Wead (qa)
 * 11/16/2017 - Dan Coughlin (qa)
 * 01/23/2018 - M.Tribone (stage-libraries)
+* 02/21/2018 - M.Tribone (stage-libraries)
 
 Return to [[Testing Scripts]]
