@@ -68,5 +68,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 07/13/2017 - M.Tribone - 3.0.5 (qa-new)
 * 09/21/2017 - M.Tribone - 3.1   (qa-libraries)
 * 01/23/2018 - Adam Wead - 3.3   (staging)
+* 02/21/2018 - Kieran Etienne - 3.3 (stage)
 
 Return to [[Testing Scripts]]
