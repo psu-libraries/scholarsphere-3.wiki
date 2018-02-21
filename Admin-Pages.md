@@ -15,6 +15,7 @@
 
 * https://github.com/psu-stewardship/scholarsphere/issues/889
 * https://github.com/psu-stewardship/scholarsphere/issues/1091
+* https://github.com/psu-stewardship/scholarsphere/issues/1175
 
 ## Last tested
 
@@ -37,5 +38,6 @@
 * 09/21/2017 - Adam Wead (qa)
 * 11/16/2017 - Kieran Etienne (qa)
 * 01/23/2018 - M.Tribone (stage-libraries)
+* 02/21/2018 - Kieran Etienne (stage) SEE #1175
 
 Return to [[Testing Scripts]]
