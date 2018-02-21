@@ -1,13 +1,16 @@
-## Minimal Set of Testing Scripts
-These scripts should be run with every release.
+## Required Testing Scripts
+
+These tests are required and should be run with every major, minor, or patch release.
 
 * [[Upload from My Computer]]
 * [[Upload from Cloud Providers]]
 * [[File View, Edit, and Download]]
 * [[Collections]]
 
-## Full System Testing Scripts
-These should be run for major releases or when the component in the script has been change
+## Additional Testing Scripts
+
+These tests are only required for major releases or when a component in one of the tests has been changed.
+These are always performed in conjunction with the required tests above.
 
 * [[Test Home Page]]
 * [[Google Analytics Integration]]
