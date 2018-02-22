@@ -58,7 +58,7 @@
     * to verify this can be seen by viewing your own profile and under "Highlighted" you will see the Highlighted files.
   * Clicking Transfer Ownership of File goes to transfer ownership page
 
-**Repeat the above tests for each of the listing. Collection Listing has only two actions, Edit and Delete, and three facets Creator, Keyword, and Object Type** 
+**Repeat the above tests for each of the listing. Collection Listing has only two actions, Edit and Delete, and as many facets as Works if they metadata is present. Default facets for Collections are Creator and Object Type** 
 
 ## Known Issues
 
