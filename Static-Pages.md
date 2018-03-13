@@ -14,7 +14,12 @@
       * if you are logged in this should be filled in automatically
     * Enter a subject
     * Enter a message
+    * Click the ReCAPTCHA box
     * Click Send
+  * Test the Contact Form ReCAPTCHA:
+    * Do as above, but **do not** check the ReCAPTCHA box
+    * Click Send
+    * Verify you are redirected back to the form with the flash message: _reCAPTCHA verification failed, please try again._
 * Once sent you will (as tester) receive two emails & a Jira ticket should be created:
   1. Thank you for contacting us
   1. ‘ScholarSphere Contact Form’ copy of form submitted.
