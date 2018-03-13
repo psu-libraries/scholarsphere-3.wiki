@@ -50,3 +50,5 @@ Then run this command:
 ```
 gem install clamav -- --with-clamav-include=/usr/local/Cellar/clamav/0.99.2_1/include --with-clamav-lib=/usr/local/Cellar/clamav/0.99.2_1/lib --with-cppflags=-I/usr/local/opt/openssl/include
 ```
+
+solution found here: https://github.com/eagleas/clamav/issues/8
