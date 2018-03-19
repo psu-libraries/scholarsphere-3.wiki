@@ -61,7 +61,14 @@ The coverage stage runs last as a separate `travis/coverage.sh` script, uploadin
 
 In order to send a complete coverage report to Code Climate, we need to combine the feature and unit test reports. Because files are not saved between stages and jobs, at the end of each test, the coverage report is uploaded to S3 for storage, then the coverage stage downloads both reports and sends a combined one to Code Climate.
 
-The authentication to AWS is accomplished via encrypted environment variables:
+The authentication to AWS is accomplished via encrypted environment variables.
+
+
+Details of the AWS integration can be found in our local documentation.
+
+## Encrypted Environment Variables
+
+Keys used by Travis to upload data to AWS and to send code reports to Code Climate are stored as encrypted variables using the `travis` gem. See [https://docs.travis-ci.com/user/environment-variables/#Defining-encrypted-variables-in-.travis.yml](https://docs.travis-ci.com/user/environment-variables/#Defining-encrypted-variables-in-.travis.yml) for more information.
 
 ``` yaml
 env:
@@ -71,7 +78,7 @@ env:
     - secure: "xxxxxxxxxxx"
 ```
 
-Travis decrypts each of these when it runs. The variables are encrypted using the `travis` gem. See [https://docs.travis-ci.com/user/environment-variables/#Defining-encrypted-variables-in-.travis.yml](https://docs.travis-ci.com/user/environment-variables/#Defining-encrypted-variables-in-.travis.yml) for more information.
+Travis decrypts each of these when it runs. You can see the decrypted variable name (but not the value!) in the log of the job.
 
-Details of the AWS integration can be found in our local documentation.
+
 
