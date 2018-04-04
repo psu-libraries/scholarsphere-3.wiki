@@ -10,7 +10,11 @@ Verify the production `application.yml` has the correct ReCaptcha keys. See [con
 
 ### Solr config
 
-Verify `schema.xml` and `mapping.txt` in production matches master files under `solr/config`. 
+Verify `schema.xml` and `mapping.txt` in production matches master files under `solr/config`.
+
+### Upload Limit
+
+Ensure `application.yml` has a correct setting for `upload_limit`. See [configuration page](http://sites.psu.edu/dltdocs/?p=3521)
 
 ## CAP
 
