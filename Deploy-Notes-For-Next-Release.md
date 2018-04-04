@@ -8,6 +8,10 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 Verify the production `application.yml` has the correct ReCaptcha keys. See [configuration page](http://sites.psu.edu/dltdocs/?p=4084) for more information.
 
+### Solr config
+
+Verify `schema.xml` and `mapping.txt` in production matches master files under `solr/config`. 
+
 ## CAP
 
 `bundle exec cap production deploy BRANCH_NAME=master`
