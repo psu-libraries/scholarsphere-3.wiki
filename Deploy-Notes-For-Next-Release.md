@@ -11,20 +11,10 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps After CAP
 
-Load the workflows
-```
-RAILS_ENV=production bundle exec rake curation_concerns:workflow:load
-```
-
-Create the default admin set
-```
-RAILS_ENV=production bundle exec rake sufia:default_admin_set:create
-```
-
-generate creators and aliases
+reindex aliases
 ```
 RAILS_ENV=production bundle exec rails c
-> Migration::CreatorList.new.to_alias_hash
+> Alias.all.each(&:updaye_index) #todo verify this
 ```
 
 ### Verify
