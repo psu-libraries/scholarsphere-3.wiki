@@ -4,6 +4,9 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
+### ReCaptcha
+
+Verify the production `application.yml` has the correct ReCaptcha keys. See [configuration page](http://sites.psu.edu/dltdocs/?p=4084) for more information.
 
 ## CAP
 
@@ -11,10 +14,14 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps After CAP
 
-reindex aliases
+### Solr Reindexing
+
+Reindex aliases and file sets to enable searching on parts of filenames, and retrieving canonical names
+from aliases.
 ```
 RAILS_ENV=production bundle exec rails c
-> Alias.all.each(&:updaye_index) #todo verify this
+> Alias.all.map(&:update_index)
+> FileSet.all.map(&:update_index)
 ```
 
 ### Verify
