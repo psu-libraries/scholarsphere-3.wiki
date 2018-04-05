@@ -17,12 +17,14 @@
   })();
 </script>
 ```
-     * Check the value being set to 'setAccount' should match the machine below
-        * QA = UA-33252017-3
-        * demo = UA-33252017-4
-        * production = UA-33252017-2
-        * staging = UA-33252017-5
-     * If the account numbers match Google Analytics is setup properly.
+
+Check the value being set to 'setAccount' should match the machine below:
+
+* QA = UA-33252017-3
+* demo = UA-33252017-4
+* production = UA-33252017-2
+* staging = UA-33252017-5
+If the account numbers match, Google Analytics is setup properly.
  
 ## Last Tested
 
