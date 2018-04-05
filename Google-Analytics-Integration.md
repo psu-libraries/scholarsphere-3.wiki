@@ -2,8 +2,9 @@
 * Open the source of the Home Page
   * find gaq
      * you should see javascript simmilar to below
-     ```
-     <!-- Google Analytics -->
+     
+``` js
+<!-- Google Analytics -->
 <script type="text/javascript">
   var _gaq = _gaq || [];
   _gaq.push(['_setAccount', 'UA-33252017-3']);
@@ -15,7 +16,7 @@
     var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
   })();
 </script>
-     ```
+```
      * Check the value being set to 'setAccount' should match the machine below
         * QA = UA-33252017-3
         * demo = UA-33252017-4
