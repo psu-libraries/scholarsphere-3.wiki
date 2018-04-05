@@ -65,6 +65,7 @@
    * Clicking 'Select an action' next to the particular item
    * Checking the box next to the particular item, then clicking 'Edit Selected'
 * Download the work's representative fileset by clicking the 'Download xxx' button under the thumbnail on the right side.
+* Download the work as a zip file by clicking the button under the thumbnail
 * Download one of the work's filesets, either:
    * Clicking the file's thumbnail image or title (loads the file's page) then clicking the 'Download xxx' button
    * Clicking 'Select an action' drop down menu for the particular file, then selecting 'Download'
