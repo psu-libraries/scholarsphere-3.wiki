@@ -1,5 +1,7 @@
 # Upload to SHARE Notify
 
+Note: Not working due to share API change no need to test
+
 ## Upload an eligible file to Scholarsphere
 1. Login using the Log In button at the top right of the page (you should be redirected to your dashboard)
 1. Click ‘Upload’ at the top left of the page
