@@ -99,5 +99,6 @@ You should see a list of your recent activity about deposited works
 * 11/16/2017 - Carolyn Cole (ss-qa-new)
 * 01/23/2018 - Adam Wead (staging)
 * 02/21/2018 - Adam Wead (staging)
+* 04/06/2018 - Carolyn Cole (ss-qa-new)
 
 Return to [[Testing Scripts]]
