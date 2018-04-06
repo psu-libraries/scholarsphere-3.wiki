@@ -35,5 +35,6 @@
 * 11/16/2017 - Kieran Etienne (ss-qa-new)
 * 01/23/2018 - Adam Wead (staging)
 * 02/21/2018 - Adam Wead (staging)
+* 04/05/2018 - Adam Wead - 3.4 (qa)
 
 Return to [[Testing Scripts]]
