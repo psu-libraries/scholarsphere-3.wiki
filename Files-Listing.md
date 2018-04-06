@@ -65,7 +65,7 @@
 * https://github.com/psu-stewardship/scholarsphere/issues/234
 * https://github.com/psu-stewardship/scholarsphere/issues/235
 * Missing facet: https://github.com/psu-stewardship/scholarsphere/issues/1043
-* Extracted Text and Search https://github.com/psu-stewardship/scholarsphere/issues/1180
+* Searching extracted text within My Works https://github.com/psu-stewardship/scholarsphere/issues/1231
 
 ## Last tested
 
