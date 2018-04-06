@@ -15,7 +15,7 @@
   * to test that you changes were applied search for the term you just added and make sure all you files are found
 * Test the Collaborators Tab
   * Change to Penn State Visibility
-    * go back to My Files
+    * go back to My Works
     * verify changes were applied to all 3 files
   * Open a new batch edit page with the same three files
     * add an additional user with View/Download permissions and click "Save"
