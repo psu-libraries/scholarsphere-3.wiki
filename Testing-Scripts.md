@@ -24,7 +24,10 @@ These are always performed in conjunction with the required tests above.
 * [[Editing Multiple Works]]
 * [[User Profile]]
 * [[Dashboard]]
-* [[Upload to SHARE Notify (Not working due to share API change no need to test)]]
+
+### Disabled Tests
+
+* [[Upload to SHARE Notify]]
 * [[Test Zotero Connection]]
 
 ## Sanity Checks
