@@ -28,8 +28,8 @@ Reindex aliases and file sets to enable searching on parts of filenames, and ret
 from aliases.
 ```
 RAILS_ENV=production bundle exec rails c
-> Alias.all.map(&:update_index)
-> FileSet.all.map(&:update_index)
+> s2time = DateTime.now; ActiveFedora::SolrService.query("*:*", fq: "has_model_ssim:Alias", rows: 1000000, fl: ['id']).each { |hit| ActiveFedora::Base.find(hit.id).update_index rescue puts "error with #{hit.id}" }; e2time = DateTime.now
+> # Not doing this now... FileSet.all.map(&:update_index)
 ```
 
 ### Verify
