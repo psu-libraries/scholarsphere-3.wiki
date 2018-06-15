@@ -4,12 +4,12 @@
 * Edit the URL to add admin/queues
  * You should see:  Page Not Found
 * Edit the URL to be admin/stats
- * You should see - Page Not Found
-* 'Log in' using the login button at the top of the page
+ * You should see - WebAccess Login Screen
+* 'Log in' using the login screen
 * Edit the URL to add admin/queues
   * You should see:  a lists of queues including audit, batch update ...
 * Edit the URL to be admin/stats
-  * You should see:  Statistics for Scholarsphere
+  * You should see:  Error Page until stats are fixed
 
 ## Known Issues
 
@@ -39,6 +39,7 @@
 * 01/23/2018 - M.Tribone (stage-libraries)
 * 02/21/2018 - Kieran Etienne (stage) SEE #1175
 * 04/05/2018 - Adam Wead - 3.4 (qa)
+* 06/15/2018 - M.Tribone - 3.5 (qa)
 
 
 Return to [[Testing Scripts]]
