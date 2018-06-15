@@ -21,7 +21,6 @@
 
 ## Known Issues
 * https://github.com/psu-stewardship/scholarsphere/issues/742
-* https://github.com/psu-stewardship/scholarsphere/issues/587
 * https://github.com/psu-stewardship/scholarsphere/issues/1179
 
 ## Test History
@@ -36,5 +35,6 @@
 * 01/23/2018 - Adam Wead (staging)
 * 02/21/2018 - Adam Wead (staging)
 * 04/05/2018 - Adam Wead - 3.4 (qa)
+* 06/15/2018 - Adam Wead - 3.5 (qa)
 
 Return to [[Testing Scripts]]
