@@ -1,9 +1,8 @@
 * Upload a work or edit an existing one
-* Tag the work with a unique identifier tag (I used "zzz")
+* Add a keyword to the work with a unique identifier (I used "zzz")
 
 * Create a collection or edit an existing one
 * Tag the collection with a unique identifier tag (I used "zzz")
-  * (ScholarSphere 2.0 restriction only) Keep in mind you cannot actually set a tag on collections, type "zzz" into the description.
 * (SS 3.0) Add a keyword with "zzz"
 
 * From the homepage, use the search bar to search for your unique identifier tag ("zzz")
