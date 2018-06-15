@@ -37,5 +37,6 @@
 * 01/23/2018 - Adam Wead (staging)
 * 02/21/2018 - Adam Wead (staging)
 * 04/05/2018 - Adam Wead - 3.4 (qa)
+* 06/15/2018 - M.Tribone - 3.5 (qa)
 
 Return to [[Testing Scripts]]
