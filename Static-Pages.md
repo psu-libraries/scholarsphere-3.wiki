@@ -32,6 +32,8 @@
   * Information Technology Services
   * Accessibility
 
+## Known Issues
+* https://github.com/psu-stewardship/scholarsphere/issues/1175
 
 ## Last Tested:
 
