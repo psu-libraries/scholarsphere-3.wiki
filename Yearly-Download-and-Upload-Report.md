@@ -1,4 +1,9 @@
-Each year we are asked to get the numbers for how many files were deposited into ScholarSphere and how many downloads occured.
+Each year we are asked to get the numbers for how many files were deposited into ScholarSphere and how many downloads occurred.
+
+To get the uploaded Objects run
+```
+https://<server name>/<solr endpoint>/collection1/select?q=date_uploaded_dtsi%3A%5B2016-07-01T00%3A00%3A00Z+TO+2017-07-01T23%3A59%3A59Z%5D&fq=has_model_ssim%3AGenericWork&wt=json&indent=true
+```
 
 To get the uploaded files run
 ```
