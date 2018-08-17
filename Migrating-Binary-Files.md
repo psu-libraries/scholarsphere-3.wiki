@@ -14,7 +14,8 @@ to:
 Turn off Tomcat authentication by commenting out the security constraint in
 /var/lib/tomcat/webapps/SStestFedora/WEB-INF/web.xml
 
-        <!-- Uncomment section below to enable Basic-Authentication
+        <!-- Uncomment section below to enable Basic-Authentication -->
+        <!--
         <security-constraint>
                 <web-resource-collection>
                         <web-resource-name>Fedora4</web-resource-name>
@@ -39,5 +40,4 @@ Turn off Tomcat authentication by commenting out the security constraint in
         <login-config>
                 <auth-method>BASIC</auth-method>
                 <realm-name>fcrepo</realm-name>
-        </login-config>
--->
+        </login-config> -->
