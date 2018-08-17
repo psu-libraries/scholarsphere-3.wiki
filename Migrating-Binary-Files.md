@@ -1,6 +1,6 @@
 # Migrating Binary Files
 
-Turn off Fedora authentication by changing the authentication provider in 
+Bypass Fedora authentication by changing the authentication provider in 
 /etc/fcrepo/repository.json
 
 change:
