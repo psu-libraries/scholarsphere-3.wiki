@@ -1,17 +1,17 @@
 # Migrating Binary Files
 
-Turn off Fedora authentication by changing the authentication provider
-***
+Turn off Fedora authentication by changing the authentication provider in 
 /etc/fcrepo/repository.json
 
-31c31
-< 			{ "classname" : "org.fcrepo.auth.common.ServletContainerAuthenticationProvider" }
----
-> 			{ "classname" : "org.fcrepo.auth.common.BypassSecurityServletAuthenticationProvider" }
+change:
+{ "classname" : "org.fcrepo.auth.common.ServletContainerAuthenticationProvider" }
 
+to:
+{ "classname" : "org.fcrepo.auth.common.BypassSecurityServletAuthenticationProvider" }
 
-Turn off Tomcat authentication by commenting out the security constraint
 ***
+
+Turn off Tomcat authentication by commenting out the security constraint in
 /var/lib/tomcat/webapps/SStestFedora/WEB-INF/web.xml
 
         <!-- Uncomment section below to enable Basic-Authentication
