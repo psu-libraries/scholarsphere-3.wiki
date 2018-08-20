@@ -44,9 +44,11 @@ to:
 
 ***
 
-## Alter Database Collation
+## Alter Database Collation (needs to be done before loading database)
 
 > ALTER DATABASE ssfedoratest CHARACTER SET utf8 COLLATE utf8_bin;
+
+### Make sure collation is correct
 
 > SELECT CONCAT('ALTER TABLE ', table_name, ' CHARACTER SET utf8 COLLATE utf8_bin;') FROM information_schema.TABLES AS T, information_schema.`COLLATION_CHARACTER_SET_APPLICABILITY` AS C WHERE C.collation_name = T.table_collation AND T.table_schema = 'ssfedoratest' AND ( C.CHARACTER_SET_NAME != 'utf8' OR C.COLLATION_NAME != 'utf8_bin' ) INTO OUTFILE '/tmp/alter-tables-collation.sql';
 
