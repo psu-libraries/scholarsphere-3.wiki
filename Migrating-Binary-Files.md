@@ -1,6 +1,6 @@
 # Migrating Binary Files
 
-Bypass Fedora authentication by changing the authentication provider in 
+## Bypass Fedora authentication by changing the authentication provider in 
 /etc/fcrepo/repository.json
 
 change:
@@ -11,7 +11,7 @@ to:
 
 ***
 
-Turn off Tomcat authentication by commenting out the security constraint in
+## Turn off Tomcat authentication by commenting out the security constraint in
 /var/lib/tomcat/webapps/SStestFedora/WEB-INF/web.xml
 
         <!-- Uncomment section below to enable Basic-Authentication -->
@@ -41,3 +41,16 @@ Turn off Tomcat authentication by commenting out the security constraint in
                 <auth-method>BASIC</auth-method>
                 <realm-name>fcrepo</realm-name>
         </login-config> -->
+
+***
+
+## Alter Database Collation
+
+> ALTER DATABASE ssfedoratest CHARACTER SET utf8 COLLATE utf8_bin;
+
+> SELECT CONCAT('ALTER TABLE ', table_name, ' CHARACTER SET utf8 COLLATE utf8_bin;') FROM information_schema.TABLES AS T, information_schema.`COLLATION_CHARACTER_SET_APPLICABILITY` AS C WHERE C.collation_name = T.table_collation AND T.table_schema = 'ssfedoratest' AND ( C.CHARACTER_SET_NAME != 'utf8' OR C.COLLATION_NAME != 'utf8_bin' ) INTO OUTFILE '/tmp/alter-tables-collation.sql';
+
+> SELECT default_collation_name
+FROM information_schema.schemata S
+WHERE schema_name = (SELECT DATABASE()
+FROM DUAL);
