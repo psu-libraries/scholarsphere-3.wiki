@@ -69,16 +69,16 @@ Results are taken from `time` commands during the rspec execution and represent 
 
 | Before Migration (baseline) | Aug. 27  |
 | --------------------------- | -------- | 
-| 240.02                      | 118.89   | 
+| 240.02 s                    | 118.89 s | 
 
 ### Local Uploads
 
 | Before Migration (baseline) | Aug. 27  |
 | --------------------------- | -------- | 
-| 26.36                       | 29.19    | 
+| 26.36 s                     | 29.19 s  | 
 
 
 ### Local Uploads with Resque
 | Before Migration (baseline) | Aug. 27  |
 | --------------------------- | -------- | 
-| 151.09                      | 110.69   | 
+| 151.09 s                    | 110.69 s | 
