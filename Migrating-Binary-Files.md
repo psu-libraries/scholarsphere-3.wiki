@@ -63,6 +63,8 @@ to:
 
 ## Benchmarks
 
+Results are taken from `time` commands during the rspec execution and represent the elapsed time in seconds for the test to complete.
+
 ### Solr Queries
 
 | Before Migration (baseline) | Aug. 27  |
