@@ -61,8 +61,12 @@
 * [[Deployment environments]]
 
 ## Migrations
+* [[Migrating to 1.5]]
 * [[Fedora4 Migration]]
-
+* [[Fedora 3 to Fedora 4 Migration]]
+* [[Migrate Redis via Replication]]
+* [[Migrating Redis]]
+* [[Migrating Binary Files]]
 
 ## Troubleshooting
 * [[Restart Tomcat & Troubleshooting Tomcat Applications]]
