@@ -46,17 +46,17 @@ to:
 
 * Alter Database Collation (needs to be done before loading database)
 
-    ALTER DATABASE ssfedoratest CHARACTER SET utf8 COLLATE utf8_bin;
+      ALTER DATABASE ssfedoratest CHARACTER SET utf8 COLLATE utf8_bin;
 
 * Make sure collation is correct
 
-    SELECT DISTINCT C.collation_name, T.table_name
-    FROM information_schema.tables AS T,
-    information_schema.`collation_character_set_applicability` AS C
-    WHERE C.collation_name = T.table_collation
-    AND T.table_schema = DATABASE();
+      SELECT DISTINCT C.collation_name, T.table_name
+      FROM information_schema.tables AS T,
+      information_schema.`collation_character_set_applicability` AS C
+      WHERE C.collation_name = T.table_collation
+      AND T.table_schema = DATABASE();
 
-    SELECT default_collation_name
-    FROM information_schema.schemata S
-    WHERE schema_name = (SELECT DATABASE()
-    FROM DUAL);
+      SELECT default_collation_name
+      FROM information_schema.schemata S
+      WHERE schema_name = (SELECT DATABASE()
+      FROM DUAL);
