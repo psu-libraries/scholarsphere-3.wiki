@@ -60,3 +60,23 @@ to:
       FROM information_schema.schemata S
       WHERE schema_name = (SELECT DATABASE()
       FROM DUAL);
+
+## Benchmarks
+
+### Solr Queries
+
+| Before Migration (baseline) | Aug. 27  |
+| --------------------------- | -------- | 
+| 240.02                      | 118.89   | 
+
+### Local Uploads
+
+| Before Migration (baseline) | Aug. 27  |
+| --------------------------- | -------- | 
+| 26.36                       | 29.19    | 
+
+
+### Local Uploads with Resque
+| Before Migration (baseline) | Aug. 27  |
+| --------------------------- | -------- | 
+| 151.09                      | 110.69   | 
