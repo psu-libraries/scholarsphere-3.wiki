@@ -1,18 +1,20 @@
 # Migrating Binary Files
 
-## Bypass Fedora authentication by changing the authentication provider in 
-/etc/fcrepo/repository.json
+## Setup
+
+* Bypass Fedora authentication by changing the authentication provider in `/etc/fcrepo/repository.json`
 
 change:
-{ "classname" : "org.fcrepo.auth.common.ServletContainerAuthenticationProvider" }
+
+    { "classname" : "org.fcrepo.auth.common.ServletContainerAuthenticationProvider" }
 
 to:
-{ "classname" : "org.fcrepo.auth.common.BypassSecurityServletAuthenticationProvider" }
+    
+    { "classname" : "org.fcrepo.auth.common.BypassSecurityServletAuthenticationProvider" }
 
-***
 
-## Turn off Tomcat authentication by commenting out the security constraint in
-/var/lib/tomcat/webapps/SStestFedora/WEB-INF/web.xml
+* Turn off Tomcat authentication by commenting out the security constraint in
+`/var/lib/tomcat/webapps/SStestFedora/WEB-INF/web.xml`
 
         <!-- Uncomment section below to enable Basic-Authentication -->
         <!--
@@ -42,21 +44,19 @@ to:
                 <realm-name>fcrepo</realm-name>
         </login-config> -->
 
-***
+* Alter Database Collation (needs to be done before loading database)
 
-## Alter Database Collation (needs to be done before loading database)
+    > ALTER DATABASE ssfedoratest CHARACTER SET utf8 COLLATE utf8_bin;
 
-> ALTER DATABASE ssfedoratest CHARACTER SET utf8 COLLATE utf8_bin;
+* Make sure collation is correct
 
-### Make sure collation is correct
+    > SELECT DISTINCT C.collation_name, T.table_name
+    FROM information_schema.tables AS T,
+    information_schema.`collation_character_set_applicability` AS C
+    WHERE C.collation_name = T.table_collation
+    AND T.table_schema = DATABASE();
 
-> SELECT DISTINCT C.collation_name, T.table_name
-FROM information_schema.tables AS T,
-information_schema.`collation_character_set_applicability` AS C
-WHERE C.collation_name = T.table_collation
-AND T.table_schema = DATABASE();
-
-> SELECT default_collation_name
-FROM information_schema.schemata S
-WHERE schema_name = (SELECT DATABASE()
-FROM DUAL);
+    > SELECT default_collation_name
+    FROM information_schema.schemata S
+    WHERE schema_name = (SELECT DATABASE()
+    FROM DUAL);
