@@ -73,6 +73,8 @@
 * [[MySQL Dump]]
 * [[Replacing content in a version]]
 
-## Test Scripts
+## Testing
 
 * [[Testing Scripts]]
+* [[Benchmarks]]
+
