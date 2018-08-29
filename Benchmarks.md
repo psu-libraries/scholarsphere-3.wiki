@@ -94,4 +94,4 @@ Results from each of the tests. This is the timing reported by RSpec when execut
 | Date     | System     | Release | Browser | Solr Queries | Local Upload | Cloud Upload |
 | -------- | ---------- | ------- | ------- | ------------ | ------------ | ------------ |
 | 08/29/18 | Production | 3.5     | chrome  | 2' 28.4"     | 3' 42.2"     | 3' 41.4"     |    
-| 08/29/18 | Production | 3.5     | firefox | 2' 32.9"     | | |
+| 08/29/18 | Production | 3.5     | firefox | 2' 32.9"     | 3' 06.0"     | 3' 49.2" |
