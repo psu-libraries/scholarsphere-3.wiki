@@ -68,6 +68,8 @@ browsers, or run in a head-"full" state to watch the browser interaction. The va
     BENCHMARK_HEADLESS="[true|false]"
     BENCHMARK_BROWSER="[chrome|firefox]"
 
+Note: The browser variable only applies to upload tests. The Solr query test uses both Firefox and Chrome.
+
 Example 1: Running in a non-headless state:
 
     BENCHMARK_HEADLESS="false" bundle exec rspec spec/[etc]
