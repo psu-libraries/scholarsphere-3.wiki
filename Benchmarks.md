@@ -87,7 +87,7 @@ Then, run your tests in another terminal window and refer to the log during the 
 
 ## Reporting
 
-Results from each of the tests:
+Results from each of the tests. This is the timing reported by RSpec when executing each test.
 
 | Date | System | Release | Browser | Solr Queries | Local Upload | Cloud Upload |
 | ---- | ------ | ------- | ------- | ------------ | ------------ | ------------ |
