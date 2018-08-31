@@ -1,1 +1,0 @@
-Beanchmark instrcutions can be found at the benchmark [Readme](https://github.com/psu-stewardship/scholarsphere/tree/develop/benchmark).
