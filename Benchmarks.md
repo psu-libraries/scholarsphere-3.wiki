@@ -95,7 +95,7 @@ Results from each of the tests. This is the timing reported by RSpec when execut
 | -------- | ---------- | ------- | ------- | ------------ | ------------ | ------------ | ----- |
 | 08/29/18 | Production | 3.5     | chrome  | 2' 28.4"     | 3' 42.2"     | 3' 41.4"     |       |
 | 08/29/18 | Production | 3.5     | firefox | 2' 32.9"     | 3' 06.0"     | 3' 49.2"     |       |
-| 08/30/18 | QA         | [a39db9f](https://github.com/psu-stewardship/scholarsphere/commit/a39db9fbe80c4e2df4a810c36f2c14fcad46e572) | chrome   | 1' 45.7" | 7' 29" | 5" 43" | With IPV6 enabled; master branch had similar timings |
-| 08/30/18 | QA         | [a39db9f](https://github.com/psu-stewardship/scholarsphere/commit/a39db9fbe80c4e2df4a810c36f2c14fcad46e572) | firefox  | 1' 54.1" | 7' 42" | 5' 37"     | With IPV6 enabled |
-| 08/31/18 | QA | 3.5     | chrome  | 1' 50.1" | 3' 14.6" | 4' 11.9" | With IPV6 disabled |  
-| 08/31/18 | QA | 3.5     | firefox | 2' 4.8"  | 3' 10.8" | 4' 8.5"   | With IPV6 disabled |
+| 08/30/18 | QA         | [a39db9f](https://github.com/psu-stewardship/scholarsphere/commit/a39db9fbe80c4e2df4a810c36f2c14fcad46e572) | chrome   | 1' 45.7" | 7' 29" | 5" 43" | master branch had similarly slow timings |
+| 08/30/18 | QA         | [a39db9f](https://github.com/psu-stewardship/scholarsphere/commit/a39db9fbe80c4e2df4a810c36f2c14fcad46e572) | firefox  | 1' 54.1" | 7' 42" | 5' 37"     | |
+| 08/31/18 | QA | 3.5     | chrome  | 1' 50.1" | 3' 14.6" | 4' 11.9" | With updated IPV6 firewall rules |  
+| 08/31/18 | QA | 3.5     | firefox | 2' 4.8"  | 3' 10.8" | 4' 8.5"   | With updated IPV6 firewall rules |
