@@ -5,7 +5,9 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 ## Steps Before CAP
 
 ### Prep for External Files migration
-1. Ensure the expected environment variables are set in the `application.yml` file on the relevant server:
+1. Ensure the expected environment variables are set in the `application.yml` file on the relevant server: 
+
+   **Note:** Double check the expected values for the server you're migrating. The below values are from `dce-fedora.vmhost.psu.edu`
 ```
   REPOSITORY_FILESTORE: '/opt/heracles/binaries'
   REPOSITORY_FILESTORE_HOST: 'https://dce-fedora.vmhost.psu.edu/binaries'
