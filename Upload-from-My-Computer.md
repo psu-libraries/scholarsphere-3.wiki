@@ -74,5 +74,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 06/15/2018 - M.Tribone - 3.5 (qa)
 * 06/21/2018 - K. Etienne - 3.5 (prod)
 * 07/18/2018 - K. Etienne - 3.5 (prod)
+* 09/05/2018 - A. Wead, M.Tribone - 3.6 (dce)
 
 Return to [[Testing Scripts]]
