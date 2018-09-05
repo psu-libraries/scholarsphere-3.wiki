@@ -8,10 +8,10 @@ Test uploading 4 images or different files:
   * should be under ‘My Dashboard’ heading with an icon 
 * Fill in required descriptions (Title, Creator, Keywords, Rights, Abstract or Summary, and Resource Type)
   * Check that the rights section does *not* have a default license
-  * Check that the creator is set to your name  (Last Name, First Name format)
+  * Check that the creator is set to your name  (Given Name, Last Name, Display Name format)
 * Click on Show additional Fields
-  * should see 9 additional fields
-  * Subject, Language and Location should show auto completes
+  * should see 9 additional fields(10 fields if an admin)
+  * Subject, Language and Based Near should show auto completes
 * Click on the ‘Files’ tab
 * Click ‘Add Files’ and navigate to the files to be uploaded
   * choose a few files of different formats (images, PDFs, word docs, binaries)
@@ -31,7 +31,7 @@ Test uploading 4 images or different files:
   * you should see the saving progress bar and be redirected to 'Work Show Page' screen
   * you should see the message "Uploading in progress" under Items
   * you should also see your work under "My Works" OR "Shared with Me" if uploaded on behalf of someone else 
-  * you should also see your work in the recently uploaded on the home page  
+  * you should also see your work in the "Recent Additions" on the home page  
 
 ## Testing Works
 
