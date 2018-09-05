@@ -99,3 +99,5 @@ Results from each of the tests. This is the timing reported by RSpec when execut
 | 08/30/18 | QA         | [a39db9f](https://github.com/psu-stewardship/scholarsphere/commit/a39db9fbe80c4e2df4a810c36f2c14fcad46e572) | firefox  | 1' 54.1" | 7' 42" | 5' 37"     | |
 | 08/31/18 | QA | 3.5     | chrome  | 1' 50.1" | 3' 14.6" | 4' 11.9" | With updated IPV6 firewall rules |  
 | 08/31/18 | QA | 3.5     | firefox | 2' 4.8"  | 3' 10.8" | 4' 8.5"   | With updated IPV6 firewall rules |
+| 09/05/18 | DCE | [829bc2e](https://github.com/psu-stewardship/scholarsphere/commit/829bc2e8a06137e3d9a8d284ad1cc3fa49c31cbc) | chrome | 1' 53.6 |
+| 09/05/18 | DCE | [829bc2e](https://github.com/psu-stewardship/scholarsphere/commit/829bc2e8a06137e3d9a8d284ad1cc3fa49c31cbc) | firefox | 1' 52.0 |
