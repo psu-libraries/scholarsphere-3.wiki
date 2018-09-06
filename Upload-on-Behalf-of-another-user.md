@@ -2,8 +2,8 @@
 
 * Login using the Log In button at the top right of the page
   * should be redirected to your dashboard
-* Click ‘Upload’ ('Create Work' for SS-3.X) at the top left (right) of the page
-  * should be on the ‘My Computer’ ('Metadata' for SS-3.X) tab 
+* Click ‘Create Work'  at the top right of the page
+  * should be on the ‘Metadata' tab 
   * you should see a 'On Behalf of' selection box
 * choose a user besides yourself from the 'On Behalf of' selection box
 * Agree to the ScholarSphere’s Deposit Agreement
