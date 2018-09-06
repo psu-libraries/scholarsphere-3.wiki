@@ -16,6 +16,11 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 ### Migration
 
 ### Prep for External Files migration
+1. Kill resolrize
+
+   1. Find pid on resque
+   1. kill it on the ss-jobs-qa
+
 1. Ensure the expected environment variables are set in the `application.yml` file on the relevant server: 
 
    **Note:** Double check the expected values for the server you're migrating. The below values are from `dce- 
