@@ -42,17 +42,18 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Run one of the files through
    ```
    RAILS_ENV=production bundle exec rails c
-       ExternalFilesConversion.new(GenericWork).convert(id: "<need id>")
+       ExternalFilesConversion.new(GenericWork).convert(id: "6hd76rz936")
    ```
 
 1. Ensure that file migrated properly
-   ```
-  
-   ```
+   1. look in the binary directory to make sure the file exists
+   1. Got to the uri in ScholarSphere
+   1. Download the file individually
+   1. Download the work as a zip 
 
 1. Run the rest of the migration (may need to run them individually)
    ```
-    RAILS_ENV=production bundle exec rake scholarsphere:external_files:internal_to_external_files
+    time RAILS_ENV=production bundle exec rake scholarsphere:external_files:internal_to_external_files
    ```
 
 1. Test migration
