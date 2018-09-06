@@ -36,7 +36,7 @@
   * you should get redirected to http://www.work.psu.edu/ldap/#update
   * click the back button
 * Click Manage UMG button
-  * you should get redirected to https://umg.its.psu.edu/index.cgi
+  * you should get redirected to https://accounts.psu.edu/account-management-ui/
   * click the back button
 * Click ? icons to make sure displays come up.
 * Add Facebook, Twitter, LinkedIn accounts
