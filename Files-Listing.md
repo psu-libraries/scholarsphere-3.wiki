@@ -88,5 +88,6 @@
 * 02/21/2018 - M.Tribone (stage-libraries)
 * 04/05/2018 - Adam Wead - 3.4 (qa)
 * 06/15/2018 - M.Tribone - 3.5 (qa)
+* 09/06/2018 - Carolyn Cole (dce-fedora)
 
 Return to [[Testing Scripts]]
