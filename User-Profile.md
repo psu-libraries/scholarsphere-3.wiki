@@ -63,20 +63,6 @@
 * Check to make sure directory information is also showing any relevant profile information such as Facebook, LinkedIn, or Twitter.
 * Check links in directory info
 * Click on the 'Edit your Profile' in the top right corner
-* Change your profile picture
-  * Click on the 'Browse' button
-    * a file selection window should pop up
-  * choose a file
-  * Click 'Open'
-  * Click on 'Save Profile'
-    * you should be redirected to your profile page
-    * you should see you picture in the top left corner
-* Delete your profile picture
-  * Click on the 'Edit your Profile' in the top right corner
-  * check the box next to 'Delete profile picture'
-  * Click on 'Save Profile'
-    * you should be redirected to your profile page
-    * you should see the default person icon in the top right corner
 * Update something in LDAP (on www.work.psu.edu)
 * Refreshing your directory information
   * Click on the 'Edit your Profile' in the top right corner
