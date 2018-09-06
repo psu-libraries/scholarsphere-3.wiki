@@ -4,17 +4,6 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-### Prep for External Files migration
-1. Ensure the expected environment variables are set in the `application.yml` file on the relevant server: 
-
-   **Note:** Double check the expected values for the server you're migrating. The below values are from `dce-fedora.vmhost.psu.edu`
-```
-  REPOSITORY_FILESTORE: '/opt/heracles/binaries'
-  REPOSITORY_FILESTORE_HOST: 'https://dce-fedora.vmhost.psu.edu/binaries'
-  REPOSITORY_EXTERNAL_FILES: 'true'
-```
-
-2. (Optional) You can also set a location for the migration log and the migration error log by setting `REPOSITORY_MIGRATION_LOG` and `REPOSITORY_MIGRATION_ERROR_LOG`. If you do not set these explicitly, the application will use `Rails.root.join('log', "external_files_conversion_#{TIMESTAMP}` and `external_files_conversion_errors_#{TIMESTAMP}`
 
 
 
@@ -23,6 +12,55 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 `bundle exec cap production deploy BRANCH_NAME=master`
 
 ## Steps After CAP
+
+### Migration
+
+### Prep for External Files migration
+1. Ensure the expected environment variables are set in the `application.yml` file on the relevant server: 
+
+   **Note:** Double check the expected values for the server you're migrating. The below values are from `dce- 
+ fedora.vmhost.psu.edu`
+  ```
+    REPOSITORY_FILESTORE: '/opt/heracles/binaries'
+    REPOSITORY_FILESTORE_HOST: 'https://dce-fedora.vmhost.psu.edu/binaries'
+    REPOSITORY_EXTERNAL_FILES: 'true'
+  ```
+
+1. (Optional) You can also set a location for the migration log and the migration error log by setting `REPOSITORY_MIGRATION_LOG` and `REPOSITORY_MIGRATION_ERROR_LOG`. If you do not set these explicitly, the application will use `Rails.root.join('log', "external_files_conversion_#{TIMESTAMP}` and `external_files_conversion_errors_#{TIMESTAMP}`
+
+
+1. create the lists of ids (unnecessary unless we are running them individually)
+   ```
+   RAILS_ENV=production bundle exec rake scholarsphere:external_files:create_lists
+   ```
+
+1. Run one of the files through
+   ```
+   RAILS_ENV=production bundle exec rails c
+       ExternalFilesConversion.new(GenericWork).convert(id: "<need id>")
+   ```
+
+1. Ensure that file migrated properly
+   ```
+  
+   ```
+
+1. Run the rest of the migration (may need to run them individually)
+   ```
+    RAILS_ENV=production bundle exec rake scholarsphere:external_files:internal_to_external_files
+   ```
+
+1. Test migration
+   ```
+   ```
+
+1. Evaluate errors
+   ```
+     RAILS_ENV=production bundle exec rails c
+     ExternalFilesConversion.new(GenericWork).convert(file: "/path/to/pidfile.txt")
+   ```
+
+Done!
 
 ## Cleanup
 1. Merge release branch back into develop and delete release branch
