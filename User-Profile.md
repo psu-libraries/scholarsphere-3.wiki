@@ -73,7 +73,7 @@
 
 ## Known Issues
 
-[#802 Can't upload avatar pictures](https://github.com/psu-stewardship/scholarsphere/issues/802)
+https://github.com/psu-stewardship/scholarsphere/issues/1399
 
 ## Last tested
 
