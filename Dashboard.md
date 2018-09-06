@@ -81,6 +81,8 @@ You should see a list of your recent activity about deposited works
     * Click the back button
   * If you have open transfers you can accept or decline the transfers form this panel
   
+## Known issues
+* https://github.com/psu-stewardship/scholarsphere/issues/1398
 
 ## Last Tested
 * 01/11/2016 - Adam Wead
@@ -101,5 +103,6 @@ You should see a list of your recent activity about deposited works
 * 02/21/2018 - Adam Wead (staging)
 * 04/06/2018 - Carolyn Cole (ss-qa-new)
 * 06/15/2018 - Adam Wead - 3.5 (qa)
+* 09/06/2018 - Carolyn Cole (dce-fedora)
 
 Return to [[Testing Scripts]]
