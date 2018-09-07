@@ -14,3 +14,9 @@ To get the Downloads run
 ```
 FileDownloadStat.where(date: DateTime.parse('2016-07-01')..DateTime.parse('2017-07-01')).reduce(0){|sum, fds| sum+ fds.downloads}
 ```
+
+To get the total size of uploads:
+
+    > results = ActiveFedora::SolrService.query("date_uploaded_dtsi:[2017-07-01T00:00:00Z TO 2018-06-30T23:59:59Z]", fq: "has_model_ssim:FileSet", fl:["file_size_lts"], rows: 10000)
+    > results.map { |hit| hit["file_size_lts"] }.compact.inject(0){|sum,x| sum + x }
+
