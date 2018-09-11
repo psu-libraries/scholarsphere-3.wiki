@@ -10,8 +10,8 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  run brew doctor 
   1. you might need to make sure you own the `/usr/local/` folder so that you don't need to sudo when using brew or bundler. To do this, run the following: `sudo chown -R your_user_name:staff /usr/local/`
   2. and you also might need to `chown -R your_user_name:staff /Library/Caches/Homebrew/`
-1.  Install Git by following step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
-1.  Configure Git by follow step 5 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-5)
+1.  Install Git by following step 3 ( https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-3)
+1.  Configure Git by follow step 4 ( http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-4)
 1.  Run Steps to install RBenv (https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x)
 1.  set up your git ssh key by following the steps here: https://help.github.com/articles/generating-ssh-keys
 1.  run `git clone git@github.com:psu-stewardship/scholarsphere.git`
