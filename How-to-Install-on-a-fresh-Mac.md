@@ -37,7 +37,6 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
   ``` 
 
 1.  run `freshclam`
-1.  run `brew install mysql`
 1.  run `mkdir -p ~/Library/LaunchAgents`
 1.  run `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
 1.  run `mysql -uroot`
