@@ -52,7 +52,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  run `brew install imagemagick --with-ghostscript --with-x11 --with-tiff --with-jp2`
 1.  run `brew install ffmpeg --with-tools --with-fdk-aac --with-libvorbis --with-libvpx`
 1.  run `brew install fits`
-1.  mark fits.sh as executable `chmod u+x /usr/local/fits-0.6.2/fits.sh`
+1.  mark fits.sh as executable `chmod u+x /usr/local/Cellar/fits/1.2.1/bin/fits.sh`
 1.  add the path to fits in your PATH
 1.  download and install LibreOffice from http://www.libreoffice.org/download/libreoffice-fresh/  LibreOffice is only needed if you want to generate thumbnails for Microsoft Office documents (.docx, .pptx, et cetera.)
 1.  add the path to "soffice" to your PATH (typically under `/Applications/LibreOffice.app/Contents/MacOS/`) 
