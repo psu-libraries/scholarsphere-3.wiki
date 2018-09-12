@@ -31,8 +31,8 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  create configuration files for freshclam
 
   ```
-  cp /usr/local/etc/freshclam.conf.sample /usr/local/etc/freshclam.conf
-  cp /usr/local/etc/clamd.conf.sample /usr/local/etc/clamd.conf
+  cp /usr/local/etc/clamav/freshclam.conf.sample /usr/local/etc/clamav/freshclam.conf
+  cp /usr/local/etc/clamav/clamd.conf.sample /usr/local/etc/clamav/clamd.conf
   perl -pi -e 's/^/#/ if /^Example/' /usr/local/etc/freshclam.conf
   ``` 
 
