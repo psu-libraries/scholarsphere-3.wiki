@@ -55,7 +55,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  mark fits.sh as executable `chmod u+x /usr/local/Cellar/fits/1.2.1/bin/fits.sh`
 1.  run `fits.sh -h` from the command line and see a help message to ensure FITS is properly installed
 1.  add the full fits.sh path to your PATH (e.g., in your .bash_profile)
-1.  download and install LibreOffice from http://www.libreoffice.org/download/libreoffice-fresh/  LibreOffice is only needed if you want to generate thumbnails for Microsoft Office documents (.docx, .pptx, et cetera.)
+1.  run `brew cask install libreoffice` LibreOffice is only needed if you want to generate thumbnails for Microsoft Office documents (.docx, .pptx, et cetera.)
 1.  add the path to "soffice" to your PATH (typically under `/Applications/LibreOffice.app/Contents/MacOS/`) 
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
 1.  install bundler `gem install bundler` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `bundle install` on the next step)
