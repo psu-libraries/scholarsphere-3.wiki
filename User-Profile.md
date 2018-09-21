@@ -98,5 +98,6 @@
 * 04/06/2018 - Carolyn Cole (qa)
 * 06/15/2018 - Adam Wead (qa)
 * 09/06/2018 - Carolyn Cole (dce-fedora)
+* 09/21/2018 - Adam Wead (qa)
 
 Return to [[Testing Scripts]]
