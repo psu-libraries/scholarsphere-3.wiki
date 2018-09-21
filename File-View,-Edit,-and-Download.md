@@ -73,6 +73,7 @@
 ## Known Issues
 
 * https://github.com/psu-stewardship/scholarsphere/issues/885
+* https://github.com/psu-stewardship/scholarsphere/issues/1415
 
 ## Last Tested
 
