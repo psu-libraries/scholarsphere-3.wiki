@@ -19,8 +19,9 @@ To get the top 10 downloaded objects
 ```
 downloads_per_object = {}
 downloads = FileDownloadStat.where(date: DateTime.parse('2017-07-01')..DateTime.parse('2018-07-01')).each {|a| downloads_per_object[a.file_id] = downloads_per_object.fetch(a.file_id,0)+a.downloads}
-top10 = downloads_per_object.to_a.sort{|a,b| a[1] <=> b[1]}.last(20)
-top10_file_sets = top10.map{|item| ActiveFedora::Base.find(item[0]) rescue item[0]}.reject {|item| item.is_a? String}.last(10)
+# getting more than 10 incase some objects have been deleted
+top20 = downloads_per_object.to_a.sort{|a,b| a[1] <=> b[1]}.last(20)
+top10_file_sets = top20.map{|item| ActiveFedora::Base.find(item[0]) rescue item[0]}.reject {|item| item.is_a? String}.last(10)
 top_10_file_sets.each {|fs| puts fs.parent.url.to_s}
 ```
 
