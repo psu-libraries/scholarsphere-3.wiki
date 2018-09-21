@@ -104,5 +104,6 @@ You should see a list of your recent activity about deposited works
 * 04/06/2018 - Carolyn Cole (ss-qa-new)
 * 06/15/2018 - Adam Wead - 3.5 (qa)
 * 09/06/2018 - Carolyn Cole (dce-fedora)
+* 09/21/2018 - Adam Wead - 3.6 (qa)
 
 Return to [[Testing Scripts]]
