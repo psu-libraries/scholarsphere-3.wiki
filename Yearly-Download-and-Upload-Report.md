@@ -15,8 +15,18 @@ To get the Downloads run
 FileDownloadStat.where(date: DateTime.parse('2016-07-01')..DateTime.parse('2017-07-01')).reduce(0){|sum, fds| sum+ fds.downloads}
 ```
 
+To get the top 10 downloaded objects 
+```
+downloads_per_object = {}
+downloads = FileDownloadStat.where(date: DateTime.parse('2017-07-01')..DateTime.parse('2018-07-01')).each {|a| downloads_per_object[a.file_id] = downloads_per_object.fetch(a.file_id,0)+a.downloads}
+top10 = downloads_per_object.to_a.sort{|a,b| a[1] <=> b[1]}.last(20)
+top10_file_sets = top10.map{|item| ActiveFedora::Base.find(item[0]) rescue item[0]}.reject {|item| item.is_a? String}.last(10)
+top_10_file_sets.each {|fs| puts fs.parent.url.to_s}
+```
+
 To get the total size of uploads:
 
     > results = ActiveFedora::SolrService.query("date_uploaded_dtsi:[2017-07-01T00:00:00Z TO 2018-06-30T23:59:59Z]", fq: "has_model_ssim:FileSet", fl:["file_size_lts"], rows: 10000)
     > results.map { |hit| hit["file_size_lts"] }.compact.inject(0){|sum,x| sum + x }
+
 
