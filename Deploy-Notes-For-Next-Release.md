@@ -33,12 +33,6 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 1. (Optional) You can also set a location for the migration log and the migration error log by setting `REPOSITORY_MIGRATION_LOG` and `REPOSITORY_MIGRATION_ERROR_LOG`. If you do not set these explicitly, the application will use `Rails.root.join('log', "external_files_conversion_#{TIMESTAMP}` and `external_files_conversion_errors_#{TIMESTAMP}`
 
-
-1. create the lists of ids (unnecessary unless we are running them individually)
-   ```
-   RAILS_ENV=production bundle exec rake scholarsphere:external_files:create_lists
-   ```
-
 1. Run one of the files through
    ```
    RAILS_ENV=production bundle exec rails c
@@ -54,6 +48,19 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Run the rest of the migration (may need to run them individually)
    ```
     time RAILS_ENV=production bundle exec rake scholarsphere:external_files:internal_to_external_files
+   ```
+  Did the migration fail mid run??  If so you can check the log for the last run object
+   ```
+   cd tmp/external_files_conversion/<date stamp>
+   grep <last id> *
+   cp <file from above>.txt <file from above>_remianing.txt
+   vi <file from above>_remianing.txt
+      :/<last id>
+      (note the line number)
+      :dd (line number -1)
+      :wq
+   cat <file from above>_remianing.txt <files after above> >> remaining.txt 
+   RAILS_ENV=production bundle exec rake scholarsphere:external_files:convert_pid_file[tmp/external_files_conversion/<date stamp>/remaining.txt] 
    ```
 
 1. Test migration
