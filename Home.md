@@ -54,8 +54,9 @@
 ## Architectural Diagrams & Docs
 * [[High-level system architecture]]
 * [[Information package flow]]
-* [[Object structure]]
-* [[Object metadata]]
+* [[Metadata Fields]]
+* [[Object structure]] **_OUTDATED_**
+* [[Object metadata]] **_OUTDATED_**
 * [[Object relationships]]
 * [[Hydra components at 30K feet]]
 * [[Deployment environments]]
