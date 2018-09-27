@@ -55,6 +55,7 @@
 * [[High-level system architecture]]
 * [[Information package flow]]
 * [[Collection Metadata Fields]]
+* [[Work Metadata Fields]]
 * [[Object structure]] **_OUTDATED_**
 * [[Object metadata]] **_OUTDATED_**
 * [[Object relationships]]
