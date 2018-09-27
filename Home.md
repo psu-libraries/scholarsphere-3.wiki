@@ -54,7 +54,7 @@
 ## Architectural Diagrams & Docs
 * [[High-level system architecture]]
 * [[Information package flow]]
-* [[Metadata Fields]]
+* [[Collection Metadata Fields]]
 * [[Object structure]] **_OUTDATED_**
 * [[Object metadata]] **_OUTDATED_**
 * [[Object relationships]]
