@@ -5,6 +5,14 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 ## Steps Before CAP
 
 1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
+1. List file sin binary store
+   ```
+   cd /scholarsphere/ssrepo1stage-new/fedora/SSstageFedora/binary.store/
+   find -L -type f > ~/scholarsphere/current/files_in_binary_store.txt
+   sed "s/^.\///g"  ~/scholarsphere/current/files_in_binary_store.txt > ~/scholarsphere/current/files_in_binary_store2.txt
+   sort -u ~/scholarsphere/current/files_in_binary_store2.txt > ~/scholarsphere/current/sorted_files_in_binary_store.txt
+   vi ~/scholarsphere/current/sorted_files_in_binary_store.txt # remove all lines after and including solr
+   ``` 
 
 
 ## CAP
