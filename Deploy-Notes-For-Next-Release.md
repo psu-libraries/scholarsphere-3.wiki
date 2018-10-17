@@ -7,6 +7,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
 1. List file sin binary store
    ```
+   sudo su deploy
    cd /scholarsphere/ssrepo1stage-new/fedora/SSstageFedora/binary.store/
    find -L -type f > ~/scholarsphere/current/files_in_binary_store.txt
    sed "s/^.\///g"  ~/scholarsphere/current/files_in_binary_store.txt > ~/scholarsphere/current/files_in_binary_store2.txt
@@ -14,6 +15,25 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    vi ~/scholarsphere/current/sorted_files_in_binary_store.txt # remove all lines after and including solr
    ``` 
 
+1.  List files referenced by objects
+   ```
+   sudo su deploy
+   bundle exec rails c production
+     run code here: https://gist.github.com/cam156/6c70e40ff1b8e445a2312aae852d2c9b
+   sort -u files_in_repo_take2.txt > sorted_files_in_repo.txt
+   ```
+
+1. Difference the files
+   ```
+   sudo su deploy
+   diff sorted_files_in_binary_store.txt sorted_files_in_repo.txt > diff_sorted_files.txt
+   sort -u diff_sorted_files.txt > sorted_missing_files.txt
+   vi sorted_missing_files.txt # remove lines after ???
+   ```
+1. Remove the files (as you!!!)
+   ```
+   sudo xargs rm  < ~deploy/scholarsphere/current/sorted_missing_files.txt
+   ```
 
 ## CAP
 
