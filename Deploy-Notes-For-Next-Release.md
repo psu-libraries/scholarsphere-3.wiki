@@ -4,10 +4,18 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
+1. Remove bad files in file sets
+   ```
+   sudo su - deploy
+   cd scholarsphere/current
+   bundle exce rails c production
+   ids = ['pk0698872c', 'b2r36tz63h', '37p88cg59z', 'cc247ds72p', 'vx059c823n', 'm37720f595', '5qf85n964x', 'cfx719m84v', '4f4752g54p']
+   ids.each {|id| fs = FileSet.find(id); fs.files.reject {|file| file.model_type.map(&:to_s).include?('http://pcdm.org/models#File') }.each(&:destroy)}
+   ```
+
 1. List file sin binary store
    ```
-   sudo su deploy
+   sudo su - deploy
    cd /scholarsphere/ssrepo1stage-new/fedora/SSstageFedora/binary.store/
    find -L -type f > ~/scholarsphere/current/files_in_binary_store.txt
    sed "s/^.\///g"  ~/scholarsphere/current/files_in_binary_store.txt > ~/scholarsphere/current/files_in_binary_store2.txt
@@ -34,6 +42,8 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    ```
    sudo xargs rm  < ~deploy/scholarsphere/current/sorted_missing_files.txt
    ```
+
+1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
 
 ## CAP
 
