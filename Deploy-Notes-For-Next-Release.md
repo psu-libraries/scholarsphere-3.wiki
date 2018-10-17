@@ -4,7 +4,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-
+1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
 
 
 ## CAP
