@@ -34,13 +34,16 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 1. Difference the files
    ```
    sudo su deploy
-   diff sorted_files_in_binary_store.txt sorted_files_in_repo.txt > diff_sorted_files.txt
-   sort -u diff_sorted_files.txt > sorted_missing_files.txt
-   vi sorted_missing_files.txt # remove lines after ???
+   diff sorted_files_in_binary_store.txt sorted_files_in_repo.txt > diff.txt
+   sort -V diff.txt > sorted_diff.txt
+   vi sorted_missing_files.txt # remove lines before >
+   sed "s/^> //g"  ~/scholarsphere/current/sorted_diff.txt > files_for_rm.txt
    ```
+
 1. Remove the files (as you!!!)
    ```
-   sudo xargs rm  < ~deploy/scholarsphere/current/sorted_missing_files.txt
+   cd /scholarsphere/ssrepo1stage-new/fedora/SSstageFedora/binary.store/
+   sudo xargs rm  < ~deploy/scholarsphere/current/files_for_rm.txt
    ```
 
 1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
