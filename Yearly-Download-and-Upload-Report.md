@@ -30,4 +30,7 @@ To get the total size of uploads:
     > results = ActiveFedora::SolrService.query("date_uploaded_dtsi:[2017-07-01T00:00:00Z TO 2018-06-30T23:59:59Z]", fq: "has_model_ssim:FileSet", fl:["file_size_lts"], rows: 10000)
     > results.map { |hit| hit["file_size_lts"] }.compact.inject(0){|sum,x| sum + x }
 
-
+To get the uploads by resource type
+```
+https://<server name>/<solr endpoint>/collection1/select?facet.field=resource_type_tesim&facet=on&q=date_uploaded_dtsi:[2015-07-01T00:00:00Z%20TO%202016-07-01T23:59:59Z]&facet.limit=100&fl=id
+```
