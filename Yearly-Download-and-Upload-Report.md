@@ -31,6 +31,18 @@ To get the total size of uploads:
     > results.map { |hit| hit["file_size_lts"] }.compact.inject(0){|sum,x| sum + x }
 
 To get the uploads by resource type
+**Note: the resource type gets a bit weird becuase we are querying on tesim**
+
+For this list just eliminate the dups and reset the label
+  * Research Paper
+  * Software or Program Code
+  * Map or Cartographic Material
+  * Masters Thesis
+  * Conference Proceeding
+
+For this list you need to look at the results and subtract the multi word results from the single word results
+  * Capstone Project & Project
+  * Part of Book & Book
 ```
 https://<server name>/<solr endpoint>/collection1/select?facet.field=resource_type_tesim&facet=on&q=date_uploaded_dtsi:[2015-07-01T00:00:00Z%20TO%202016-07-01T23:59:59Z]&facet.limit=100&fl=id
 ```
