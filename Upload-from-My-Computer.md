@@ -61,5 +61,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 07/18/2018 - K. Etienne - 3.5 (prod)
 * 09/05/2018 - A. Wead, M.Tribone - 3.6 (dce)
 * 09/21/2018 - Carolyn Cole 3.6 (qa)
+* 10/30/2018 - A. Wead - migration
 
 Return to [[Testing Scripts]]
