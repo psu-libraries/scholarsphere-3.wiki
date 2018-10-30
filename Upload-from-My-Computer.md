@@ -40,21 +40,6 @@ Test uploading 4 images or different files:
   * However, only finds files if a full name is used. Does not search partial entries
 * My Works search
   * However, only finds works if a full name is used. Does not search partial entries
-* Using the check boxes, I was able to edit multiple works selected at the same time
-  * Make changes to all fields and save after each one
-  * Confirm all changes are made to works
-  * Remove some of the changes and save after each one
-  * Confirm all changes are made to works
-* Using the check boxes, I was able to delete multiple works at the same time
-
-* Check all options using ‘Action’ Drop Menu for each work uploaded
-  * Edit Work
-  * Delete Work
-  * Highlight Work
-  * Un-Highlight Work
-    * Works both in Profile Edit and in Drop Menu
-  * Transfer Ownership
-    * Cannot transfer ownership to myself
 
 ## Known Issues
 * https://github.com/psu-stewardship/scholarsphere/issues/1181
