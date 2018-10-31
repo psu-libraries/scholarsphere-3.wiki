@@ -105,5 +105,6 @@ You should see a list of your recent activity about deposited works
 * 06/15/2018 - Adam Wead - 3.5 (qa)
 * 09/06/2018 - Carolyn Cole (dce-fedora)
 * 09/21/2018 - Adam Wead - 3.6 (qa)
+* 10/31/2018 - Adam Wead (migration)
 
 Return to [[Testing Scripts]]
