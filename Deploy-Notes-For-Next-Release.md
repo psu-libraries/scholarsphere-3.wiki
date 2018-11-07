@@ -4,7 +4,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-1. Remove bad files in file sets
+1. ~~Remove bad files in file sets~~
    ```
    sudo su - deploy
    cd scholarsphere/current
@@ -13,7 +13,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    ids.each {|id| fs = FileSet.find(id); fs.files.reject {|file| file.model_type.map(&:to_s).include?('http://pcdm.org/models#File') }.each(&:destroy)}
    ```
 
-1. List file sin binary store
+1. ~~List file sin binary store~~
    ```
    sudo su - deploy
    cd /scholarsphere/ssrepo1stage-new/fedora/SSstageFedora/binary.store/
@@ -23,7 +23,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    vi ~/scholarsphere/current/sorted_files_in_binary_store.txt # remove all lines after and including solr
    ``` 
 
-1.  List files referenced by objects
+1.  ~~List files referenced by objects~~
    ```
    sudo su deploy
    bundle exec rails c production
@@ -31,7 +31,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    sort -u files_in_repo_take2.txt > sorted_files_in_repo.txt
    ```
 
-1. Difference the files
+1. ~~Difference the files~~
    ```
    sudo su deploy
    diff sorted_files_in_binary_store.txt sorted_files_in_repo.txt > diff.txt
@@ -40,13 +40,13 @@ NOTE: Any steps that should be repeated for each release should be integrated in
    sed "s/^> //g"  ~/scholarsphere/current/sorted_diff.txt > files_for_rm.txt
    ```
 
-1. Remove the files (as you!!!)
+1. ~~Remove the files (as you!!!)~~
    ```
    cd /scholarsphere/ssrepo1stage-new/fedora/SSstageFedora/binary.store/
    sudo xargs rm  < ~deploy/scholarsphere/current/files_for_rm.txt
    ```
 
-1. Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode
+1. ~~Set the system in read only mode https://github.com/psu-stewardship/scholarsphere/wiki/Read-Only-Mode~~
 
 ## CAP
 
@@ -61,6 +61,15 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
    1. Find pid on resque
    1. kill it on the ss-jobs-qa
+
+1. Update embargo that should be deactivated
+
+  ```
+   RAILS_ENV=production bundle exec rails c
+     date = Date.parse("2018-06-16T00:00:00Z")
+     service = ExpirationService.new(date)
+     service.run
+  ```
 
 1. Ensure the expected environment variables are set in the `application.yml` file on the relevant server: 
 
