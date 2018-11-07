@@ -4,7 +4,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps Before CAP
 
-1. ~~Remove bad files in file sets~~
+1. **Remove bad files in file sets** Do not forget to do this!!!
    ```
    sudo su - deploy
    cd scholarsphere/current
