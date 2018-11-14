@@ -16,7 +16,6 @@
 
 * [[How to Install on a fresh Mac]]
 * [[Upgrading RBENV to a new version of ruby]]
-* Getting up and running with [[Fedora 4 version]]
 * [[Installing Zotero Components On a Mac]]
 * [[Installing Authorities]]
 * [[DataCite]]
@@ -55,7 +54,7 @@
 * [[Migrating Binary Files]]
 
 ## Troubleshooting
-* [[Restart Tomcat & Troubleshooting Tomcat Applications]]
+* [[Restart Tomcat and Troubleshooting Tomcat Applications]]
 * [[MySQL Dump]]
 
 ## Testing
