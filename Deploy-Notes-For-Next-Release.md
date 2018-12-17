@@ -10,7 +10,9 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 
 ## Steps After CAP
 1. Change the binary file directory in application.yml
-  # REPOSITORY_FILESTORE: '/opt/heracles/scholarsphere/current/public/binaries'
+  ```
+  REPOSITORY_FILESTORE: '/opt/heracles/scholarsphere/current/public/binaries'
+  ```
 
 ## Cleanup
 1. Merge release branch back into develop and delete release branch
