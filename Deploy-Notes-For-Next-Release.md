@@ -11,7 +11,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 ## Steps After CAP
 1. Change the binary file directory in application.yml
   ```
-  REPOSITORY_FILESTORE: '/opt/heracles/scholarsphere/current/public/binaries'
+  REPOSITORY_FILESTORE: '/opt/heracles/deploy/scholarsphere/current/public/binaries'
   ```
 
 ## Cleanup
