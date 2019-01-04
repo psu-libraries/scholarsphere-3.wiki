@@ -65,12 +65,8 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  To copy the config files to the local location run (Alternatively you can ask one of the developers on the team for their current config files): 
 
   ```
-  cp config/database.yml.sample config/database.yml
-  cp config/fedora.yml.sample config/fedora.yml
-  cp config/solr.yml.sample config/solr.yml
-  cp config/redis.yml.sample config/redis.yml
-  cp config/hydra-ldap.yml.sample config/hydra-ldap.yml
-  cp config/devise.yml.sample config/devise.yml
+  cp config/sample/* config/
+  cp config/sample/initializers/* config/initializers/
   ```
 
 1.  edit `config/database.yml` and comment out the top sqlite half and uncomment the bottom MySQL half. Update the `socket` setting to be `/tmp/mysql.sock`. To find the socket location on your MySQL instance run `mysqladmin variables | grep socket`
