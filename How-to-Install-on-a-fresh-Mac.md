@@ -60,6 +60,8 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  run `cd scholarsphere` say yes to trusting the .rvmrc file
 1.  install bundler `gem install bundler` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `bundle install` on the next step)
 1.  run `bundle install`
+    1. you may have a clamav issue fix is here: https://github.com/psu-stewardship/scholarsphere/wiki/Clam-AV-Error-on-Bundle-install
+    1. you may have a mysql issue run `export LIBRARY_PATH=$LIBRARY_PATH:/usr/local/opt/openssl/lib/`
 1.  To copy the config files to the local location run (Alternatively you can ask one of the developers on the team for their current config files): 
 
   ```
