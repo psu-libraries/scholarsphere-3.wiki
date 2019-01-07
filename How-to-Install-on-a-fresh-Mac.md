@@ -75,10 +75,8 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1. run `rake scholarsphere:generate_secret`
 1. run `rake db:migrate`
 1. run `RAILS_ENV=test rake db:migrate`
-1. run `rake jetty:clean`
-1. run `brew install wget` and then `rake jetty:config`
-1. run `rake jetty:start`
-1. run `resque-pool --daemon --environment development start` (On a brand new Mac you might need to exit Terminal and open it again to force the rbenv shims to be regenerated and recognize `resque-pool`)
+1. run `solr_wrapper --config config/solr_wrapper_test.yml`
+1. run `fcrepo_wrapper --config config/fcrepo_wrapper_test.yml`
 1. run `bundle exec rails server`
 
 # Running the Application Locally  
