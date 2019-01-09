@@ -71,6 +71,7 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 
 1.  edit `config/database.yml` and comment out the top sqlite half and uncomment the bottom MySQL half. Update the `socket` setting to be `/tmp/mysql.sock`. To find the socket location on your MySQL instance run `mysqladmin variables | grep socket`
 1.  edit config/hydra-ldap.yml to point to the correct ldap location
+1. for deployment you need a newrelic.yml file 
 1. run `rake db:create` (note if things start acting funny here reboot and double check privileges are still applied in mysql)
 1. run `rake scholarsphere:generate_secret`
 1. run `rake db:migrate`
