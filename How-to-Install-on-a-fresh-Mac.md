@@ -50,6 +50,13 @@ These steps were originally for OS X Mountain Lion but have been updated for OS 
 1.  run `launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist`
 1.  run `brew cask install xquartz` 
 1.  run `brew install imagemagick --with-ghostscript --with-x11 --with-tiff --with-jp2`
+   1. You may run into issues with mogrify and text extraction not running `rspec ./spec/features/file_set/extracted_text_search_spec.rb:16`
+      1. I needed to revert my version of ghostscript
+         ```
+         brew unlink ghostscript
+         brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/946485c40d03f19a53b711214b51fe614648fcd4/Formula/ghostscript.rb
+         ```
+
 1.  run `brew install ffmpeg --with-tools --with-fdk-aac --with-libvorbis --with-libvpx`
 1.  run `brew install fits`
 1.  mark fits.sh as executable `chmod u+x /usr/local/Cellar/fits/1.2.1/bin/fits.sh`
