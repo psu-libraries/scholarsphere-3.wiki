@@ -1,4 +1,4 @@
-If you get the following error when you bundle install:
+The ClamAV gem may fail to install due to missing libraries, resulting in an error message similar to:
 
 ```
 Fetching clamav 0.4.1
@@ -45,10 +45,23 @@ An error occurred while installing clamav (0.4.1), and Bundler cannot continue.
 Make sure that `gem install clamav -v '0.4.1'` succeeds before bundling.
 ```
 
-Then run this command:
+Currently, version 0.101.1 of clamav has some problems finding the necessary SSL headers from openssl. See https://github.com/eagleas/clamav/issues/11 for more info. If you have this version installed, you'll need to downgrade clamav via brew.
+
+Check your clamav install:
+
+    ls /usr/local/Cellar/clamav 
+
+If you see 0.101.1, unlink this version and install version 0.100.2
+
+    brew unlink clamav
+    brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/ee7114856bafbfac500a4d039d7d5bf26511158a/Formula/clamav.rb
+
+The clamav gem should install normally via bundler:
+
+    bundle install clamav
+
+If you're still seeing an error, you may need to explicitly provide the path to the clamav directory. Using gem, install clamav with these parameters:
 
 ```
-gem install clamav -- --with-clamav-include=/usr/local/Cellar/clamav/0.99.2_1/include --with-clamav-lib=/usr/local/Cellar/clamav/0.99.2_1/lib --with-cppflags=-I/usr/local/opt/openssl/include
+gem install clamav -- --with-clamav-dir=/usr/local/Cellar/clamav/0.100.2 
 ```
-
-solution found here: https://github.com/eagleas/clamav/issues/8
