@@ -5,6 +5,7 @@ NOTE: Any steps that should be repeated for each release should be integrated in
 ## Steps Before CAP
 
 1. on each machine (web1, web2, jobs) run `cap rbenv:install_bundler` as the deploy user
+1. Add admin_group to the config files
   
 ## CAP
 
