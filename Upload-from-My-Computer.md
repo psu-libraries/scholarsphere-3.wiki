@@ -63,4 +63,5 @@ Enter the date, your name, release number, and the server you're testing.
 * 09/21/2018 - Carolyn Cole 3.6 (qa)
 * 10/30/2018 - A. Wead - migration
 * 02/24/2019 - Carolyn Cole 3.7 (qa)
+
 Return to [[Testing Scripts]]
