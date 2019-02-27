@@ -75,7 +75,6 @@
 * https://github.com/psu-stewardship/scholarsphere/issues/885
 * https://github.com/psu-stewardship/scholarsphere/issues/1392
 * https://github.com/psu-stewardship/scholarsphere/issues/1394
-* https://github.com/psu-stewardship/scholarsphere/issues/1415
 
 ## Last Tested
 
@@ -95,6 +94,7 @@ Enter the date, your name, release number, and the server you're testing.
 * 09/05/2018 - Adam Wead - 3.6 (dce-fedora) With issues: #1392, #1393, #1394
 * 09/21/2018 - Carolyn Cole - 3.6 
 * 10/30/2018 - Adam Wead - migration
+* 02/24/2019 - Carolyn Cole - 3.7 (qa) 
 
 
 Return to [[Testing Scripts]]
