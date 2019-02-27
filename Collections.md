@@ -87,5 +87,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 09/05/2018 - M.Tribone - 3.6 (dce)
 * 09/21/2018 - M.TRIBONE - 3.6 (QA)
 * 10/30/2018 - Adam Wead - migration
+* 02/24/2019 - Carolyn Cole - 3.7 (qa)
 
 Return to [[Testing Scripts]]
