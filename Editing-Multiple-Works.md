@@ -45,5 +45,6 @@
 * 09/06/2018 - Carolyn Cole - dce-fedora
 * 09/21/2018 - Adam Wead (qa)
 * 10/31/2018 - Adam Wead (migration)
+* 03/01/2019 - Carolyn Cole - 3.7 (qa)
 
 Return to [[Testing Scripts]]
