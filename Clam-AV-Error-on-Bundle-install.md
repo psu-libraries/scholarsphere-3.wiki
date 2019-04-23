@@ -56,6 +56,10 @@ If you see 0.101.1, unlink this version and install version 0.100.2
     brew unlink clamav
     brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/ee7114856bafbfac500a4d039d7d5bf26511158a/Formula/clamav.rb
 
+If you get a zlib and/or zlib-devel error install:
+
+   sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
+
 The clamav gem should install normally via bundler:
 
     bundle install clamav
