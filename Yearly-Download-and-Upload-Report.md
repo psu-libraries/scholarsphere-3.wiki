@@ -11,8 +11,18 @@ https://<server name>/<solr endpoint>/collection1/select?q=date_uploaded_dtsi%3A
 ```
 
 To get the Downloads run
+1. ssh into web production server
+2. `cd scholarsphere/current/`
+3. `bundle exec rails c production`
+4. run query using date range
+
 ```
 FileDownloadStat.where(date: DateTime.parse('2016-07-01')..DateTime.parse('2017-07-01')).reduce(0){|sum, fds| sum+ fds.downloads}
+```
+OR
+
+```
+FileDownloadStat.where(date: DateTime.parse('2018-05-01')..DateTime.parse('2019-04-30')).sum(&:downloads)
 ```
 
 To get the top 10 downloaded objects 
