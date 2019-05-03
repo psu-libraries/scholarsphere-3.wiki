@@ -2,14 +2,23 @@ This page should be used to document the steps beyond `cap production deploy BRA
 
 NOTE: Any steps that should be repeated for each release should be integrated into our Capistrano tasks. This page is for one time steps for the next deployment.
 
+# Version 3.8
+
 ## Steps Before CAP
 
-1. on each machine (web1, web2, jobs) run `gem update bundler` as the deploy user
-1. Add admin_group to the config files
+1. verify there is a no-reply email in `application.yml`
   
 ## CAP
 
 `bundle exec cap production deploy BRANCH_NAME=master`
+
+This will also update Ruby to 2.5.5. If you see an error like:
+
+```
+rbenv: cannot rehash: /opt/heracles/deploy/.rbenv/shims/.rbenv-shim exists
+```
+
+Log in to the system and remove the file manually, then re-run the deploy.
 
 ## Steps After CAP
 
