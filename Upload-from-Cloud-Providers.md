@@ -45,5 +45,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 09/21/2018 - Carolyn Cole - 3.6 (qa)
 * 10/30/2018 - Adam Wead - migration
 * 02/24/2019 - Carolyn Cole - 3.7 (qa)
+* 05/09/2019 - Adan Wead - 3.8 (qa)
 
 Return to [[Testing Scripts]]
