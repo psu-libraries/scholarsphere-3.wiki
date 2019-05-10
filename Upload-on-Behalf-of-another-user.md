@@ -39,5 +39,6 @@
 * 09/21/2018 - Adam Wead (qa)
 * 10/31/2018 - Adam Wead - migration
 * 03/01/2019 - Carolyn Cole (qa)
+* 05/10/2019 - Adam Wead 3.8 (qa)
 
 Return to [[Testing Scripts]]
