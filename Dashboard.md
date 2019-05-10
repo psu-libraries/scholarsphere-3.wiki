@@ -82,7 +82,8 @@ You should see a list of your recent activity about deposited works
   * If you have open transfers you can accept or decline the transfers form this panel
   
 ## Known issues
-  *
+ 
+None
 
 ## Last Tested
 * 01/11/2016 - Adam Wead
@@ -107,5 +108,6 @@ You should see a list of your recent activity about deposited works
 * 09/21/2018 - Adam Wead - 3.6 (qa)
 * 10/31/2018 - Adam Wead (migration)
 * 03/01/2019 - Carolyn Cole - 3.7 (qa)
+* 05/10/2019 - Adam Wead - 3.8 (qa)
 
 Return to [[Testing Scripts]]
