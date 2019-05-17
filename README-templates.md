@@ -1,6 +1,6 @@
 # Dataset README template
 
-```md
+```markdown
 
 *This README.md file was generated on YYYYMMDD by NAME*
 <!-- remove all comments (like this) before final save  -->
