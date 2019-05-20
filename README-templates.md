@@ -14,7 +14,7 @@ General Information
 
 ### Title:
 
-*Data and Code for "Against Lorem Ipsum: A Critical History of Filler Text"*
+*Data and Code for "Against Lorem Ipsum: A History of Filler Text"*
 
 ### Author Information:
 
