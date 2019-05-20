@@ -1,1 +1,0 @@
-Read more about Penn State's institutional digital stewardship program on [our blog](http://stewardship.psu.edu/blog/)
