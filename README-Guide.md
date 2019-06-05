@@ -1,4 +1,4 @@
-You can add additional information to ScholarSphere work pages by including a README file in your deposit. ScholarSphere accepts plain text (README.txt) and markdown (README.md) README files. After uploading the file, you may need to refresh the page for the contents of the README to appear.
+You can add additional documentation to ScholarSphere work pages by including a README file in your deposit. ScholarSphere accepts plain text (README.txt) and markdown (README.md) README files. After uploading the file, you may need to refresh the page for the contents of the README to appear.
 
 # README template
 
