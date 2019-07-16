@@ -38,6 +38,7 @@ Sharing/Access Information
 --------------------------
 
 ### License & restrictions on data reuse:
+<!-- Creative Commons Attribution 4.0 International (CC BY 4.0)  -->
 
 ### Recommended citation for the data:
 <!-- suggested: Creator (PublicationYear). Title. Publisher. Identifier -->
