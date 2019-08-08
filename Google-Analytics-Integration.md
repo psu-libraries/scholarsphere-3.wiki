@@ -56,5 +56,6 @@ If the account numbers match, Google Analytics is setup properly.
 * 10/30/2018 - Adam Wead - migration
 * 03/01/2019 - Adam Wead - 3.7 (qa)
 * 05/29/2019 - M.Tribone - 3.8 (qa)
+* 08/08/2019 - Adam Wead - 3.9 (qa)
 
 Return to [[Testing Scripts]]
