@@ -42,5 +42,6 @@
 * 09/21/2018 - Adam Wead (qa)
 * 10/31/2018 - Adam Wead (migration)
 * 05/10/2019 - Adam Wead 3.8 (qa)
+* 08/08/2019 - Dann Bohn 3.9 (qa)
 
 Return to [[Testing Scripts]]
