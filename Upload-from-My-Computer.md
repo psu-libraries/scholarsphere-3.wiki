@@ -67,5 +67,6 @@ Enter the date, your name, release number, and the server you're testing.
 * 05/08/2019 - Adam Wead 3.8 (qa)
 * 08/08/2019 - Dann Bohn 3.9 (qa)
 * 08/21/2019 - Adam Wead 3.9.1 (qa)
+* 09/03/2019 - Adam Wead 3.10 (qa)
 
 Return to [[Testing Scripts]]
