@@ -20,10 +20,9 @@
     * Do as above, but **do not** check the ReCAPTCHA box
     * Click Send
     * Verify you are redirected back to the form with the flash message: _reCAPTCHA verification failed, please try again._
-* Once sent you will (as tester) receive two emails & a Jira ticket should be created:
-  1. Thank you for contacting us
-  1. ‘ScholarSphere Contact Form’ copy of form submitted.
-  1. https://servicedesk.css.psu.edu/browse/SCHSPHERE-2044?jql=project%20%3D%20SCHSPHERE
+* Once sent you will (as tester) receive an email from ServiceNow
+  * log in to ServiceNow and verify there is an open issue
+  * resolve the issue
 * Test all links in the footer:
   * ScholarSphere
   * version - **Note:** Verify the version is correct and update the page if needed
